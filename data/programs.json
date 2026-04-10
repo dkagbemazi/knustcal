@@ -1,0 +1,10 @@
+[
+  { "code": "GEOL", "name": "Geological Engineering", "college": "Engineering" },
+  { "code": "TEL", "name": "Telecommunications Engineering", "college": "Engineering" },
+  { "code": "BME", "name": "Biomedical Engineering", "college": "Engineering" },
+  { "code": "PCE", "name": "Petrochemical Engineering", "college": "Engineering" },
+  { "code": "METE", "name": "Metallurgical Engineering", "college": "Engineering" },
+  { "code": "MARI", "name": "Marine Engineering", "college": "Engineering" },
+  { "code": "AUTO", "name": "Automobile Engineering", "college": "Engineering" },
+  { "code": "IND", "name": "Industrial Engineering", "college": "Engineering" }
+]

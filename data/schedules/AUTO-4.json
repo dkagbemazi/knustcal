@@ -1,0 +1,244 @@
+{
+  "program": "AUTO",
+  "programName": "Automobile Engineering",
+  "year": 4,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "AME 455",
+      "courseName": "",
+      "lecturer": "C.K.K. Sekyere",
+      "venue": "ECR",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AME 455",
+      "courseName": "",
+      "lecturer": "C.K.K. Sekyere",
+      "venue": "ECR",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AME 481",
+      "courseName": "",
+      "lecturer": "G.K.K Ayetor",
+      "venue": "LAB",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AME 481",
+      "courseName": "",
+      "lecturer": "G.K.K Ayetor",
+      "venue": "LAB",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AME 485",
+      "courseName": "",
+      "lecturer": "S. A. Frimpong",
+      "venue": "206",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "AME 485",
+      "courseName": "",
+      "lecturer": "S. A. Frimpong",
+      "venue": "206",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "AME 481",
+      "courseName": "",
+      "lecturer": "G.K.K Ayetor",
+      "venue": "PB212",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AME 481",
+      "courseName": "",
+      "lecturer": "G.K.K Ayetor",
+      "venue": "PB212",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AME 481",
+      "courseName": "",
+      "lecturer": "G.K.K Ayetor",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AME 481",
+      "courseName": "",
+      "lecturer": "G.K.K Ayetor",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AME 481",
+      "courseName": "",
+      "lecturer": "G.K.K Ayetor",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 491",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 491",
+      "courseName": "",
+      "lecturer": "C. Asiedu",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 453",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "NEB-FF2",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 453",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "NEB-FF2",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AME 467",
+      "courseName": "",
+      "lecturer": "S. A. Frimpong",
+      "venue": "PB012",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "AME 467",
+      "courseName": "",
+      "lecturer": "S. A. Frimpong",
+      "venue": "PB012",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 453",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 453",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 453",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 453",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "AME 497",
+      "courseName": "",
+      "lecturer": "All Lecturers",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "AME 497",
+      "courseName": "",
+      "lecturer": "All Lecturers",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "AME 497",
+      "courseName": "",
+      "lecturer": "All Lecturers",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "AME 497",
+      "courseName": "",
+      "lecturer": "All Lecturers",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "AME 497",
+      "courseName": "",
+      "lecturer": "All Lecturers",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "19:00",
+      "endTime": "19:55"
+    }
+  ]
+}

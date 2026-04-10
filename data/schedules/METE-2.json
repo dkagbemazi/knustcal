@@ -1,0 +1,235 @@
+{
+  "program": "METE",
+  "programName": "Metallurgical Engineering",
+  "year": 2,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "MATH 251 A",
+      "courseName": "",
+      "lecturer": "J. K. K. ASAMOAH",
+      "venue": "PB208",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MATH 251 A",
+      "courseName": "",
+      "lecturer": "J. K. K. ASAMOAH",
+      "venue": "PB208",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MSE 257",
+      "courseName": "",
+      "lecturer": "E. K. Arthur",
+      "venue": "VCR",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MSE 255",
+      "courseName": "",
+      "lecturer": "M. A. Nartey",
+      "venue": "A110",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MSE 255",
+      "courseName": "",
+      "lecturer": "M. A. Nartey",
+      "venue": "A110",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "METE 251",
+      "courseName": "",
+      "lecturer": "E. Gikunoo",
+      "venue": "PB208",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "METE 251",
+      "courseName": "",
+      "lecturer": "E. Gikunoo",
+      "venue": "PB208",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 251",
+      "courseName": "",
+      "lecturer": "G. C. Amedjoe",
+      "venue": "PB201",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GED 251",
+      "courseName": "",
+      "lecturer": "G. C. Amedjoe",
+      "venue": "PB201",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MSE 257 (P)",
+      "courseName": "",
+      "lecturer": "E. K. Arthur",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MSE 251",
+      "courseName": "",
+      "lecturer": "A. A. Adjaottor",
+      "venue": "PB212",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MSE 251",
+      "courseName": "",
+      "lecturer": "A. A. Adjaottor",
+      "venue": "PB212",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MSE 255",
+      "courseName": "",
+      "lecturer": "M. A. Nartey",
+      "venue": "LT",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MATH 251 B",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "PB001",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MATH 251 B",
+      "courseName": "",
+      "lecturer": "J. K. K. ASAMOAH",
+      "venue": "PB001",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MSE 253",
+      "courseName": "",
+      "lecturer": "S. Kwofie",
+      "venue": "PB208",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GED 251",
+      "courseName": "",
+      "lecturer": "G. C. Amedjoe",
+      "venue": "PB012",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "METE 251",
+      "courseName": "",
+      "lecturer": "E. Gikunoo",
+      "venue": "PB012",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MSE 253",
+      "courseName": "",
+      "lecturer": "S. Kwofie",
+      "venue": "PB212",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MSE 253",
+      "courseName": "",
+      "lecturer": "S. Kwofie",
+      "venue": "PB212",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MSE 251",
+      "courseName": "",
+      "lecturer": "A. A. Adjaottor",
+      "venue": "PB212",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GED 251(P)",
+      "courseName": "",
+      "lecturer": "Mr. G. C. Amedjoe",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GED 251(P)",
+      "courseName": "",
+      "lecturer": "Mr. G. C. Amedjoe",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CENG 291",
+      "courseName": "",
+      "lecturer": "B. Koomson",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CENG 291",
+      "courseName": "",
+      "lecturer": "B. Koomson",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    }
+  ]
+}

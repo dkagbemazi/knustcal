@@ -1,0 +1,226 @@
+{
+  "program": "BME",
+  "programName": "Biomedical Engineering",
+  "year": 4,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "BME 451",
+      "courseName": "",
+      "lecturer": "E. K. T. Addison",
+      "venue": "ROOM B",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "BME 451",
+      "courseName": "",
+      "lecturer": "E. K. T. Addison",
+      "venue": "ROOM B",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "BME 451",
+      "courseName": "",
+      "lecturer": "E. K. T. Addison",
+      "venue": "ROOM B",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 491",
+      "courseName": "",
+      "lecturer": "L. D. Mensah/ S.H.M. Aikins",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 491",
+      "courseName": "",
+      "lecturer": "L. D. Mensah/ S.H.M. Aikins",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "BME 461",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "ROOM B",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "BME 461",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "ROOM B",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "BME 451",
+      "courseName": "",
+      "lecturer": "E. K. T. Addison",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "BME 463",
+      "courseName": "",
+      "lecturer": "D. A. Y. Agyapong",
+      "venue": "N1",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "BME 463",
+      "courseName": "",
+      "lecturer": "D. A. Y. Agyapong",
+      "venue": "N1",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "BME 471",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "NEB-FF2",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "BME 471",
+      "courseName": "",
+      "lecturer": "I. Acquah",
+      "venue": "NEB-FF2",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "BME 471",
+      "courseName": "",
+      "lecturer": "I. Acquah",
+      "venue": "NEB-FF2",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "BME 463",
+      "courseName": "",
+      "lecturer": "D. A. Y. Agyapong",
+      "venue": "N2",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "BME 461",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "VCR",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "BME 461",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "VCR",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "BME 497",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "BME 497",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "BME 497",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "BME 497",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "BME 497",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "BME 497",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "BME 497",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "BME 497",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

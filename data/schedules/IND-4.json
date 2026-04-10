@@ -1,0 +1,181 @@
+{
+  "program": "IND",
+  "programName": "Industrial Engineering",
+  "year": 4,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "ME 491",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 491",
+      "courseName": "",
+      "lecturer": "L. Mensah",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "IE 457",
+      "courseName": "",
+      "lecturer": "G. Takyi",
+      "venue": "206",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "IE 455",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "PB212",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "IE 455",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "PB212",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "IE 453",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "IE 453",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "IE 453",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "IE 451",
+      "courseName": "",
+      "lecturer": "S. M. Sackey",
+      "venue": "303",
+      "day": "Tuesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "IE 451",
+      "courseName": "",
+      "lecturer": "S. M. Sackey",
+      "venue": "ECR",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "IE 451",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "ECR",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "IE 457",
+      "courseName": "",
+      "lecturer": "G. Takyi",
+      "venue": "VCR",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "IE 457",
+      "courseName": "",
+      "lecturer": "G. Takyi",
+      "venue": "VCR",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "IE 351",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "NEB-GF1",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "IE 351",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "NEB-GF1",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "IE 461",
+      "courseName": "",
+      "lecturer": "C. Asiedu",
+      "venue": "303",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "IE 461",
+      "courseName": "",
+      "lecturer": "C. Asiedu",
+      "venue": "303",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "IE 459",
+      "courseName": "",
+      "lecturer": "C. Asiedu",
+      "venue": "A110",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "IE 459",
+      "courseName": "",
+      "lecturer": "C. Asiedu",
+      "venue": "A110",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

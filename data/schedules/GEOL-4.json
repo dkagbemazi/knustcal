@@ -1,0 +1,253 @@
+{
+  "program": "GEOL",
+  "programName": "Geological Engineering",
+  "year": 4,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "GED 451",
+      "courseName": "",
+      "lecturer": "G. Foli/B.O.B. Nuamah",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GED 451",
+      "courseName": "",
+      "lecturer": "G. Foli/B.O.B. Nuamah",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CE 477",
+      "courseName": "A",
+      "lecturer": "S. I. K. Ampadu/B. Ali",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "CE 477",
+      "courseName": "A",
+      "lecturer": "S. I. K. Ampadu/B. Ali",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "GED 459",
+      "courseName": "",
+      "lecturer": "S. K. Y. Gawu/B. A.",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GED 459",
+      "courseName": "",
+      "lecturer": "S. K. Y. Gawu/B. A.",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 459 (P)",
+      "courseName": "",
+      "lecturer": "S. K. Y. Gawu",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GED 459 (P)",
+      "courseName": "",
+      "lecturer": "S. K. Y. Gawu",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GED 465",
+      "courseName": "",
+      "lecturer": "B. Ali/A. C Amenuvor",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GED 465",
+      "courseName": "",
+      "lecturer": "B. Ali/A. C Amenuvor",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "GED 461",
+      "courseName": "",
+      "lecturer": "B. Ali / A. Asare",
+      "venue": "PB014",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 477",
+      "courseName": "",
+      "lecturer": "S. I. K. Ampadu/B. Ali",
+      "venue": "NEB-FF2",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 477",
+      "courseName": "",
+      "lecturer": "S. I. K. Ampadu/B. Ali",
+      "venue": "NEB-FF2",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GED 457",
+      "courseName": "",
+      "lecturer": "E.K. Appiah- Adjei/All Staff",
+      "venue": "303",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GED 457",
+      "courseName": "",
+      "lecturer": "E.K. Appiah- Adjei/All Staff",
+      "venue": "303",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 451",
+      "courseName": "",
+      "lecturer": "G. Foli/B.O.B. Nuamah",
+      "venue": "PB201",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GED 461",
+      "courseName": "",
+      "lecturer": "B. Ali / A. Asare",
+      "venue": "A110",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GED 461",
+      "courseName": "",
+      "lecturer": "B. Ali / A. Asare",
+      "venue": "A110",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "GED 475",
+      "courseName": "",
+      "lecturer": "E. K. Appiah- Adjei/ A. Asare",
+      "venue": "PB020",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GED 475",
+      "courseName": "",
+      "lecturer": "E. K. Appiah- Adjei/ A. Asare",
+      "venue": "PB020",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 475",
+      "courseName": "",
+      "lecturer": "E. K. Appiah- Adjei/ A. Asare",
+      "venue": "PB020",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GED 457",
+      "courseName": "",
+      "lecturer": "E.K. Appiah- Adjei/All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GED 457",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GED 457",
+      "courseName": "",
+      "lecturer": "E.K. Appiah- Adjei/All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GED 457",
+      "courseName": "",
+      "lecturer": "E.K. Appiah- Adjei/All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GED 457",
+      "courseName": "",
+      "lecturer": "E.K. Appiah- Adjei/All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "GED 457",
+      "courseName": "",
+      "lecturer": "E.K. Appiah- Adjei/All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    }
+  ]
+}

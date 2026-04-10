@@ -1,0 +1,217 @@
+{
+  "program": "TEL",
+  "programName": "Telecommunications Engineering",
+  "year": 1,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "PB008",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "PB008",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ENGL 157",
+      "courseName": "",
+      "lecturer": "P. O. Yeboah",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ENGL 157",
+      "courseName": "",
+      "lecturer": "P. O. Yeboah",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "MATH 151 A",
+      "courseName": "",
+      "lecturer": "R. OWUSU",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MATH 151 A",
+      "courseName": "",
+      "lecturer": "R. OWUSU",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 161",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "PB014",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "A.R. Ahmed",
+      "venue": "PB208",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "EE 153",
+      "courseName": "",
+      "lecturer": "K. A. B. Opare/K.S.O",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "EE 153",
+      "courseName": "",
+      "lecturer": "K. A. B. Opare/K.S.O",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "EE 153",
+      "courseName": "",
+      "lecturer": "K. A. B. Opare/K.S.O",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "EE 153",
+      "courseName": "",
+      "lecturer": "K. A. B. Opare/K.S.O",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MATH 151 B",
+      "courseName": "",
+      "lecturer": "R. OWUSU",
+      "venue": "NEB-FF1",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MATH 151 B",
+      "courseName": "",
+      "lecturer": "R. OWUSU",
+      "venue": "NEB-FF1",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "FOSS B6",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "FOSS B6",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 161",
+      "courseName": "",
+      "lecturer": "P. O. Tawiah",
+      "venue": "FOSS GF18",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 161",
+      "courseName": "",
+      "lecturer": "P. O. Tawiah",
+      "venue": "FOSS GF18",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "A.R. Ahmed",
+      "venue": "NEB-FF2",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CE 155",
+      "courseName": "",
+      "lecturer": "E. Awuah/M. Brempong",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "CE 155",
+      "courseName": "",
+      "lecturer": "E. Awuah/M. Brempong",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "A.R. Ahmed",
+      "venue": "NEB-FF2",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "A.R. Ahmed",
+      "venue": "NEB-FF2",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    }
+  ]
+}

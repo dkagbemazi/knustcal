@@ -1,0 +1,181 @@
+{
+  "program": "BME",
+  "programName": "Biomedical Engineering",
+  "year": 2,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "MATH 251 A",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "FOSS B4",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MATH 251 A",
+      "courseName": "",
+      "lecturer": "R. E. EGHAN",
+      "venue": "FOSS B4",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "BME 251",
+      "courseName": "",
+      "lecturer": "D. A. Addo",
+      "venue": "PB208",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "BME 285",
+      "courseName": "",
+      "lecturer": "D. A. Y. Agyapong",
+      "venue": "LT",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "BME 285",
+      "courseName": "",
+      "lecturer": "D. A. Y. Agyapong",
+      "venue": "LT",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CENG 291",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "PB020",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CENG 291",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "PB020",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "COE 271",
+      "courseName": "",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "206",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "COE 271",
+      "courseName": "",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "206",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MATH 251 B",
+      "courseName": "",
+      "lecturer": "R. E. EGHAN",
+      "venue": "PB014",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MATH 251 B",
+      "courseName": "",
+      "lecturer": "R. E. EGHAN",
+      "venue": "PB014",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ACF 255",
+      "courseName": "/ECON",
+      "lecturer": "E. Yeboah/P. Owusu Takyi",
+      "venue": "PB014/FOSS B4",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ACF 255",
+      "courseName": "/ECON",
+      "lecturer": "E. Yeboah/P. Owusu Takyi",
+      "venue": "FOSS B4/PB014",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "FC 181",
+      "courseName": "",
+      "lecturer": "H. Osei-Danso",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "FC 181",
+      "courseName": "",
+      "lecturer": "H. Osei-Danso",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "BME 285",
+      "courseName": "",
+      "lecturer": "D. A. Y. Agyapong",
+      "venue": "ECR",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "BME 285",
+      "courseName": "",
+      "lecturer": "D. A. Y. Agyapong",
+      "venue": "ECR",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "BME 251",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "ROOM B",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "BME 251",
+      "courseName": "",
+      "lecturer": "D. A. Addo",
+      "venue": "ROOM B",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    }
+  ]
+}

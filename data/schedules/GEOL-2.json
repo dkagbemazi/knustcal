@@ -1,0 +1,217 @@
+{
+  "program": "GEOL",
+  "programName": "Geological Engineering",
+  "year": 2,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "CE 255",
+      "courseName": "",
+      "lecturer": "J.W. Ampofo",
+      "venue": "PB020",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 255",
+      "courseName": "",
+      "lecturer": "J.W. Ampofo",
+      "venue": "PB020",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 267",
+      "courseName": "",
+      "lecturer": "A. Asare",
+      "venue": "PB201",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GED 267",
+      "courseName": "",
+      "lecturer": "A. Asare",
+      "venue": "PB201",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MATH 251 A",
+      "courseName": "",
+      "lecturer": "F. A. WIREKO",
+      "venue": "FOSS B6",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 251 A",
+      "courseName": "",
+      "lecturer": "F. A. WIREKO",
+      "venue": "FOSS B6",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "GED 251",
+      "courseName": "",
+      "lecturer": "G. C. Amedjoe/M. C.",
+      "venue": "PB208",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "MATH 251 B",
+      "courseName": "",
+      "lecturer": "F.A. WIREKO",
+      "venue": "FOSS B4",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 251 B",
+      "courseName": "",
+      "lecturer": "F.A. WIREKO",
+      "venue": "FOSS B4",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CE 251",
+      "courseName": "",
+      "lecturer": "E. Amponsah",
+      "venue": "303",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 251",
+      "courseName": "",
+      "lecturer": "E. Amponsah",
+      "venue": "303",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GED 251",
+      "courseName": "",
+      "lecturer": "G. C. Amedjoe/M. C.",
+      "venue": "303",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GED 251",
+      "courseName": "",
+      "lecturer": "G. C. Amedjoe/M. C.",
+      "venue": "303",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "CE 255",
+      "courseName": "",
+      "lecturer": "J.W. Ampofo",
+      "venue": "LT",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 255",
+      "courseName": "",
+      "lecturer": "J.W. Ampofo",
+      "venue": "LT",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 253",
+      "courseName": "",
+      "lecturer": "E. Mensah/P. Akabah",
+      "venue": "A110",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GED 253",
+      "courseName": "",
+      "lecturer": "E. Mensah/P. Akabah",
+      "venue": "A110",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GED 251(P)",
+      "courseName": "",
+      "lecturer": "C. G. Amedjoe/ M.C Wilson",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GED 251(P)",
+      "courseName": "",
+      "lecturer": "C. G. Amedjoe/ M.C Wilson",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "CE 251(T)",
+      "courseName": "",
+      "lecturer": "E. Amponsah",
+      "venue": "FOSS GF8",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 251(T)",
+      "courseName": "",
+      "lecturer": "E. Amponsah",
+      "venue": "FOSS GF8",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CENG 291",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "PB020",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CENG 291",
+      "courseName": "",
+      "lecturer": "M. C. Wilson/P.A",
+      "venue": "PB020",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "program": "MARI",
+  "programName": "Marine Engineering",
+  "year": 1,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "PB212",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "PB212",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 157 (P)",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "D/E",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "ME 157 (P)",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "D/E",
+      "day": "Monday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "MME 195",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MME 195",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MME 195",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MME 195",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MME 195",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MME 195",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MATH 151 A",
+      "courseName": "",
+      "lecturer": "G.O. FOSU",
+      "venue": "PB014",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 151 A",
+      "courseName": "",
+      "lecturer": "G.O. FOSU",
+      "venue": "PB014",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ENGL 157",
+      "courseName": "",
+      "lecturer": "P. Yeboah",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ENGL 157",
+      "courseName": "",
+      "lecturer": "P. Yeboah",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "A.R. Ahmed",
+      "venue": "303",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MME 155",
+      "courseName": "",
+      "lecturer": "K. Miezah",
+      "venue": "ROOM B",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MME 155",
+      "courseName": "",
+      "lecturer": "K. Miezah",
+      "venue": "ROOM B",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "FC 181",
+      "courseName": "",
+      "lecturer": "F. M. Newman",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "FC 181",
+      "courseName": "",
+      "lecturer": "F. M. Newman",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "ME 157",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 157",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "304",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "304",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MATH 151 B",
+      "courseName": "",
+      "lecturer": "G.O. FOSU",
+      "venue": "NEB-FF1",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 151 B",
+      "courseName": "",
+      "lecturer": "G.O. FOSU",
+      "venue": "NEB-FF1",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "A.R. Ahmed",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "A.R. Ahmed",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

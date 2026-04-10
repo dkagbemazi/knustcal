@@ -1,0 +1,334 @@
+{
+  "program": "GEOL",
+  "programName": "Geological Engineering",
+  "year": 3,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "GED 365",
+      "courseName": "",
+      "lecturer": "B.A. Brako/ M.C Wilson",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GED 365",
+      "courseName": "",
+      "lecturer": "B.A. Brako/ M.C Wilson",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 365 (P)",
+      "courseName": "",
+      "lecturer": "B.A. Brako / M.C. Wilson.",
+      "venue": "N2",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GED 365 (P)",
+      "courseName": "",
+      "lecturer": "B.A. Brako / M.C. Wilson.",
+      "venue": "N2",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GED 365 (P)",
+      "courseName": "",
+      "lecturer": "B.A. Brako / M.C. Wilson.",
+      "venue": "N2",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CE 359",
+      "courseName": "",
+      "lecturer": "A. C. Amenuvor/S.S.",
+      "venue": "303",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GED 375",
+      "courseName": "",
+      "lecturer": "S. S. R. Gidigasu/A.C",
+      "venue": "PRACTICALS",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "GED 375",
+      "courseName": "",
+      "lecturer": "S. S. R. Gidigasu/A.C",
+      "venue": "PRACTIALS",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "GED 369",
+      "courseName": "",
+      "lecturer": "D.O.B. Nuamah/A.B.",
+      "venue": "PB201",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GED 369",
+      "courseName": "",
+      "lecturer": "D.O.B. Nuamah/A.B.",
+      "venue": "PB201",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 357",
+      "courseName": "",
+      "lecturer": "E. K. Appiah- Adjei/A. B.",
+      "venue": "PB214",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GED 357",
+      "courseName": "",
+      "lecturer": "E. K. Appiah- Adjei/A. B.",
+      "venue": "PB214",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "STAT 253",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "NEB-SF1",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "STAT 253",
+      "courseName": "",
+      "lecturer": "A. Adu",
+      "venue": "NEB-SF1",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GED 357",
+      "courseName": "",
+      "lecturer": "E. K. Appiah- Adjei/A. B.",
+      "venue": "PB001",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GED 357",
+      "courseName": "",
+      "lecturer": "E. K. Appiah- Adjei/A. B.",
+      "venue": "PB001",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CE 359 (P)",
+      "courseName": "",
+      "lecturer": "A. C. Amenuvor/S.S.",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CE 359 (P)",
+      "courseName": "",
+      "lecturer": "A. C. Amenuvor/S.S.",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CE 359 (P)",
+      "courseName": "",
+      "lecturer": "A. C. Amenuvor/S.S.",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GED 375",
+      "courseName": "",
+      "lecturer": "S. S. R. Gidigasu/A.C",
+      "venue": "PB214",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "GED 375",
+      "courseName": "",
+      "lecturer": "S. S. R. Gidigasu/A.C",
+      "venue": "PB214",
+      "day": "Wednesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "CE 359",
+      "courseName": "",
+      "lecturer": "A. C. Amenuvor/S.S.",
+      "venue": "PB201",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 359",
+      "courseName": "",
+      "lecturer": "A. C. Amenuvor/S.S.",
+      "venue": "PB201",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CE 359 (P)",
+      "courseName": "",
+      "lecturer": "A. C. Amenuvor/S.S.",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 359 (P)",
+      "courseName": "",
+      "lecturer": "A. C. Amenuvor/S.S.",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MATH 351",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "FOSS B6",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MATH 351",
+      "courseName": "",
+      "lecturer": "R. N. BORKOR",
+      "venue": "FOSS B6",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GED 369",
+      "courseName": "",
+      "lecturer": "D.O.B. Nuamah/A.B.",
+      "venue": "GIS LAB",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GED 369",
+      "courseName": "",
+      "lecturer": "D.O.B. Nuamah/A.B.",
+      "venue": "GIS LAB",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "GED 351(P)",
+      "courseName": "",
+      "lecturer": "G. Foli / B. A. Brako",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GED 351(P)",
+      "courseName": "",
+      "lecturer": "G. Foli / B. A. Brako",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 351",
+      "courseName": "",
+      "lecturer": "G. Foli / B. A. Brako",
+      "venue": "FOSS B3",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GED 351",
+      "courseName": "",
+      "lecturer": "G. Foli / B. A. Brako",
+      "venue": "303",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GED 351",
+      "courseName": "",
+      "lecturer": "G. Foli / B. A. Brako",
+      "venue": "303",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GED 369",
+      "courseName": "",
+      "lecturer": "D.O.B. Nuamah/A.B.",
+      "venue": "GIS LAB",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GED 369",
+      "courseName": "",
+      "lecturer": "D.O.B. Nuamah/A.B.",
+      "venue": "GIS LAB",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

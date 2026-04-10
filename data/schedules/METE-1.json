@@ -1,0 +1,253 @@
+{
+  "program": "METE",
+  "programName": "Metallurgical Engineering",
+  "year": 1,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "MATH 151 A",
+      "courseName": "",
+      "lecturer": "G. O. FOSU",
+      "venue": "PB214",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 151 A",
+      "courseName": "",
+      "lecturer": "G. O. FOSU",
+      "venue": "PB214",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "D. Kwegyir",
+      "venue": "VCR",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "D. Kwegyir",
+      "venue": "PB008",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "D. Kwegyir",
+      "venue": "PB008",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "METE 151",
+      "courseName": "",
+      "lecturer": "E. T. Tchao",
+      "venue": "LT",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ENGL 157",
+      "courseName": "",
+      "lecturer": "Alhassan",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ENGL 157",
+      "courseName": "",
+      "lecturer": "Alhassan",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "VCR",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "VCR",
+      "day": "Tuesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "MATH 151 B",
+      "courseName": "",
+      "lecturer": "G.O. FOSU",
+      "venue": "PB201",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MATH 151 B",
+      "courseName": "",
+      "lecturer": "G.O. FOSU",
+      "venue": "PB201",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GED 151",
+      "courseName": "",
+      "lecturer": "S. K. Y. Gawu",
+      "venue": "PB012",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GED 151",
+      "courseName": "",
+      "lecturer": "S. K. Y. Gawu",
+      "venue": "PB012",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GED 151 (P)",
+      "courseName": "",
+      "lecturer": "S. K. Y. Gawu",
+      "venue": "PRACTICALS",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GED 151 (P)",
+      "courseName": "",
+      "lecturer": "S. K. Y. Gawu",
+      "venue": "PRACTICALS",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 195",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 195",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 195",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 195",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "VCR",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "VCR",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "METE 151 (P)",
+      "courseName": "",
+      "lecturer": "E. T. Tchao",
+      "venue": "D/E",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "METE 151 (P)",
+      "courseName": "",
+      "lecturer": "E. T. Tchao",
+      "venue": "D/E",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "METE 151 (P)",
+      "courseName": "",
+      "lecturer": "E. T. Tchao",
+      "venue": "D/E",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "METE 151 (P)",
+      "courseName": "",
+      "lecturer": "E. T. Tchao",
+      "venue": "D/E",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "METE 151 (P)",
+      "courseName": "",
+      "lecturer": "E. T. Tchao",
+      "venue": "D/E",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    }
+  ]
+}

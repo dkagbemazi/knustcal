@@ -1,0 +1,226 @@
+{
+  "program": "TEL",
+  "programName": "Telecommunications Engineering",
+  "year": 4,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "TE 471",
+      "courseName": "",
+      "lecturer": "M. S Ellis",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 475",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "NEB-GF1",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 491",
+      "courseName": "",
+      "lecturer": "C. Asiedu",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 491",
+      "courseName": "",
+      "lecturer": "C. Asiedu",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "COE 475",
+      "courseName": "",
+      "lecturer": "K. A. B. Opare",
+      "venue": "PB020",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "COE 475",
+      "courseName": "",
+      "lecturer": "K. A. B. Opare",
+      "venue": "PB020",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "TE 471",
+      "courseName": "",
+      "lecturer": "M. S Ellis",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "TE 471",
+      "courseName": "",
+      "lecturer": "M. S Ellis",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "TE 461",
+      "courseName": "",
+      "lecturer": "J. J. Kponyo",
+      "venue": "PB201",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "TE 481",
+      "courseName": "",
+      "lecturer": "K. A. P. Agyekum",
+      "venue": "PB201",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "TE 481",
+      "courseName": "",
+      "lecturer": "K. A. P. Agyekum",
+      "venue": "PB020",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "TE 481",
+      "courseName": "",
+      "lecturer": "K. A. P. Agyekum",
+      "venue": "PB020",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "TE 461",
+      "courseName": "",
+      "lecturer": "J. J. Kponyo",
+      "venue": "PB214",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "TE 461",
+      "courseName": "",
+      "lecturer": "J. J. Kponyo",
+      "venue": "PB214",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "COE 475",
+      "courseName": "",
+      "lecturer": "K. A. B. Opare",
+      "venue": "NEB-FF2",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "COE 475",
+      "courseName": "",
+      "lecturer": "K. A. B. Opare",
+      "venue": "NEB-FF2",
+      "day": "Wednesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "TE 497",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "TE 497",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "TE 497",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "TE 497",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "TE 497",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "TE 497",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "TE 497",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "TE 497",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

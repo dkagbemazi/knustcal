@@ -1,0 +1,217 @@
+{
+  "program": "AUTO",
+  "programName": "Automobile Engineering",
+  "year": 1,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "MATH 151 A",
+      "courseName": "",
+      "lecturer": "R. OWUSU",
+      "venue": "PB214",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MATH 151 A",
+      "courseName": "",
+      "lecturer": "R. OWUSU",
+      "venue": "PB214",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "PB020",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "PB020",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "AME 167",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "D/E",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AME 167",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "D/E",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "A.R. Ahmed",
+      "venue": "303",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 195",
+      "courseName": "",
+      "lecturer": "G.F.K. Tay",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 195",
+      "courseName": "",
+      "lecturer": "G.F.K. Tay",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ME 195",
+      "courseName": "",
+      "lecturer": "G.F.K. Tay",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 195",
+      "courseName": "",
+      "lecturer": "G.F.K. Tay",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "ENGL 157",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ENGL 157",
+      "courseName": "",
+      "lecturer": "K. Sarfo-Adu",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CE 155",
+      "courseName": "",
+      "lecturer": "E. Awuah",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "CE 155",
+      "courseName": "",
+      "lecturer": "E. Awuah",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "MATH 151 B",
+      "courseName": "",
+      "lecturer": "R. OWUSU",
+      "venue": "NEB-FF1",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "MATH 151 B",
+      "courseName": "",
+      "lecturer": "R. OWUSU",
+      "venue": "NEB-FF1",
+      "day": "Thursday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "AME 167",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "303",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AME 167",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "303",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "PB001",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 159",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "PB001",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "A.R. Ahmed",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "EE 151",
+      "courseName": "",
+      "lecturer": "A.R. Ahmed",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

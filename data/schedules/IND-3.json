@@ -1,0 +1,163 @@
+{
+  "program": "IND",
+  "programName": "Industrial Engineering",
+  "year": 3,
+  "semesterStart": "2024-01-15",
+  "semesterEnd": "2024-05-10",
+  "lastUpdated": "2024-01-10",
+  "courses": [
+    {
+      "courseCode": "STAT 253",
+      "courseName": "",
+      "lecturer": "C. F. A. Yirenkyi",
+      "venue": "NEB-SF1",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "STAT 253",
+      "courseName": "",
+      "lecturer": "C. F. A. Yirenkyi",
+      "venue": "NEB-SF1",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MATH 351",
+      "courseName": "",
+      "lecturer": "G. E. AWASHIE",
+      "venue": "NEB-GF1",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 351",
+      "courseName": "",
+      "lecturer": "G. E. AWASHIE",
+      "venue": "NEB-GF1",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "IE 357",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "304",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "IE 357",
+      "courseName": "",
+      "lecturer": "M. A. Kesse",
+      "venue": "304",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "IE 355",
+      "courseName": "",
+      "lecturer": "G. Takyi",
+      "venue": "303",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "IE 365",
+      "courseName": "",
+      "lecturer": "G. Takyi",
+      "venue": "A110",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "IE 365",
+      "courseName": "",
+      "lecturer": "G. Takyi",
+      "venue": "A110",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "IE 363",
+      "courseName": "",
+      "lecturer": "S. M. Sackey",
+      "venue": "PB212",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "IE 363",
+      "courseName": "",
+      "lecturer": "S. M. Sackey",
+      "venue": "PB212",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "IE 355",
+      "courseName": "",
+      "lecturer": "G. Takyi",
+      "venue": "A110",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "IE 355",
+      "courseName": "",
+      "lecturer": "G. Takyi",
+      "venue": "A110",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "IE 351",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "PB001",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "IE 351",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "PB001",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "IE 367",
+      "courseName": "",
+      "lecturer": "C. Asiedu",
+      "venue": "N1",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "IE 367",
+      "courseName": "",
+      "lecturer": "C. Asiedu",
+      "venue": "N1",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}
