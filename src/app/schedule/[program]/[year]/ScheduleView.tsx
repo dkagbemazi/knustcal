@@ -1,56 +1,144 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
 import { Course } from "@/lib/types";
-import WeekTimeline from "@/components/WeekTimeline";
-import DayView from "@/components/DayView";
+import {
+  classesPerDay,
+  currentDayName,
+  findCurrentClass,
+  findNextClass,
+} from "@/lib/format";
+import TopBar from "@/components/TopBar";
+import UpNextCard from "@/components/UpNextCard";
+import DayStrip from "@/components/DayStrip";
+import Agenda from "@/components/Agenda";
+import WeekMap from "@/components/WeekMap";
+import CourseSheet from "@/components/CourseSheet";
+import ExportSheet from "@/components/ExportSheet";
+import { Icon } from "@/components/Icon";
 
-export default function ScheduleView({ courses }: { courses: Course[] }) {
-  const [view, setView] = useState<"day" | "week">("day");
-  const [isMobile, setIsMobile] = useState(true);
+export default function ScheduleView({
+  programCode,
+  programName,
+  year,
+  courses,
+  semesterLabel,
+}: {
+  programCode: string;
+  programName: string;
+  year: number;
+  courses: Course[];
+  semesterLabel: string;
+}) {
+  const router = useRouter();
+  const today = currentDayName();
+  const [selectedDay, setSelectedDay] = useState(today);
+  const [layout, setLayout] = useState<"agenda" | "week">("agenda");
+  const [selectedCourse, setSelectedCourse] = useState<Course | null>(null);
+  const [exportOpen, setExportOpen] = useState(false);
 
-  useEffect(() => {
-    const checkMobile = () => setIsMobile(window.innerWidth < 768);
-    checkMobile();
-    window.addEventListener("resize", checkMobile);
-    return () => window.removeEventListener("resize", checkMobile);
-  }, []);
+  const counts = useMemo(() => classesPerDay(courses), [courses]);
+  const dayCourses = useMemo(
+    () => courses.filter((c) => c.day === selectedDay),
+    [courses, selectedDay]
+  );
 
-  // Default to day view on mobile, week view on desktop
-  useEffect(() => {
-    setView(isMobile ? "day" : "week");
-  }, [isMobile]);
+  // Up Next — based on real "now"; if today has no classes, look forward
+  const current = useMemo(() => findCurrentClass(courses), [courses]);
+  const next = useMemo(() => current || findNextClass(courses), [courses, current]);
 
   return (
-    <div>
-      {/* View toggle */}
-      <div className="flex gap-1 mb-4">
+    <div className="scroll-y">
+      <TopBar
+        title={programName}
+        subtitle={`Year ${year} · ${semesterLabel}`}
+        onBack={() => router.push("/")}
+        rightSlot={
+          <>
+            <button
+              className="icon-btn"
+              onClick={() => setLayout(layout === "agenda" ? "week" : "agenda")}
+              aria-label="Toggle layout"
+            >
+              {layout === "agenda" ? <Icon.Grid /> : <Icon.List />}
+            </button>
+            <button
+              className="icon-btn"
+              onClick={() => setExportOpen(true)}
+              aria-label="Calendar export"
+            >
+              <Icon.Download />
+            </button>
+          </>
+        }
+      />
+
+      {/* Up Next hero */}
+      <UpNextCard course={next} isCurrent={!!current} />
+
+      {/* Subscribe CTA strip */}
+      <div className="todaystrip">
+        <span className="todaystrip-dot" />
+        <div className="todaystrip-text" style={{ flex: 1 }}>
+          <strong>{courses.length} sessions</strong> this week
+        </div>
         <button
-          onClick={() => setView("day")}
-          className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
-            view === "day"
-              ? "bg-gray-900 text-white"
-              : "bg-gray-100 text-gray-600 hover:bg-gray-200"
-          }`}
+          className="btn btn-outline"
+          style={{ padding: "8px 12px", fontSize: 12, borderRadius: 10 }}
+          onClick={() => setExportOpen(true)}
         >
-          Day
-        </button>
-        <button
-          onClick={() => setView("week")}
-          className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-colors ${
-            view === "week"
-              ? "bg-gray-900 text-white"
-              : "bg-gray-100 text-gray-600 hover:bg-gray-200"
-          }`}
-        >
-          Week
+          Add to calendar
         </button>
       </div>
 
-      {view === "day" ? (
-        <DayView courses={courses} />
+      {layout === "agenda" ? (
+        <>
+          <div className="section-h">
+            <div className="title">This week</div>
+            <div className="meta mono">Mon – Fri</div>
+          </div>
+          <DayStrip
+            counts={counts}
+            selected={selectedDay}
+            onSelect={setSelectedDay}
+            todayName={today}
+          />
+
+          <div className="section-h">
+            <div className="title">{selectedDay}</div>
+            <div className="meta mono">
+              {dayCourses.length} {dayCourses.length === 1 ? "class" : "classes"}
+            </div>
+          </div>
+
+          <Agenda courses={dayCourses} onCourseClick={setSelectedCourse} />
+        </>
       ) : (
-        <WeekTimeline courses={courses} />
+        <>
+          <div className="section-h">
+            <div className="title">Week overview</div>
+            <div className="meta mono">{courses.length} sessions</div>
+          </div>
+          <WeekMap courses={courses} onCourseClick={setSelectedCourse} />
+        </>
+      )}
+
+      <div className="spacer-lg" />
+
+      {selectedCourse && (
+        <CourseSheet
+          course={selectedCourse}
+          onClose={() => setSelectedCourse(null)}
+        />
+      )}
+
+      {exportOpen && (
+        <ExportSheet
+          program={programCode}
+          year={year}
+          onClose={() => setExportOpen(false)}
+        />
       )}
     </div>
   );
