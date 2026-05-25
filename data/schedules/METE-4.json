@@ -2,180 +2,171 @@
   "program": "METE",
   "programName": "Metallurgical Engineering",
   "year": 4,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-01-12",
+  "semesterEnd": "2026-05-08",
+  "lastUpdated": "2026-05-25",
   "courses": [
     {
-      "courseCode": "METE 453",
+      "courseCode": "MSE 458",
       "courseName": "",
-      "lecturer": "E. K. Arthur",
-      "venue": "NEB-FF2",
-      "day": "Monday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "METE 453",
-      "courseName": "",
-      "lecturer": "",
-      "venue": "NEB-FF2",
+      "lecturer": "A. A. Adjaottor",
+      "venue": "PB214",
       "day": "Monday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "ME 491",
+      "courseCode": "MSE 458",
       "courseName": "",
-      "lecturer": "L. Dzifa",
-      "venue": "ENG AUDIT",
+      "lecturer": "A. A. Adjaottor",
+      "venue": "PB214",
       "day": "Monday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "ME 491",
+      "courseCode": "METE 452",
       "courseName": "",
-      "lecturer": "L. Dzifa",
-      "venue": "ENG AUDIT",
-      "day": "Monday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "METE 457",
-      "courseName": "",
-      "lecturer": "A. Andrews",
-      "venue": "VSLA",
+      "lecturer": "H. Agbe",
+      "venue": "PB212",
       "day": "Tuesday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "MSE 457",
-      "courseName": "",
-      "lecturer": "S. Kwofie/F.O. Agyemang",
-      "venue": "ENG AUDIT",
-      "day": "Tuesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "MSE 457",
-      "courseName": "",
-      "lecturer": "S. Kwofie/F.O. Agyemang",
-      "venue": "ENG AUDIT",
-      "day": "Tuesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "METE 451",
-      "courseName": "",
-      "lecturer": "B. Koomson",
-      "venue": "PB020",
-      "day": "Wednesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "METE 451",
-      "courseName": "",
-      "lecturer": "B. Koomson",
-      "venue": "PB020",
-      "day": "Wednesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "METE 457",
-      "courseName": "",
-      "lecturer": "A. Andrews",
-      "venue": "NEB-SF1",
-      "day": "Thursday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "METE 457",
+      "courseCode": "METE 452",
       "courseName": "",
-      "lecturer": "A. Andrews",
-      "venue": "NEB-SF1",
-      "day": "Thursday",
+      "lecturer": "H. Agbe",
+      "venue": "PB212",
+      "day": "Tuesday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "METE 451",
+      "courseCode": "MSE 452",
       "courseName": "",
       "lecturer": "B. Koomson",
-      "venue": "304",
-      "day": "Thursday",
+      "venue": "NEB-FF2",
+      "day": "Tuesday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "MSE 457",
+      "courseCode": "MSE 452",
       "courseName": "",
-      "lecturer": "S. Kwofie/F.O. Agyemang",
-      "venue": "NEB-SF1",
-      "day": "Friday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "METE 497",
-      "courseName": "",
-      "lecturer": "All Lecturers",
-      "venue": "PROJECT",
-      "day": "Friday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "METE 497",
-      "courseName": "",
-      "lecturer": "All Lecturers",
-      "venue": "PROJECT",
-      "day": "Friday",
+      "lecturer": "B. Koomson",
+      "venue": "NEB-FF2",
+      "day": "Tuesday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "METE 497",
+      "courseCode": "MSE 456",
       "courseName": "",
-      "lecturer": "",
-      "venue": "PROJECT",
-      "day": "Friday",
+      "lecturer": "E. K. Arthur",
+      "venue": "PB214",
+      "day": "Tuesday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "METE 497",
+      "courseCode": "MSE 456",
       "courseName": "",
-      "lecturer": "All Lecturers",
-      "venue": "PROJECT",
-      "day": "Friday",
+      "lecturer": "E. K. Arthur",
+      "venue": "PB214",
+      "day": "Tuesday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "METE 497",
+      "courseCode": "MSE 458",
       "courseName": "",
-      "lecturer": "All Lecturers",
-      "venue": "PROJECT",
-      "day": "Friday",
-      "startTime": "15:00",
-      "endTime": "15:55"
+      "lecturer": "A. A. Adjaottor",
+      "venue": "PB020",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
     },
     {
-      "courseCode": "METE 497",
+      "courseCode": "MSE 458",
       "courseName": "",
-      "lecturer": "All Lecturers",
+      "lecturer": "A. A. Adjaottor",
+      "venue": "PB020",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MSE 452",
+      "courseName": "",
+      "lecturer": "B. Koomson",
+      "venue": "PB214",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MSE 456",
+      "courseName": "",
+      "lecturer": "E. K. Arthur",
+      "venue": "NEB-FF2",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 492",
+      "courseName": "",
+      "lecturer": "Lena Dzifa",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 492",
+      "courseName": "",
+      "lecturer": "Lena Dzifa",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "METE 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
       "venue": "PROJECT",
       "day": "Friday",
-      "startTime": "16:00",
-      "endTime": "16:55"
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "METE 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "METE 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "METE 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
     }
   ]
 }

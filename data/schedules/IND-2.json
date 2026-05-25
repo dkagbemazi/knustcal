@@ -2,198 +2,198 @@
   "program": "IND",
   "programName": "Industrial Engineering",
   "year": 2,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-01-12",
+  "semesterEnd": "2026-05-08",
+  "lastUpdated": "2026-05-25",
   "courses": [
     {
-      "courseCode": "ME 281",
+      "courseCode": "ENGL 264",
       "courseName": "",
-      "lecturer": "S. Boahen",
-      "venue": "N1",
+      "lecturer": "P. Yeboah",
+      "venue": "304",
       "day": "Monday",
-      "startTime": "15:00",
-      "endTime": "15:55"
+      "startTime": "09:00",
+      "endTime": "09:55"
     },
     {
-      "courseCode": "ME 281",
+      "courseCode": "ME 252",
       "courseName": "",
-      "lecturer": "S. Boahen",
-      "venue": "N1",
-      "day": "Monday",
-      "startTime": "16:00",
-      "endTime": "16:55"
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LT",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
     },
     {
-      "courseCode": "ME 255",
+      "courseCode": "ME 252",
       "courseName": "",
-      "lecturer": "D. E. K. Dzebre",
-      "venue": "PB001",
-      "day": "Monday",
-      "startTime": "17:00",
-      "endTime": "17:55"
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LT",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
     },
     {
-      "courseCode": "ME 255",
+      "courseCode": "ME 264",
       "courseName": "",
-      "lecturer": "D. E. K. Dzebre",
-      "venue": "PB001",
-      "day": "Monday",
-      "startTime": "18:00",
-      "endTime": "18:55"
+      "lecturer": "J. Ampofo",
+      "venue": "LT",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
     },
     {
-      "courseCode": "MATH 251 A",
+      "courseCode": "ME 264",
       "courseName": "",
-      "lecturer": "F. A. WIREKO",
-      "venue": "FOSS B6",
+      "lecturer": "J. Ampofo",
+      "venue": "LT",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "F.A. Wireko",
+      "venue": "FOSS B4",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "F.A. Wireko",
+      "venue": "FOSS B4",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "IE 296",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LAB",
       "day": "Tuesday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "MATH 251 A",
+      "courseCode": "IE 296",
       "courseName": "",
-      "lecturer": "F. A. WIREKO",
-      "venue": "FOSS B6",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LAB",
       "day": "Tuesday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "CENG 291",
+      "courseCode": "MME 274",
       "courseName": "",
-      "lecturer": "F. K. A. Nyarko",
-      "venue": "ENG AUDIT",
-      "day": "Tuesday",
-      "startTime": "17:00",
-      "endTime": "17:55"
-    },
-    {
-      "courseCode": "CENG 291",
-      "courseName": "",
-      "lecturer": "F. K. A. Nyarko",
-      "venue": "ENG AUDIT",
-      "day": "Tuesday",
-      "startTime": "18:00",
-      "endTime": "18:55"
-    },
-    {
-      "courseCode": "ME 255",
-      "courseName": "",
-      "lecturer": "D. E. K. Dzebre",
+      "lecturer": "P.Y. Andoh",
       "venue": "VSLA",
       "day": "Wednesday",
-      "startTime": "15:00",
-      "endTime": "15:55"
+      "startTime": "10:30",
+      "endTime": "11:25"
     },
     {
-      "courseCode": "MATH 251 B",
+      "courseCode": "MME 274",
       "courseName": "",
-      "lecturer": "F. A. WIREKO",
-      "venue": "FOSS B6",
+      "lecturer": "P.Y. Andoh",
+      "venue": "VSLA",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 266",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "304",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 266",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "304",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "F.A. Wireko",
+      "venue": "NEB-SF",
       "day": "Thursday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "MATH 251 B",
+      "courseCode": "MATH 252 B",
       "courseName": "",
-      "lecturer": "F. A. WIREKO",
-      "venue": "FOSS B6",
+      "lecturer": "F.A. Wireko",
+      "venue": "NEB-SF",
       "day": "Thursday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "ME 259",
+      "courseCode": "IE 270",
       "courseName": "",
-      "lecturer": "G. K. K. Ayetor",
-      "venue": "MAIN LIB. LAB",
+      "lecturer": "S. Boahen",
+      "venue": "FOSS B3",
       "day": "Thursday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "ME 259",
+      "courseCode": "MME 264",
       "courseName": "",
-      "lecturer": "G. K. K. Ayetor",
-      "venue": "MAIN LIB. LAB",
+      "lecturer": "J. Ampofo",
+      "venue": "FOSS B3",
       "day": "Thursday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "ME 261",
+      "courseCode": "ME 270",
       "courseName": "",
-      "lecturer": "J. Ampofo",
-      "venue": "FOSS B6",
-      "day": "Thursday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "ME 261",
-      "courseName": "",
-      "lecturer": "J. Ampofo",
-      "venue": "FOSS B6",
-      "day": "Thursday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "ME 251",
-      "courseName": "",
-      "lecturer": "B. Baah",
-      "venue": "LT",
+      "lecturer": "S. Boahen",
+      "venue": "VSLA",
       "day": "Friday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "ME 251",
+      "courseCode": "ME 270",
       "courseName": "",
-      "lecturer": "B. Baah",
-      "venue": "LT",
+      "lecturer": "S. Boahen",
+      "venue": "VSLA",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "ENGL 263",
+      "courseCode": "IE 274",
       "courseName": "",
-      "lecturer": "J. P. Kuttiero",
-      "venue": "ENG AUDIT",
+      "lecturer": "P.Y. Andoh",
+      "venue": "VSLA",
       "day": "Friday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "IE 295",
+      "courseCode": "ME 274",
       "courseName": "",
-      "lecturer": "K. O. Amoabeng",
-      "venue": "LAB",
+      "lecturer": "",
+      "venue": "PB012",
       "day": "Friday",
       "startTime": "11:30",
       "endTime": "12:25"
-    },
-    {
-      "courseCode": "IE 295",
-      "courseName": "",
-      "lecturer": "",
-      "venue": "LAB",
-      "day": "Friday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "IE 295",
-      "courseName": "",
-      "lecturer": "K. O. Amoabeng",
-      "venue": "LAB",
-      "day": "Friday",
-      "startTime": "14:00",
-      "endTime": "14:55"
     }
   ]
 }

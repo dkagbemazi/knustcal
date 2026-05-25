@@ -263,7 +263,18 @@ def main():
     parser.add_argument(
         "--output", default="../data/schedules/", help="Output directory for JSON files"
     )
+    parser.add_argument(
+        "--semester-start", default="2026-01-12", help="Teaching start date (YYYY-MM-DD)"
+    )
+    parser.add_argument(
+        "--semester-end", default="2026-05-08", help="Semester end date (YYYY-MM-DD)"
+    )
+    parser.add_argument(
+        "--last-updated", default=None, help="lastUpdated date (defaults to today)"
+    )
     args = parser.parse_args()
+
+    last_updated = args.last_updated or __import__("datetime").date.today().isoformat()
 
     os.makedirs(args.output, exist_ok=True)
 
@@ -296,9 +307,9 @@ def main():
             "program": program_code,
             "programName": program_name,
             "year": year,
-            "semesterStart": "2024-01-15",
-            "semesterEnd": "2024-05-10",
-            "lastUpdated": "2024-01-10",
+            "semesterStart": args.semester_start,
+            "semesterEnd": args.semester_end,
+            "lastUpdated": last_updated,
             "courses": all_courses,
         }
 
