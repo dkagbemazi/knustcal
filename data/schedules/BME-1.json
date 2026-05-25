@@ -2,252 +2,162 @@
   "program": "BME",
   "programName": "Biomedical Engineering",
   "year": 1,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-05-25",
   "courses": [
     {
-      "courseCode": "COE 181",
+      "courseCode": "PHY 154",
       "courseName": "",
-      "lecturer": "K. O.K Sarkodie",
-      "venue": "VCR",
+      "lecturer": "R. M. Noye",
+      "venue": "ROOM G01",
       "day": "Monday",
-      "startTime": "08:00",
-      "endTime": "08:55"
+      "startTime": "13:00",
+      "endTime": "13:55"
     },
     {
-      "courseCode": "COE 181",
+      "courseCode": "PHY 154",
       "courseName": "",
-      "lecturer": "K. O.K Sarkodie",
-      "venue": "VCR",
+      "lecturer": "R. M. Noye",
+      "venue": "ROOM G01",
       "day": "Monday",
-      "startTime": "09:00",
-      "endTime": "09:55"
+      "startTime": "14:00",
+      "endTime": "14:55"
     },
     {
-      "courseCode": "ENGL 157",
+      "courseCode": "ENGL 158",
       "courseName": "",
-      "lecturer": "P.O Yeboah",
+      "lecturer": "Z. Osei",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "Z. Osei",
       "venue": "ENG AUDIT",
       "day": "Monday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "ENGL 157",
+      "courseCode": "SOC 152",
       "courseName": "",
-      "lecturer": "P.O Yeboah",
-      "venue": "ENG AUDIT",
-      "day": "Monday",
-      "startTime": "17:00",
-      "endTime": "17:55"
-    },
-    {
-      "courseCode": "COE 153",
-      "courseName": "",
-      "lecturer": "D. A Addo",
-      "venue": "LAB",
+      "lecturer": "O. K. J. R. Kwabena",
+      "venue": "PB012",
       "day": "Tuesday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "COE 153",
+      "courseCode": "SOC 152",
       "courseName": "",
-      "lecturer": "D. A Addo",
-      "venue": "LAB",
+      "lecturer": "O. K. J. R. Kwabena",
+      "venue": "PB012",
       "day": "Tuesday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "COE 153",
+      "courseCode": "COE 152",
       "courseName": "",
-      "lecturer": "D. A Addo",
-      "venue": "LAB",
+      "lecturer": "D. A. Addo",
+      "venue": "PB020",
       "day": "Tuesday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "COE 153",
+      "courseCode": "COE 152",
       "courseName": "",
-      "lecturer": "D. A Addo",
-      "venue": "LAB",
+      "lecturer": "D. A. Addo",
+      "venue": "PB020",
       "day": "Tuesday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "COE 153",
+      "courseCode": "BME 166",
       "courseName": "",
-      "lecturer": "",
-      "venue": "LAB",
+      "lecturer": "Charles Apprey",
+      "venue": "PB020",
       "day": "Tuesday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "COE 153",
+      "courseCode": "BME 166",
       "courseName": "",
-      "lecturer": "D. A Addo",
-      "venue": "LAB",
+      "lecturer": "Charles Apprey",
+      "venue": "PB020",
       "day": "Tuesday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "COE 153",
+      "courseCode": "MATH 152 A",
       "courseName": "",
-      "lecturer": "D. A Addo",
-      "venue": "LAB",
-      "day": "Tuesday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "COE 153",
-      "courseName": "",
-      "lecturer": "D. A Addo",
-      "venue": "LAB",
-      "day": "Tuesday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "COE 153",
-      "courseName": "",
-      "lecturer": "D. A Addo",
-      "venue": "LAB",
-      "day": "Tuesday",
-      "startTime": "17:00",
-      "endTime": "17:55"
-    },
-    {
-      "courseCode": "MATH 151 A",
-      "courseName": "",
-      "lecturer": "J. K. K. ASAMOAH",
-      "venue": "PB214",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "NEB-GF",
       "day": "Wednesday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "MATH 151 A",
+      "courseCode": "MATH 152 A",
       "courseName": "",
-      "lecturer": "J. K. K. ASAMOAH",
-      "venue": "PB214",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "NEB-GF",
       "day": "Wednesday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "ME 159",
+      "courseCode": "MATH 152 B",
       "courseName": "",
-      "lecturer": "F. K. A. Nyarko",
-      "venue": "PB212",
-      "day": "Wednesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "ME 159",
-      "courseName": "",
-      "lecturer": "F. K. A. Nyarko",
-      "venue": "PB212",
-      "day": "Wednesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "COE 181",
-      "courseName": "",
-      "lecturer": "K. O.K Sarkodie",
-      "venue": "PB008",
-      "day": "Wednesday",
-      "startTime": "18:00",
-      "endTime": "18:55"
-    },
-    {
-      "courseCode": "ME 161",
-      "courseName": "",
-      "lecturer": "K. O. Amoabeng",
-      "venue": "A110",
-      "day": "Thursday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "ME 161",
-      "courseName": "",
-      "lecturer": "K. O. Amoabeng",
-      "venue": "A110",
-      "day": "Thursday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "BME 161",
-      "courseName": "",
-      "lecturer": "P. Adjei",
-      "venue": "NEB-FF2",
-      "day": "Thursday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "BME 161",
-      "courseName": "",
-      "lecturer": "P. Adjei",
-      "venue": "NEB-FF2",
-      "day": "Thursday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "MATH 151 B",
-      "courseName": "",
-      "lecturer": "",
-      "venue": "PB020",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "NEB-FF1",
       "day": "Thursday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "MATH 151 B",
+      "courseCode": "MATH 152 B",
       "courseName": "",
-      "lecturer": "J. K. K. ASAMOAH",
-      "venue": "PB020",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "NEB-FF1",
       "day": "Thursday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "ME 159",
+      "courseCode": "ME 166",
       "courseName": "",
-      "lecturer": "F. K. A. Nyarko",
-      "venue": "PB201",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "NEB-FF2",
       "day": "Friday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "ME 159",
+      "courseCode": "ME 166",
       "courseName": "",
-      "lecturer": "F. K. A. Nyarko",
-      "venue": "PB201",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "NEB-FF2",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "ME 161",
+      "courseCode": "COE 152",
       "courseName": "",
-      "lecturer": "K. O. Amoabeng",
-      "venue": "PB208",
+      "lecturer": "D. A. Addo",
+      "venue": "LAB",
       "day": "Friday",
-      "startTime": "15:00",
-      "endTime": "15:55"
+      "startTime": "10:30",
+      "endTime": "11:25"
     }
   ]
 }

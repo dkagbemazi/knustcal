@@ -2,216 +2,207 @@
   "program": "TEL",
   "programName": "Telecommunications Engineering",
   "year": 1,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-05-25",
   "courses": [
     {
-      "courseCode": "ME 159",
+      "courseCode": "EE 152",
       "courseName": "",
-      "lecturer": "G. F. K. Tay",
-      "venue": "PB008",
+      "lecturer": "E.A. Affum",
+      "venue": "PB201",
       "day": "Monday",
-      "startTime": "13:00",
-      "endTime": "13:55"
+      "startTime": "08:00",
+      "endTime": "08:55"
     },
     {
-      "courseCode": "ME 159",
+      "courseCode": "EE 152",
       "courseName": "",
-      "lecturer": "G. F. K. Tay",
-      "venue": "PB008",
+      "lecturer": "E.A. Affum",
+      "venue": "PB201",
       "day": "Monday",
-      "startTime": "14:00",
-      "endTime": "14:55"
+      "startTime": "09:00",
+      "endTime": "09:55"
     },
     {
-      "courseCode": "ENGL 157",
+      "courseCode": "ENGL 158",
       "courseName": "",
-      "lecturer": "P. O. Yeboah",
+      "lecturer": "Alhassan",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "Alhassan",
       "venue": "ENG AUDIT",
       "day": "Monday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "ENGL 157",
+      "courseCode": "EE 152",
       "courseName": "",
-      "lecturer": "P. O. Yeboah",
-      "venue": "ENG AUDIT",
+      "lecturer": "E.A. Affum",
+      "venue": "LAB",
       "day": "Monday",
       "startTime": "17:00",
       "endTime": "17:55"
     },
     {
-      "courseCode": "MATH 151 A",
+      "courseCode": "EE 188",
       "courseName": "",
-      "lecturer": "R. OWUSU",
-      "venue": "NEB-FF1",
+      "lecturer": "K.S.O Kwakye",
+      "venue": "PB008",
       "day": "Tuesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
+      "startTime": "08:00",
+      "endTime": "08:55"
     },
     {
-      "courseCode": "MATH 151 A",
+      "courseCode": "EE 188",
       "courseName": "",
-      "lecturer": "R. OWUSU",
-      "venue": "NEB-FF1",
+      "lecturer": "K.S.O Kwakye",
+      "venue": "PB008",
       "day": "Tuesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
+      "startTime": "09:00",
+      "endTime": "09:55"
     },
     {
-      "courseCode": "ME 161",
+      "courseCode": "TE 156",
       "courseName": "",
-      "lecturer": "",
-      "venue": "PB014",
+      "lecturer": "J.O. Agyemang",
+      "venue": "PB201",
       "day": "Tuesday",
-      "startTime": "13:00",
-      "endTime": "13:55"
+      "startTime": "15:00",
+      "endTime": "15:55"
     },
     {
-      "courseCode": "EE 151",
+      "courseCode": "TE 156",
       "courseName": "",
-      "lecturer": "A.R. Ahmed",
-      "venue": "PB208",
+      "lecturer": "J.O. Agyemang",
+      "venue": "PB201",
       "day": "Tuesday",
-      "startTime": "14:00",
-      "endTime": "14:55"
+      "startTime": "16:00",
+      "endTime": "16:55"
     },
     {
-      "courseCode": "EE 153",
+      "courseCode": "MATH 152 A",
       "courseName": "",
-      "lecturer": "K. A. B. Opare/K.S.O",
-      "venue": "LAB",
+      "lecturer": "E. ABEKAH",
+      "venue": "PB201",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "E. ABEKAH",
+      "venue": "PB201",
+      "day": "Tuesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "EE 188",
+      "courseName": "",
+      "lecturer": "K.S.O Kwakye",
+      "venue": "NEB-FF2",
       "day": "Wednesday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "EE 153",
+      "courseCode": "PSYC 154",
       "courseName": "",
-      "lecturer": "K. A. B. Opare/K.S.O",
-      "venue": "LAB",
-      "day": "Wednesday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "EE 153",
-      "courseName": "",
-      "lecturer": "K. A. B. Opare/K.S.O",
-      "venue": "LAB",
+      "lecturer": "E.A.S Fordjour",
+      "venue": "LT",
       "day": "Wednesday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "EE 153",
+      "courseCode": "PSYC 154",
       "courseName": "",
-      "lecturer": "K. A. B. Opare/K.S.O",
-      "venue": "LAB",
+      "lecturer": "E.A.S Fordjour",
+      "venue": "LT",
       "day": "Wednesday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "MATH 151 B",
+      "courseCode": "MATH 152 B",
       "courseName": "",
-      "lecturer": "R. OWUSU",
-      "venue": "NEB-FF1",
+      "lecturer": "E. ABEKAH",
+      "venue": "PB001",
       "day": "Wednesday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "MATH 151 B",
+      "courseCode": "MATH 152 B",
       "courseName": "",
-      "lecturer": "R. OWUSU",
-      "venue": "NEB-FF1",
+      "lecturer": "E. ABEKAH",
+      "venue": "PB001",
       "day": "Wednesday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "ME 159",
+      "courseCode": "TE 152",
       "courseName": "",
-      "lecturer": "G. F. K. Tay",
-      "venue": "FOSS B6",
-      "day": "Wednesday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "ME 159",
-      "courseName": "",
-      "lecturer": "G. F. K. Tay",
-      "venue": "FOSS B6",
+      "lecturer": "K.S.O.Kwakye",
+      "venue": "LT",
       "day": "Wednesday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "ME 161",
+      "courseCode": "TE 152",
       "courseName": "",
-      "lecturer": "P. O. Tawiah",
-      "venue": "FOSS GF18",
-      "day": "Thursday",
-      "startTime": "10:30",
-      "endTime": "11:25"
+      "lecturer": "K.S.O.Kwakye",
+      "venue": "LT",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
     },
     {
-      "courseCode": "ME 161",
+      "courseCode": "TE 158",
       "courseName": "",
-      "lecturer": "P. O. Tawiah",
-      "venue": "FOSS GF18",
-      "day": "Thursday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "EE 151",
-      "courseName": "",
-      "lecturer": "A.R. Ahmed",
-      "venue": "NEB-FF2",
+      "lecturer": "J.O. Agyemang",
+      "venue": "PB001",
       "day": "Thursday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "CE 155",
+      "courseCode": "TE 158",
       "courseName": "",
-      "lecturer": "E. Awuah/M. Brempong",
-      "venue": "ENG AUDIT",
+      "lecturer": "J.O. Agyemang",
+      "venue": "PB001",
       "day": "Thursday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "CE 155",
+      "courseCode": "MATH 152 B",
       "courseName": "",
-      "lecturer": "E. Awuah/M. Brempong",
-      "venue": "ENG AUDIT",
+      "lecturer": "E. ABEKAH",
+      "venue": "PB201",
       "day": "Thursday",
-      "startTime": "16:00",
-      "endTime": "16:55"
+      "startTime": "17:00",
+      "endTime": "17:55"
     },
     {
-      "courseCode": "EE 151",
+      "courseCode": "MATH 152 B",
       "courseName": "",
-      "lecturer": "A.R. Ahmed",
-      "venue": "NEB-FF2",
-      "day": "Friday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "EE 151",
-      "courseName": "",
-      "lecturer": "A.R. Ahmed",
-      "venue": "NEB-FF2",
-      "day": "Friday",
-      "startTime": "09:00",
-      "endTime": "09:55"
+      "lecturer": "E. ABEKAH",
+      "venue": "PB201",
+      "day": "Thursday",
+      "startTime": "18:00",
+      "endTime": "18:55"
     }
   ]
 }

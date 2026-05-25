@@ -2,207 +2,189 @@
   "program": "PCE",
   "programName": "Petrochemical Engineering",
   "year": 2,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-05-25",
   "courses": [
     {
-      "courseCode": "CHE 257",
+      "courseCode": "CHE 258",
       "courseName": "",
-      "lecturer": "P. Boakye",
-      "venue": "PB014",
+      "lecturer": "L. Darkwa",
+      "venue": "N1",
       "day": "Monday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "CHE 251",
+      "courseCode": "CHE 258",
       "courseName": "",
-      "lecturer": "",
-      "venue": "PB012",
+      "lecturer": "L. Darkwa",
+      "venue": "N1",
       "day": "Monday",
-      "startTime": "13:00",
-      "endTime": "13:55"
+      "startTime": "09:00",
+      "endTime": "09:55"
     },
     {
-      "courseCode": "CHE 251",
+      "courseCode": "CHE 256",
       "courseName": "",
       "lecturer": "G. Ohemeng- Boahen",
-      "venue": "PB012",
+      "venue": "304",
       "day": "Monday",
-      "startTime": "14:00",
-      "endTime": "14:55"
+      "startTime": "10:30",
+      "endTime": "11:25"
     },
     {
-      "courseCode": "MATH 251 A",
+      "courseCode": "CHE 256",
       "courseName": "",
-      "lecturer": "R. E EGHAN",
-      "venue": "FOSS B6",
+      "lecturer": "G. Ohemeng- Boahen",
+      "venue": "304",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CHE 258",
+      "courseName": "",
+      "lecturer": "L. Darkwah",
+      "venue": "PB014",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "R. E. Eghan",
+      "venue": "NEB-TF",
       "day": "Tuesday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "MATH 251 A",
+      "courseCode": "MATH 252 A",
       "courseName": "",
-      "lecturer": "R. E EGHAN",
-      "venue": "FOSS B6",
+      "lecturer": "R. E. Eghan",
+      "venue": "NEB-TF",
       "day": "Tuesday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "CHE 255",
+      "courseCode": "CHE 254",
       "courseName": "",
       "lecturer": "E. S. Dogbe",
-      "venue": "A110",
+      "venue": "206",
       "day": "Tuesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
+      "startTime": "15:00",
+      "endTime": "15:55"
     },
     {
-      "courseCode": "CHE 255",
+      "courseCode": "CHE 254",
       "courseName": "",
       "lecturer": "E. S. Dogbe",
-      "venue": "A110",
-      "day": "Tuesday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "CHE 261",
-      "courseName": "",
-      "lecturer": "J. Bonsu",
-      "venue": "303",
+      "venue": "206",
       "day": "Tuesday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "CHE 261",
+      "courseCode": "CHEM 280",
       "courseName": "",
-      "lecturer": "J. Bonsu",
-      "venue": "303",
-      "day": "Tuesday",
-      "startTime": "17:00",
-      "endTime": "17:55"
+      "lecturer": "F. Opoku/C. R. Kwawu",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
     },
     {
-      "courseCode": "CHE 257",
+      "courseCode": "CHEM 280",
       "courseName": "",
-      "lecturer": "P. Boakye",
-      "venue": "LT",
+      "lecturer": "F. Opoku/C. R. Kwawu",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CHEM 280",
+      "courseName": "",
+      "lecturer": "F. Opoku/C. R. Kwawu",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CHEM 280",
+      "courseName": "",
+      "lecturer": "F. Opoku/C. R. Kwawu",
+      "venue": "LAB",
       "day": "Wednesday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "CHE 257",
+      "courseCode": "CHE 252",
       "courseName": "",
-      "lecturer": "",
-      "venue": "LT",
+      "lecturer": "G. Ohemeng- Boahen",
+      "venue": "N2",
       "day": "Wednesday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "CHE 257",
+      "courseCode": "CHE 252",
       "courseName": "",
-      "lecturer": "P. Boakye",
-      "venue": "PB001",
+      "lecturer": "G. Ohemeng- Boahen",
+      "venue": "N2",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CHE 256",
+      "courseName": "",
+      "lecturer": "G. Ohemeng- Boahen",
+      "venue": "206",
       "day": "Thursday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "CHE 257",
+      "courseCode": "CHE 250",
       "courseName": "",
-      "lecturer": "P. Boakye",
-      "venue": "PB001",
-      "day": "Thursday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "CENG 291",
-      "courseName": "",
-      "lecturer": "E. Kwao-Boateng",
+      "lecturer": "M. F. Baidoo",
       "venue": "206",
       "day": "Thursday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "CENG 291",
+      "courseCode": "CHE 250",
       "courseName": "",
-      "lecturer": "E. Kwao-Boateng",
+      "lecturer": "M. F. Baidoo",
       "venue": "206",
       "day": "Thursday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "CHE 255",
+      "courseCode": "MATH 252 B",
       "courseName": "",
-      "lecturer": "E. S. Dogbe",
-      "venue": "NEB-FF2",
-      "day": "Thursday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "MATH 251 B",
-      "courseName": "",
-      "lecturer": "R. E EGHAN",
-      "venue": "304",
+      "lecturer": "R. E. Eghan",
+      "venue": "NEB-GF",
       "day": "Thursday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "MATH 251 B",
+      "courseCode": "MATH 252 B",
       "courseName": "",
-      "lecturer": "R. E EGHAN",
-      "venue": "304",
+      "lecturer": "R. E. Eghan",
+      "venue": "NEB-GF",
       "day": "Thursday",
       "startTime": "16:00",
       "endTime": "16:55"
-    },
-    {
-      "courseCode": "CHE 253",
-      "courseName": "",
-      "lecturer": "E. S. Dogbe",
-      "venue": "PB208",
-      "day": "Friday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "CHE 253",
-      "courseName": "",
-      "lecturer": "E. S. Dogbe",
-      "venue": "PB208",
-      "day": "Friday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "PCE 253",
-      "courseName": "",
-      "lecturer": "M. F. Baidoo",
-      "venue": "PB212",
-      "day": "Friday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "PCE 253",
-      "courseName": "",
-      "lecturer": "M. F. Baidoo",
-      "venue": "PB212",
-      "day": "Friday",
-      "startTime": "11:30",
-      "endTime": "12:25"
     }
   ]
 }

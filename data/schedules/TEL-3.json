@@ -2,243 +2,216 @@
   "program": "TEL",
   "programName": "Telecommunications Engineering",
   "year": 3,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-05-25",
   "courses": [
     {
-      "courseCode": "TE 381",
+      "courseCode": "TE 354",
       "courseName": "",
-      "lecturer": "J.D Gadze",
-      "venue": "PB214",
+      "lecturer": "S.M. Ellis",
+      "venue": "PB001",
       "day": "Monday",
-      "startTime": "10:30",
-      "endTime": "11:25"
+      "startTime": "08:00",
+      "endTime": "08:55"
     },
     {
-      "courseCode": "TE 381",
+      "courseCode": "TE 372",
       "courseName": "",
-      "lecturer": "J.D Gadze",
-      "venue": "PB214",
-      "day": "Monday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "TE 391 (P)",
-      "courseName": "",
-      "lecturer": "F. A. Acheampong",
-      "venue": "LAB",
+      "lecturer": "K.A.P. Agyekum",
+      "venue": "NEB-FF2",
       "day": "Monday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "TE 391 (P)",
+      "courseCode": "TE 358",
       "courseName": "",
-      "lecturer": "F. A. Acheampong",
-      "venue": "LAB",
-      "day": "Monday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "TE 391 (P)",
-      "courseName": "",
-      "lecturer": "F. A. Acheampong",
-      "venue": "LAB",
+      "lecturer": "E. A. Affum",
+      "venue": "PB020",
       "day": "Monday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "TE 391 (P)",
+      "courseCode": "TE 358",
       "courseName": "",
-      "lecturer": "F. A. Acheampong",
-      "venue": "LAB",
+      "lecturer": "E. A. Affum",
+      "venue": "PB020",
       "day": "Monday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "MATH 351",
+      "courseCode": "TE 374",
       "courseName": "",
-      "lecturer": "G. E. AWASHIE",
-      "venue": "NEB-GF1",
-      "day": "Tuesday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "MATH 351",
-      "courseName": "",
-      "lecturer": "G. E. AWASHIE",
-      "venue": "NEB-GF1",
-      "day": "Tuesday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "EE 371",
-      "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "NEB-FF2",
-      "day": "Tuesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "EE 371",
-      "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "NEB-FF2",
-      "day": "Tuesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "EE 371",
-      "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "LAB",
-      "day": "Tuesday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "EE 371",
-      "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "LAB",
-      "day": "Tuesday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "TE 361",
-      "courseName": "",
-      "lecturer": "K. O. B. Obour- Agyekum",
-      "venue": "VSLA",
-      "day": "Tuesday",
+      "lecturer": "K. A.-B. Opare",
+      "venue": "PB001",
+      "day": "Monday",
       "startTime": "17:00",
       "endTime": "17:55"
     },
     {
-      "courseCode": "TE 361",
+      "courseCode": "TE 374",
       "courseName": "",
-      "lecturer": "K. O. B. Obour- Agyekum",
-      "venue": "VSLA",
-      "day": "Tuesday",
+      "lecturer": "K. A.-B. Opare",
+      "venue": "PB001",
+      "day": "Monday",
       "startTime": "18:00",
       "endTime": "18:55"
     },
     {
-      "courseCode": "STAT 253",
+      "courseCode": "TE 352",
       "courseName": "",
-      "lecturer": "G. MARFO",
-      "venue": "ENG AUDIT",
-      "day": "Wednesday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "STAT 253",
-      "courseName": "",
-      "lecturer": "G. MARFO",
-      "venue": "ENG AUDIT",
-      "day": "Wednesday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "EE 371",
-      "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "LAB",
-      "day": "Wednesday",
+      "lecturer": "J.D. Gadze",
+      "venue": "PB201",
+      "day": "Tuesday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "EE 371",
+      "courseCode": "TE 352",
       "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "LAB",
+      "lecturer": "J.D. Gadze",
+      "venue": "PB201",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "TE 356",
+      "courseName": "",
+      "lecturer": "K.A.P. Agyekum",
+      "venue": "PB208",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "TE 356",
+      "courseName": "",
+      "lecturer": "K.A.P. Agyekum",
+      "venue": "PB208",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "TE 358",
+      "courseName": "",
+      "lecturer": "E. A. Affum",
+      "venue": "A110",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "TE 374",
+      "courseName": "",
+      "lecturer": "K. A.-B. Opare",
+      "venue": "PB201",
       "day": "Wednesday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "TE 385",
+      "courseCode": "TE 354",
       "courseName": "",
-      "lecturer": "K. A. P. Agyekum",
-      "venue": "NEB-FF1",
+      "lecturer": "S.M. Ellis",
+      "venue": "PB008",
       "day": "Wednesday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "TE 385",
+      "courseCode": "TE 354",
       "courseName": "",
-      "lecturer": "K. A. P. Agyekum",
-      "venue": "NEB-FF1",
+      "lecturer": "S.M. Ellis",
+      "venue": "PB008",
       "day": "Wednesday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "COE 381",
+      "courseCode": "TE 372",
       "courseName": "",
-      "lecturer": "J. O. Agyemang",
-      "venue": "FOSS B3",
-      "day": "Thursday",
-      "startTime": "15:00",
-      "endTime": "15:55"
+      "lecturer": "K.A.P. Agyekum",
+      "venue": "PB208",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
     },
     {
-      "courseCode": "COE 381",
+      "courseCode": "TE 372",
       "courseName": "",
-      "lecturer": "J. O. Agyemang",
-      "venue": "FOSS B3",
-      "day": "Thursday",
-      "startTime": "16:00",
-      "endTime": "16:55"
+      "lecturer": "K.A.P. Agyekum",
+      "venue": "PB208",
+      "day": "Wednesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
     },
     {
-      "courseCode": "EE 371",
+      "courseCode": "TE 352",
       "courseName": "",
-      "lecturer": "A. S. Agbemenu",
+      "lecturer": "J.D. Gadze",
+      "venue": "LT",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "TE 392",
+      "courseName": "",
+      "lecturer": "K.O.-B. Obour Agyekum",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "TE 392",
+      "courseName": "",
+      "lecturer": "K.O.-B. Obour Agyekum",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "TE 392",
+      "courseName": "",
+      "lecturer": "K.O.-B. Obour Agyekum",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "TE 392",
+      "courseName": "",
+      "lecturer": "K.O.-B. Obour Agyekum",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "TE 392",
+      "courseName": "",
+      "lecturer": "K.O.-B. Obour Agyekum",
       "venue": "LAB",
       "day": "Friday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "EE 371",
+      "courseCode": "TE 392",
       "courseName": "",
-      "lecturer": "A. S. Agbemenu",
+      "lecturer": "K.O.-B. Obour Agyekum",
       "venue": "LAB",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
-    },
-    {
-      "courseCode": "COE 381",
-      "courseName": "",
-      "lecturer": "J. O. Agyemang",
-      "venue": "LAB",
-      "day": "Friday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "COE 381",
-      "courseName": "",
-      "lecturer": "J. O. Agyemang",
-      "venue": "LAB",
-      "day": "Friday",
-      "startTime": "13:00",
-      "endTime": "13:55"
     }
   ]
 }

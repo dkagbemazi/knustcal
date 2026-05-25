@@ -2,180 +2,153 @@
   "program": "IND",
   "programName": "Industrial Engineering",
   "year": 4,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-05-25",
   "courses": [
     {
-      "courseCode": "ME 491",
+      "courseCode": "IE 498",
       "courseName": "",
-      "lecturer": "",
+      "lecturer": "Academic Staff",
+      "venue": "PROJECT",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "IE 498",
+      "courseName": "",
+      "lecturer": "Academic Staff",
+      "venue": "PROJECT",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 494",
+      "courseName": "",
+      "lecturer": "P. O. Tawiah",
       "venue": "ENG AUDIT",
       "day": "Monday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "ME 491",
+      "courseCode": "ME 494",
       "courseName": "",
-      "lecturer": "L. Mensah",
+      "lecturer": "P. O. Tawiah",
       "venue": "ENG AUDIT",
       "day": "Monday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "IE 457",
+      "courseCode": "IE 456",
       "courseName": "",
-      "lecturer": "G. Takyi",
-      "venue": "206",
-      "day": "Tuesday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "IE 455",
-      "courseName": "",
-      "lecturer": "L. D. Mensah",
-      "venue": "PB212",
-      "day": "Tuesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "IE 455",
-      "courseName": "",
-      "lecturer": "L. D. Mensah",
-      "venue": "PB212",
-      "day": "Tuesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "IE 453",
-      "courseName": "",
-      "lecturer": "K. O. Amoabeng",
-      "venue": "LAB",
-      "day": "Tuesday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "IE 453",
-      "courseName": "",
-      "lecturer": "K. O. Amoabeng",
-      "venue": "LAB",
+      "lecturer": "G. F. K. Tay",
+      "venue": "LT",
       "day": "Tuesday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "IE 453",
+      "courseCode": "IE 456",
       "courseName": "",
-      "lecturer": "K. O. Amoabeng",
-      "venue": "LAB",
+      "lecturer": "G. F. K. Tay",
+      "venue": "LT",
       "day": "Tuesday",
       "startTime": "17:00",
       "endTime": "17:55"
     },
     {
-      "courseCode": "IE 451",
+      "courseCode": "ME 494",
       "courseName": "",
-      "lecturer": "S. M. Sackey",
-      "venue": "303",
-      "day": "Tuesday",
-      "startTime": "18:00",
-      "endTime": "18:55"
+      "lecturer": "P. O. Tawiah",
+      "venue": "206",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
     },
     {
-      "courseCode": "IE 451",
+      "courseCode": "IE 458",
       "courseName": "",
       "lecturer": "S. M. Sackey",
-      "venue": "ECR",
+      "venue": "NEB-FF2",
       "day": "Wednesday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "IE 451",
+      "courseCode": "IE 452",
       "courseName": "",
-      "lecturer": "",
+      "lecturer": "S. M. Sackey",
       "venue": "ECR",
-      "day": "Wednesday",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "IE 452",
+      "courseName": "",
+      "lecturer": "S. M. Sackey",
+      "venue": "ECR",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 492",
+      "courseName": "",
+      "lecturer": "C. Asiedu",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "IE 457",
+      "courseCode": "ME 492",
       "courseName": "",
-      "lecturer": "G. Takyi",
-      "venue": "VCR",
+      "lecturer": "C. Asiedu",
+      "venue": "ENG AUDIT",
       "day": "Thursday",
-      "startTime": "08:00",
-      "endTime": "08:55"
+      "startTime": "14:00",
+      "endTime": "14:55"
     },
     {
-      "courseCode": "IE 457",
+      "courseCode": "IE 458",
       "courseName": "",
-      "lecturer": "G. Takyi",
-      "venue": "VCR",
-      "day": "Thursday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "IE 351",
-      "courseName": "",
-      "lecturer": "L. D. Mensah",
-      "venue": "NEB-GF1",
+      "lecturer": "S. M. Sackey",
+      "venue": "NEB-FF2",
       "day": "Thursday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "IE 351",
+      "courseCode": "IE 458",
       "courseName": "",
-      "lecturer": "L. D. Mensah",
-      "venue": "NEB-GF1",
+      "lecturer": "S. M. Sackey",
+      "venue": "NEB-FF2",
       "day": "Thursday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "IE 461",
+      "courseCode": "IE 454",
       "courseName": "",
-      "lecturer": "C. Asiedu",
-      "venue": "303",
+      "lecturer": "D. E. K. Dzebre",
+      "venue": "ROOM B",
       "day": "Friday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "IE 461",
+      "courseCode": "IE 454",
       "courseName": "",
-      "lecturer": "C. Asiedu",
-      "venue": "303",
+      "lecturer": "D. E. K. Dzebre",
+      "venue": "ROOM B",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
-    },
-    {
-      "courseCode": "IE 459",
-      "courseName": "",
-      "lecturer": "C. Asiedu",
-      "venue": "A110",
-      "day": "Friday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "IE 459",
-      "courseName": "",
-      "lecturer": "C. Asiedu",
-      "venue": "A110",
-      "day": "Friday",
-      "startTime": "16:00",
-      "endTime": "16:55"
     }
   ]
 }

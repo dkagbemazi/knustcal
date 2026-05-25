@@ -2,216 +2,225 @@
   "program": "AUTO",
   "programName": "Automobile Engineering",
   "year": 3,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-05-25",
   "courses": [
     {
-      "courseCode": "AME 381",
+      "courseCode": "AME 376",
       "courseName": "",
-      "lecturer": "M. Kesse",
-      "venue": "LAB",
+      "lecturer": "G. K. K. Ayetor",
+      "venue": "N2",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AME 376",
+      "courseName": "",
+      "lecturer": "G. K. K. Ayetor",
+      "venue": "N2",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AME 376",
+      "courseName": "",
+      "lecturer": "G. K. K. Ayetor",
+      "venue": "N2",
       "day": "Monday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "AME 381",
+      "courseCode": "ME 384",
       "courseName": "",
-      "lecturer": "M. Kesse",
-      "venue": "LAB",
+      "lecturer": "M. N. Sackey",
+      "venue": "ROOM B",
       "day": "Monday",
-      "startTime": "11:30",
-      "endTime": "12:25"
+      "startTime": "15:00",
+      "endTime": "15:55"
     },
     {
-      "courseCode": "AME 381",
+      "courseCode": "ME 384",
       "courseName": "",
-      "lecturer": "M. Kesse",
-      "venue": "LAB",
-      "day": "Monday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "AME 381",
-      "courseName": "",
-      "lecturer": "M. Kesse",
-      "venue": "LAB",
-      "day": "Monday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "AME 365",
-      "courseName": "",
-      "lecturer": "F. K. Forson",
-      "venue": "N2",
+      "lecturer": "M. N. Sackey",
+      "venue": "ROOM B",
       "day": "Monday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "ME 361",
+      "courseCode": "AME 386",
       "courseName": "",
-      "lecturer": "J. Ampofo",
-      "venue": "NEB-FF2",
-      "day": "Tuesday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "STAT 253",
-      "courseName": "",
-      "lecturer": "A. Adu",
-      "venue": "NEB-SF1",
+      "lecturer": "S. Abu Frimpong",
+      "venue": "VCR",
       "day": "Tuesday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "STAT 253",
+      "courseCode": "AME 386",
       "courseName": "",
-      "lecturer": "A. Adu",
-      "venue": "NEB-SF1",
+      "lecturer": "S. Abu Frimpong",
+      "venue": "VCR",
       "day": "Tuesday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "AME 373",
+      "courseCode": "AME 356",
       "courseName": "",
-      "lecturer": "F. Davis",
-      "venue": "NEB-FF2",
-      "day": "Wednesday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "ME 361",
-      "courseName": "",
-      "lecturer": "J. Ampofo",
-      "venue": "304",
-      "day": "Wednesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "ME 361",
-      "courseName": "",
-      "lecturer": "J. Ampofo",
-      "venue": "304",
-      "day": "Wednesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "AME 365",
-      "courseName": "",
-      "lecturer": "F. K. Forson",
+      "lecturer": "G. K. K. Ayetor",
       "venue": "PB008",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "AME 356",
+      "courseName": "",
+      "lecturer": "G. K. K. Ayetor",
+      "venue": "PB008",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "AME 392",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AME 392",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AME 368",
+      "courseName": "",
+      "lecturer": "S. Abu Frimpong",
+      "venue": "PB201",
       "day": "Wednesday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "AME 365",
+      "courseCode": "AME 368",
       "courseName": "",
-      "lecturer": "F. K. Forson",
-      "venue": "PB008",
+      "lecturer": "S. Abu Frimpong",
+      "venue": "PB201",
       "day": "Wednesday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "MATH 351",
+      "courseCode": "AME 356",
       "courseName": "",
-      "lecturer": "R. OWUSU",
-      "venue": "PB201",
+      "lecturer": "G. K. K. Ayetor",
+      "venue": "PB012",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ME 362",
+      "courseName": "",
+      "lecturer": "F. W. Adam",
+      "venue": "206",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 362",
+      "courseName": "",
+      "lecturer": "F. W. Adam",
+      "venue": "206",
       "day": "Wednesday",
       "startTime": "17:00",
       "endTime": "17:55"
     },
     {
-      "courseCode": "MATH 351",
+      "courseCode": "AME 362",
       "courseName": "",
-      "lecturer": "R. OWUSU",
-      "venue": "PB201",
-      "day": "Wednesday",
-      "startTime": "18:00",
-      "endTime": "18:55"
-    },
-    {
-      "courseCode": "AME 395",
-      "courseName": "",
-      "lecturer": "G. F. K. Tay",
-      "venue": "LAB",
+      "lecturer": "F. W. Adam",
+      "venue": "LT",
       "day": "Thursday",
-      "startTime": "10:30",
-      "endTime": "11:25"
+      "startTime": "08:00",
+      "endTime": "08:55"
     },
     {
-      "courseCode": "AME 395",
+      "courseCode": "ME 384",
       "courseName": "",
-      "lecturer": "G. F. K. Tay",
-      "venue": "LAB",
+      "lecturer": "M. N. Sackey",
+      "venue": "206",
       "day": "Thursday",
-      "startTime": "11:30",
-      "endTime": "12:25"
+      "startTime": "14:00",
+      "endTime": "14:55"
     },
     {
-      "courseCode": "AME 395",
-      "courseName": "",
-      "lecturer": "",
-      "venue": "LAB",
-      "day": "Thursday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "AME 373",
-      "courseName": "",
-      "lecturer": "F. Davis",
-      "venue": "PB020",
-      "day": "Thursday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "AME 373",
-      "courseName": "",
-      "lecturer": "F. Davis",
-      "venue": "PB020",
-      "day": "Thursday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "AME 371",
+      "courseCode": "AME 396",
       "courseName": "",
       "lecturer": "G. K. K. Ayetor",
-      "venue": "PB012",
+      "venue": "LAB",
       "day": "Friday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "AME 371",
+      "courseCode": "AME 396",
       "courseName": "",
       "lecturer": "G. K. K. Ayetor",
-      "venue": "PB012",
+      "venue": "LAB",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "AME 371",
+      "courseCode": "AME 396",
       "courseName": "",
       "lecturer": "G. K. K. Ayetor",
-      "venue": "PB012",
+      "venue": "LAB",
       "day": "Friday",
       "startTime": "10:30",
       "endTime": "11:25"
+    },
+    {
+      "courseCode": "AME 396",
+      "courseName": "",
+      "lecturer": "G. K. K. Ayetor",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AME 396",
+      "courseName": "",
+      "lecturer": "G. K. K. Ayetor",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "AME 396",
+      "courseName": "",
+      "lecturer": "G. K. K. Ayetor",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
     }
   ]
 }

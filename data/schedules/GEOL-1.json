@@ -2,252 +2,252 @@
   "program": "GEOL",
   "programName": "Geological Engineering",
   "year": 1,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-05-25",
   "courses": [
     {
-      "courseCode": "ME 161",
+      "courseCode": "CE 156",
       "courseName": "",
-      "lecturer": "F. B. Adam",
-      "venue": "PB008",
+      "lecturer": "C. Gyamfi/V. Akyeampong",
+      "venue": "PB001",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 156",
+      "courseName": "",
+      "lecturer": "C. Gyamfi/V. Akyeampong",
+      "venue": "PB001",
       "day": "Monday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "CE 151",
+      "courseCode": "CE 164",
       "courseName": "",
-      "lecturer": "R. O. Afrifa",
-      "venue": "LT",
-      "day": "Monday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "CE 151",
-      "courseName": "",
-      "lecturer": "R. O. Afrifa",
-      "venue": "LT",
+      "lecturer": "J.B. Osei/ R.O. Afrifa/V. K. A",
+      "venue": "LAB",
       "day": "Monday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "CE 151",
+      "courseCode": "CE 164",
       "courseName": "",
-      "lecturer": "R. O. Afrifa",
-      "venue": "A110",
+      "lecturer": "J.B. Osei/ R.O. Afrifa/V. K. A",
+      "venue": "LAB",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "CE 164",
+      "courseName": "",
+      "lecturer": "J.B. Osei/ R.O. Afrifa/V. K. A",
+      "venue": "LAB",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "P. Yeboah",
+      "venue": "ENG AUDIT",
       "day": "Tuesday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "CE 151",
+      "courseCode": "ENGL 158",
       "courseName": "",
-      "lecturer": "R. O. Afrifa",
-      "venue": "A110",
+      "lecturer": "P. Yeboah",
+      "venue": "ENG AUDIT",
       "day": "Tuesday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "MATH 151 A",
+      "courseCode": "CE 164",
       "courseName": "",
-      "lecturer": "",
-      "venue": "NEB-GF1",
+      "lecturer": "J.B. Osei/ R.O. Afrifa/V. K. A",
+      "venue": "NEB-FF1",
       "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GED 164",
+      "courseName": "",
+      "lecturer": "A. Asare/A.K.Kwa",
+      "venue": "LT",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GED 164",
+      "courseName": "",
+      "lecturer": "A. Asare/A.K.Kwa",
+      "venue": "LT",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "D. Kwegyir",
+      "venue": "LAB",
+      "day": "Wednesday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "MATH 151 A",
+      "courseCode": "MATH 152 A",
       "courseName": "",
-      "lecturer": "P. A. KWABI",
-      "venue": "NEB-GF1",
-      "day": "Tuesday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "GED 151",
-      "courseName": "",
-      "lecturer": "S. K. Y. Gawu",
-      "venue": "PB001",
-      "day": "Tuesday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "GED 151",
-      "courseName": "",
-      "lecturer": "S. K. Y. Gawu",
-      "venue": "PB001",
-      "day": "Tuesday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "ME 159",
-      "courseName": "",
-      "lecturer": "S. Boahen",
-      "venue": "PB001",
-      "day": "Tuesday",
-      "startTime": "17:00",
-      "endTime": "17:55"
-    },
-    {
-      "courseCode": "ME 159",
-      "courseName": "",
-      "lecturer": "S. Boahen",
-      "venue": "PB001",
-      "day": "Tuesday",
-      "startTime": "18:00",
-      "endTime": "18:55"
-    },
-    {
-      "courseCode": "ENGL 157",
-      "courseName": "",
-      "lecturer": "P. Yeboah",
-      "venue": "ENG AUDIT",
-      "day": "Wednesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "ENGL 157",
-      "courseName": "",
-      "lecturer": "P. Yeboah",
-      "venue": "ENG AUDIT",
-      "day": "Wednesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "GED 151 (P)",
-      "courseName": "",
-      "lecturer": "Prof. S. K. Y. Gawu",
-      "venue": "PRACTICALS",
+      "lecturer": "P. A. Kwabi",
+      "venue": "A110",
       "day": "Wednesday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "GED 151 (P)",
+      "courseCode": "MATH 152 A",
       "courseName": "",
-      "lecturer": "Prof. S. K. Y. Gawu",
-      "venue": "PRACTICALS",
+      "lecturer": "P. A. Kwabi",
+      "venue": "A110",
       "day": "Wednesday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "FC 181",
+      "courseCode": "FC 182",
       "courseName": "",
-      "lecturer": "M. Damoah",
+      "lecturer": "B. Ampong",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
       "startTime": "17:00",
       "endTime": "17:55"
     },
     {
-      "courseCode": "FC 181",
+      "courseCode": "FC 182",
       "courseName": "",
-      "lecturer": "M. Damoah",
+      "lecturer": "B. Ampong",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
       "startTime": "18:00",
       "endTime": "18:55"
     },
     {
-      "courseCode": "ACF",
+      "courseCode": "ECON",
       "courseName": "",
-      "lecturer": "E. Yeboah/P. Owusu Takyi",
-      "venue": "PB014/FOSS",
+      "lecturer": "P. O. Takyi / E. Yeboah",
+      "venue": "EA/PB020",
       "day": "Thursday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "ACF",
+      "courseCode": "ECON",
       "courseName": "",
-      "lecturer": "E. Yeboah/P. Owusu Takyi",
-      "venue": "PB014/FOSS",
+      "lecturer": "P. O. Takyi / E. Yeboah",
+      "venue": "EA/PB020",
       "day": "Thursday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "MATH 151 B",
+      "courseCode": "MATH 152 B",
       "courseName": "",
-      "lecturer": "P. A. KWABI",
-      "venue": "NEB-GF1",
+      "lecturer": "P. A. Kwabi",
+      "venue": "NEB-FF1",
       "day": "Thursday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "MATH 151 B",
+      "courseCode": "MATH 152 B",
       "courseName": "",
-      "lecturer": "P. A. KWABI",
-      "venue": "NEB-GF1",
+      "lecturer": "P. A. Kwabi",
+      "venue": "NEB-FF1",
       "day": "Thursday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "ME 161",
+      "courseCode": "CE 156",
       "courseName": "",
-      "lecturer": "F. B. Adam",
-      "venue": "PB212",
+      "lecturer": "C. Gyamfi/V. Akyeampong",
+      "venue": "LAB",
       "day": "Thursday",
-      "startTime": "16:00",
-      "endTime": "16:55"
+      "startTime": "14:00",
+      "endTime": "14:55"
     },
     {
-      "courseCode": "ME 161",
+      "courseCode": "CE 156",
       "courseName": "",
-      "lecturer": "F. B. Adam",
-      "venue": "PB212",
+      "lecturer": "C. Gyamfi/V. Akyeampong",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "D. Kwegyir",
+      "venue": "NEB-SF",
       "day": "Thursday",
       "startTime": "17:00",
       "endTime": "17:55"
     },
     {
-      "courseCode": "GED 153",
+      "courseCode": "EE 152",
       "courseName": "",
-      "lecturer": "D.O.B. Nuamah/A",
-      "venue": "PB201",
+      "lecturer": "D. Kwegyir",
+      "venue": "NEB-SF",
+      "day": "Thursday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "GED 164",
+      "courseName": "",
+      "lecturer": "A. Asare/A.K.Kwa",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GED 164",
+      "courseName": "",
+      "lecturer": "A. Asare/A.K.Kwa",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 152",
+      "courseName": "",
+      "lecturer": "E. K. Appiah- Adjei",
+      "venue": "LT",
       "day": "Friday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "GED 153",
+      "courseCode": "GED 152",
       "courseName": "",
-      "lecturer": "D.O.B. Nuamah/A",
-      "venue": "PB201",
+      "lecturer": "E. K. Appiah- Adjei",
+      "venue": "LT",
       "day": "Friday",
       "startTime": "11:30",
       "endTime": "12:25"
-    },
-    {
-      "courseCode": "ME 159",
-      "courseName": "",
-      "lecturer": "S. Boahen",
-      "venue": "PB014",
-      "day": "Friday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "ME 159",
-      "courseName": "",
-      "lecturer": "S. Boahen",
-      "venue": "PB014",
-      "day": "Friday",
-      "startTime": "14:00",
-      "endTime": "14:55"
     }
   ]
 }
