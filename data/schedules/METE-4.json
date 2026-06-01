@@ -4,7 +4,7 @@
   "year": 4,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "MSE 458",
@@ -46,7 +46,7 @@
       "courseCode": "MSE 452",
       "courseName": "",
       "lecturer": "B. Koomson",
-      "venue": "NEB-FF2",
+      "venue": "NEB-FF1",
       "day": "Tuesday",
       "startTime": "10:30",
       "endTime": "11:25"
@@ -55,7 +55,7 @@
       "courseCode": "MSE 452",
       "courseName": "",
       "lecturer": "B. Koomson",
-      "venue": "NEB-FF2",
+      "venue": "NEB-FF1",
       "day": "Tuesday",
       "startTime": "11:30",
       "endTime": "12:25"
@@ -97,6 +97,15 @@
       "endTime": "12:25"
     },
     {
+      "courseCode": "MSE 456",
+      "courseName": "",
+      "lecturer": "E. K. Arthur",
+      "venue": "LT",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
       "courseCode": "MSE 452",
       "courseName": "",
       "lecturer": "B. Koomson",
@@ -104,15 +113,6 @@
       "day": "Thursday",
       "startTime": "09:00",
       "endTime": "09:55"
-    },
-    {
-      "courseCode": "MSE 456",
-      "courseName": "",
-      "lecturer": "E. K. Arthur",
-      "venue": "NEB-FF2",
-      "day": "Thursday",
-      "startTime": "10:30",
-      "endTime": "11:25"
     },
     {
       "courseCode": "ME 492",

@@ -4,7 +4,7 @@
   "year": 4,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "IE 498",
@@ -46,19 +46,19 @@
       "courseCode": "IE 456",
       "courseName": "",
       "lecturer": "G. F. K. Tay",
-      "venue": "LT",
+      "venue": "NEB-FF2",
       "day": "Tuesday",
-      "startTime": "16:00",
-      "endTime": "16:55"
+      "startTime": "15:00",
+      "endTime": "15:55"
     },
     {
       "courseCode": "IE 456",
       "courseName": "",
       "lecturer": "G. F. K. Tay",
-      "venue": "LT",
+      "venue": "NEB-FF2",
       "day": "Tuesday",
-      "startTime": "17:00",
-      "endTime": "17:55"
+      "startTime": "16:00",
+      "endTime": "16:55"
     },
     {
       "courseCode": "ME 494",

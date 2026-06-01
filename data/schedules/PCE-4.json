@@ -4,27 +4,9 @@
   "year": 4,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
-      "courseCode": "PCE 450",
-      "courseName": "",
-      "lecturer": "E. Kwao-Boateng",
-      "venue": "PB014",
-      "day": "Monday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "PCE 450",
-      "courseName": "",
-      "lecturer": "E. Kwao-Boateng",
-      "venue": "PB014",
-      "day": "Monday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
       "courseCode": "CHE 464",
       "courseName": "",
       "lecturer": "G. OHEMENG- BOAHEN",
@@ -88,28 +70,46 @@
       "endTime": "12:25"
     },
     {
-      "courseCode": "PCE 454",
+      "courseCode": "PCE 450",
       "courseName": "",
-      "lecturer": "All Academic Staff",
-      "venue": "PROJECT",
+      "lecturer": "E. Kwao-Boateng",
+      "venue": "ECR",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "PCE 450",
+      "courseName": "",
+      "lecturer": "E. Kwao-Boateng",
+      "venue": "ECR",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CHE 458",
+      "courseName": "",
+      "lecturer": "K. Asamoah- Boateng",
+      "venue": "303",
       "day": "Friday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "PCE 454",
+      "courseCode": "CHE 458",
       "courseName": "",
-      "lecturer": "All Academic Staff",
-      "venue": "PROJECT",
+      "lecturer": "K. Asamoah- Boateng",
+      "venue": "303",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "PCE 454",
+      "courseCode": "CHE 458",
       "courseName": "",
-      "lecturer": "All Academic Staff",
-      "venue": "PROJECT",
+      "lecturer": "K. Asamoah- Boateng",
+      "venue": "303",
       "day": "Friday",
       "startTime": "10:30",
       "endTime": "11:25"
@@ -133,31 +133,31 @@
       "endTime": "13:55"
     },
     {
-      "courseCode": "CHE 458",
+      "courseCode": "PCE 454",
       "courseName": "",
-      "lecturer": "K. Asamoah- Boateng",
-      "venue": "A110",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "PCE 454",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
       "day": "Friday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "CHE 458",
+      "courseCode": "PCE 454",
       "courseName": "",
-      "lecturer": "K. Asamoah- Boateng",
-      "venue": "A110",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
       "day": "Friday",
       "startTime": "16:00",
       "endTime": "16:55"
-    },
-    {
-      "courseCode": "CHE 458",
-      "courseName": "",
-      "lecturer": "K. Asamoah- Boateng",
-      "venue": "A110",
-      "day": "Friday",
-      "startTime": "17:00",
-      "endTime": "17:55"
     }
   ]
 }

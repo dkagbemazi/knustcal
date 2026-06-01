@@ -1,0 +1,190 @@
+{
+  "program": "ME",
+  "programName": "Mechanical Engineering",
+  "year": 2,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "M. A. Boateng",
+      "venue": "NEB-TF",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "M. A. Boateng",
+      "venue": "NEB-TF",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 274",
+      "courseName": "",
+      "lecturer": "P. Y. Andoh",
+      "venue": "VSLA",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 274",
+      "courseName": "",
+      "lecturer": "P. Y. Andoh",
+      "venue": "VSLA",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 292",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 292",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 264",
+      "courseName": "",
+      "lecturer": "J. Ampofo",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ME 264",
+      "courseName": "",
+      "lecturer": "J. Ampofo",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "M. A. Boateng",
+      "venue": "NEB-TF",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "M. A. Boateng",
+      "venue": "NEB-TF",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 266",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "NEB-GF",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 266",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "NEB-GF",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 264",
+      "courseName": "",
+      "lecturer": "J. Ampofo",
+      "venue": "NEB-GF",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 252",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "NEB-GF",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "ME 252",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "NEB-GF",
+      "day": "Thursday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "ME 296",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 296",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 296",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 296",
+      "courseName": "",
+      "lecturer": "K. O. Amoabeng",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 274",
+      "courseName": "",
+      "lecturer": "P. Y. Andoh",
+      "venue": "NEB-FF1",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    }
+  ]
+}

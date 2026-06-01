@@ -1,0 +1,307 @@
+{
+  "program": "COE",
+  "programName": "Computer Engineering",
+  "year": 4,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "COE 486",
+      "courseName": "",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "ECR",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "COE 486",
+      "courseName": "",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "ECR",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 486",
+      "courseName": "",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "NEB-FF2",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "COE 456",
+      "courseName": "",
+      "lecturer": "E.T. Tchao/N. K. Akrasi-Mensah",
+      "venue": "PRACTICALS",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "COE 456",
+      "courseName": "",
+      "lecturer": "E.T. Tchao/N. K. Akrasi-Mensah",
+      "venue": "PRACTICALS",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "COE 472",
+      "courseName": "",
+      "lecturer": "E. K. Akowuah",
+      "venue": "NEB-SF",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "COE 472",
+      "courseName": "",
+      "lecturer": "E. K. Akowuah",
+      "venue": "NEB-SF",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 458",
+      "courseName": "",
+      "lecturer": "G. S. Klogo",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "COE 458",
+      "courseName": "",
+      "lecturer": "G. S. Klogo",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 492",
+      "courseName": "",
+      "lecturer": "S. H. M. Aikins",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 492",
+      "courseName": "",
+      "lecturer": "S. H. M. Aikins",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "COE 458",
+      "courseName": "",
+      "lecturer": "G. S. Klogo",
+      "venue": "PB020",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "COE 458",
+      "courseName": "",
+      "lecturer": "G. S. Klogo",
+      "venue": "PB020",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "EE 380",
+      "courseName": "/COE482",
+      "lecturer": "D. Opoku",
+      "venue": "NEB-GF",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "COE 456",
+      "courseName": "",
+      "lecturer": "E.T. Tchao/N. K. Akrasi-Mensah",
+      "venue": "PB012",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "COE 456",
+      "courseName": "",
+      "lecturer": "E.T. Tchao/N. K. Akrasi-Mensah",
+      "venue": "PB012",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 480",
+      "courseName": "",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "304",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "COE 480",
+      "courseName": "",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "304",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "COE 480",
+      "courseName": "",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "304",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "COE 454",
+      "courseName": "",
+      "lecturer": "E. Keelson",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "COE 454",
+      "courseName": "",
+      "lecturer": "E. Keelson",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "EE 380",
+      "courseName": "/COE 482",
+      "lecturer": "D. Opoku",
+      "venue": "LT",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "EE 380",
+      "courseName": "/COE 482",
+      "lecturer": "D. Opoku",
+      "venue": "LT",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 454",
+      "courseName": "",
+      "lecturer": "E. Keelson",
+      "venue": "A110",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "COE 454",
+      "courseName": "",
+      "lecturer": "E. Keelson",
+      "venue": "A110",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "COE 472",
+      "courseName": "",
+      "lecturer": "E. K. Akowuah",
+      "venue": "PB014",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "COE 486",
+      "courseName": "",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "COE 486",
+      "courseName": "",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "COE 472",
+      "courseName": "",
+      "lecturer": "E. K. Akowuah",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 472",
+      "courseName": "",
+      "lecturer": "E. K. Akowuah",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "COE 454",
+      "courseName": "",
+      "lecturer": "E. Keelson",
+      "venue": "N1",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "COE 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "ENG AUDIT",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "COE 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "ENG AUDIT",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    }
+  ]
+}

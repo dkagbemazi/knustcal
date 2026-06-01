@@ -1,0 +1,244 @@
+{
+  "program": "COE",
+  "programName": "Computer Engineering",
+  "year": 1,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "EE 172",
+      "courseName": "",
+      "lecturer": "P. Asigiri",
+      "venue": "NEB-TF",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "EE 172",
+      "courseName": "",
+      "lecturer": "P. Asigiri",
+      "venue": "NEB-TF",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "EE 156",
+      "courseName": "",
+      "lecturer": "D. Kwegyir",
+      "venue": "NEB-SF",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "EE 156",
+      "courseName": "",
+      "lecturer": "D. Kwegyir",
+      "venue": "NEB-SF",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "B. Ampong",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "B. Ampong",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "COE 152",
+      "courseName": "",
+      "lecturer": "G. S. Klogo",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "COE 152",
+      "courseName": "",
+      "lecturer": "G. S. Klogo",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 152",
+      "courseName": "",
+      "lecturer": "G. S. Klogo",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "COE 152",
+      "courseName": "",
+      "lecturer": "G. S. Klogo",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "COE 152",
+      "courseName": "",
+      "lecturer": "G. S. Klogo",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "COE 152",
+      "courseName": "",
+      "lecturer": "G. S. Klogo",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "EE 172",
+      "courseName": "",
+      "lecturer": "P. Asigiri",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "COE 152",
+      "courseName": "",
+      "lecturer": "G. S. Klogo",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "COE 152",
+      "courseName": "",
+      "lecturer": "G. S. Klogo",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "J. Ezearn",
+      "venue": "NEB-SF",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "J. Ezearn",
+      "venue": "NEB-SF",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "MSE 154",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "NEB-SF",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "MSE 154",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "NEB-SF",
+      "day": "Wednesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "J. Ezearn",
+      "venue": "NEB-SF",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "J. Ezearn",
+      "venue": "NEB-SF",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "COE 158",
+      "courseName": "",
+      "lecturer": "D. Addo/A.J.K. Quansah Jnr",
+      "venue": "NEB-FF1",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "COE 158",
+      "courseName": "",
+      "lecturer": "D. Addo/A.J.K. Quansah Jnr",
+      "venue": "NEB-FF1",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "COE 158",
+      "courseName": "",
+      "lecturer": "D. Addo/A.J.K. Quansah Jnr",
+      "venue": "MT LAB",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 158",
+      "courseName": "",
+      "lecturer": "D. Addo/A.J.K. Quansah Jnr",
+      "venue": "MT LAB",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "COE 158",
+      "courseName": "",
+      "lecturer": "D. Addo/A.J.K. Quansah Jnr",
+      "venue": "MT LAB",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    }
+  ]
+}

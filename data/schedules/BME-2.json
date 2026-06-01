@@ -4,8 +4,26 @@
   "year": 2,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "R.E. Eghan",
+      "venue": "PB014",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "R.E. Eghan",
+      "venue": "PB014",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
     {
       "courseCode": "BME 252",
       "courseName": "",
@@ -43,27 +61,18 @@
       "endTime": "14:55"
     },
     {
-      "courseCode": "MATH 252 A",
+      "courseCode": "COE 272",
       "courseName": "",
-      "lecturer": "R.E. Eghan",
-      "venue": "NEB-TF",
-      "day": "Tuesday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "MATH 252 A",
-      "courseName": "",
-      "lecturer": "R.E. Eghan",
-      "venue": "NEB-TF",
+      "lecturer": "H. Nunoo-Mensah",
+      "venue": "304",
       "day": "Tuesday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "COE 272",
+      "courseCode": "BME 286",
       "courseName": "",
-      "lecturer": "H. Nunoo-Mensah",
+      "lecturer": "D. A. Y. Agyapong",
       "venue": "206",
       "day": "Tuesday",
       "startTime": "10:30",
@@ -73,25 +82,25 @@
       "courseCode": "BME 286",
       "courseName": "",
       "lecturer": "D. A. Y. Agyapong",
-      "venue": "N2",
+      "venue": "206",
       "day": "Tuesday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "BME 286",
+      "courseCode": "COE 288",
       "courseName": "",
-      "lecturer": "D. A. Y. Agyapong",
-      "venue": "N2",
+      "lecturer": "B. Yeboah- Akowuah",
+      "venue": "NEB-GF",
       "day": "Tuesday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "COE 254",
+      "courseCode": "COE 288",
       "courseName": "",
-      "lecturer": "T-S.M.A Adjaido",
-      "venue": "N2",
+      "lecturer": "B. Yeboah- Akowuah",
+      "venue": "NEB-GF",
       "day": "Tuesday",
       "startTime": "14:00",
       "endTime": "14:55"
@@ -100,10 +109,19 @@
       "courseCode": "COE 254",
       "courseName": "",
       "lecturer": "T-S.M.A Adjaido",
-      "venue": "N2",
+      "venue": "N1",
       "day": "Tuesday",
       "startTime": "15:00",
       "endTime": "15:55"
+    },
+    {
+      "courseCode": "COE 254",
+      "courseName": "",
+      "lecturer": "T-S.M.A Adjaido",
+      "venue": "N1",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
     },
     {
       "courseCode": "BME 288",
@@ -149,24 +167,6 @@
       "day": "Thursday",
       "startTime": "13:00",
       "endTime": "13:55"
-    },
-    {
-      "courseCode": "MATH 252 B",
-      "courseName": "",
-      "lecturer": "R.E. Eghan",
-      "venue": "NEB-GF",
-      "day": "Thursday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "MATH 252 B",
-      "courseName": "",
-      "lecturer": "R.E. Eghan",
-      "venue": "NEB-GF",
-      "day": "Thursday",
-      "startTime": "16:00",
-      "endTime": "16:55"
     },
     {
       "courseCode": "BME 286",

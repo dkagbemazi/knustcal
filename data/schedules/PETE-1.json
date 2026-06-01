@@ -1,0 +1,181 @@
+{
+  "program": "PETE",
+  "programName": "Petroleum Engineering",
+  "year": 1,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "N. K. Prah II",
+      "venue": "PB214",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "N. K. Prah II",
+      "venue": "PB214",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "PHY 170",
+      "courseName": "",
+      "lecturer": "C. D. Boateng",
+      "venue": "PB014",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "A. Yakubu",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "A. Yakubu",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "PE 154",
+      "courseName": "",
+      "lecturer": "S. Erzuah",
+      "venue": "PB020",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "PE 154",
+      "courseName": "",
+      "lecturer": "S. Erzuah",
+      "venue": "PB020",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "P. A. Kwabi",
+      "venue": "PB201",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "P. A. Kwabi",
+      "venue": "PB201",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 162",
+      "courseName": "",
+      "lecturer": "D. A. Quansah",
+      "venue": "PB008",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "ME 162",
+      "courseName": "",
+      "lecturer": "D. A. Quansah",
+      "venue": "PB008",
+      "day": "Wednesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "N. K. Prah II",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "P. A. Kwabi",
+      "venue": "NEB-FF1",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "P. A. Kwabi",
+      "venue": "NEB-FF1",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "PE 156",
+      "courseName": "",
+      "lecturer": "P. Boakye",
+      "venue": "LT",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "PE 156",
+      "courseName": "",
+      "lecturer": "P. Boakye",
+      "venue": "LT",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 162",
+      "courseName": "",
+      "lecturer": "D. A. Quansah",
+      "venue": "A110",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "PHY 170",
+      "courseName": "",
+      "lecturer": "C. D. Boateng",
+      "venue": "PB001",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "PHY 170",
+      "courseName": "",
+      "lecturer": "C. D. Boateng",
+      "venue": "PB001",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    }
+  ]
+}

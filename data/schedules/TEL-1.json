@@ -4,7 +4,7 @@
   "year": 1,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "EE 152",
@@ -185,24 +185,6 @@
       "day": "Thursday",
       "startTime": "15:00",
       "endTime": "15:55"
-    },
-    {
-      "courseCode": "MATH 152 B",
-      "courseName": "",
-      "lecturer": "E. ABEKAH",
-      "venue": "PB201",
-      "day": "Thursday",
-      "startTime": "17:00",
-      "endTime": "17:55"
-    },
-    {
-      "courseCode": "MATH 152 B",
-      "courseName": "",
-      "lecturer": "E. ABEKAH",
-      "venue": "PB201",
-      "day": "Thursday",
-      "startTime": "18:00",
-      "endTime": "18:55"
     }
   ]
 }

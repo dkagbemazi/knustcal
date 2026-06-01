@@ -1,0 +1,298 @@
+{
+  "program": "GME",
+  "programName": "Geomatic Engineering",
+  "year": 1,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "GE 162",
+      "courseName": "",
+      "lecturer": "J. Ayer/K. Obeng",
+      "venue": "PB008",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GE 162",
+      "courseName": "",
+      "lecturer": "J. Ayer/K. Obeng",
+      "venue": "PB008",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GE 152",
+      "courseName": "",
+      "lecturer": "J. Quaye- Ballard/D. B.",
+      "venue": "PB012",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GE 152",
+      "courseName": "",
+      "lecturer": "J. Quaye- Ballard/D. B.",
+      "venue": "PB012",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "J. Ezearn",
+      "venue": "PB014",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "J. Ezearn",
+      "venue": "PB014",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "GE 192",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GE 192",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GE 192",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GE 192",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GE 192",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GE 192",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GE 192",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GE 192",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "GE 152 (P)",
+      "courseName": "",
+      "lecturer": "J. Quaye-Ballard",
+      "venue": "GIS LAB",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GE 152 (P)",
+      "courseName": "",
+      "lecturer": "J. Quaye-Ballard",
+      "venue": "GIS LAB",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GE 152 (P)",
+      "courseName": "",
+      "lecturer": "J. Quaye-Ballard",
+      "venue": "GIS LAB",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GE 158",
+      "courseName": "",
+      "lecturer": "T. Tienaah/E.V.S. Kwarteng",
+      "venue": "PB008",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GE 158",
+      "courseName": "",
+      "lecturer": "T. Tienaah/E.V.S. Kwarteng",
+      "venue": "PB008",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "J. Ezearn",
+      "venue": "PB014",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "J. Ezearn",
+      "venue": "PB014",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "P. Yeboah",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "P. Yeboah",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "D. Kwegyir",
+      "venue": "NEB-SF",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "D. Kwegyir",
+      "venue": "NEB-SF",
+      "day": "Thursday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "GE 158",
+      "courseName": "",
+      "lecturer": "T. Tienaah/E.V.S. Kwarteng",
+      "venue": "206",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GE 158",
+      "courseName": "",
+      "lecturer": "T. Tienaah/E.V.S. Kwarteng",
+      "venue": "206",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GE 162 (P)",
+      "courseName": "",
+      "lecturer": "J. Ayer/K. Obeng",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GE 162 (P)",
+      "courseName": "",
+      "lecturer": "J. Ayer/K. Obeng",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GE 162 (P)",
+      "courseName": "",
+      "lecturer": "J. Ayer/K. Obeng",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GE 162 (P)",
+      "courseName": "",
+      "lecturer": "J. Ayer/K. Obeng",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GE 162 (P)",
+      "courseName": "",
+      "lecturer": "J. Ayer/K. Obeng",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    }
+  ]
+}

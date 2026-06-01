@@ -4,7 +4,7 @@
   "year": 3,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "PCE 350",
@@ -127,7 +127,7 @@
       "courseCode": "PCE 352",
       "courseName": "",
       "lecturer": "A. Ntiamoah",
-      "venue": "PB020",
+      "venue": "303",
       "day": "Wednesday",
       "startTime": "13:00",
       "endTime": "13:55"
@@ -136,7 +136,7 @@
       "courseCode": "PCE 352",
       "courseName": "",
       "lecturer": "A. Ntiamoah",
-      "venue": "PB020",
+      "venue": "303",
       "day": "Wednesday",
       "startTime": "14:00",
       "endTime": "14:55"
@@ -172,7 +172,7 @@
       "courseCode": "CHE 366",
       "courseName": "/CHE 370",
       "lecturer": "E. K. Baah- Ennumh/B. Afotey",
-      "venue": "VCR/304",
+      "venue": "303/304",
       "day": "Thursday",
       "startTime": "11:30",
       "endTime": "12:25"
@@ -181,7 +181,7 @@
       "courseCode": "CHE 370",
       "courseName": "",
       "lecturer": "B. Afotey",
-      "venue": "N2",
+      "venue": "304",
       "day": "Thursday",
       "startTime": "13:00",
       "endTime": "13:55"

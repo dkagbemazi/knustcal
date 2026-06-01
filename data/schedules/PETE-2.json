@@ -1,0 +1,172 @@
+{
+  "program": "PETE",
+  "programName": "Petroleum Engineering",
+  "year": 2,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "R. E. Eghan",
+      "venue": "PB014",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "R. E. Eghan",
+      "venue": "PB014",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "PE 260",
+      "courseName": "",
+      "lecturer": "C.D. Adenutsi",
+      "venue": "VCR",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "PE 260",
+      "courseName": "",
+      "lecturer": "C.D. Adenutsi",
+      "venue": "VCR",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "PE 252",
+      "courseName": "",
+      "lecturer": "S. Adjei",
+      "venue": "ECR",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "PE 252",
+      "courseName": "",
+      "lecturer": "S. Adjei",
+      "venue": "ECR",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "PE 254",
+      "courseName": "",
+      "lecturer": "J. Twumasi",
+      "venue": "ECR",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "PE 254",
+      "courseName": "",
+      "lecturer": "J. Twumasi",
+      "venue": "ECR",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "R. E. Eghan",
+      "venue": "NEB-GF",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "R. E. Eghan",
+      "venue": "NEB-GF",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "PE 258",
+      "courseName": "",
+      "lecturer": "Y. A. Sokama- Neuyam",
+      "venue": "ECR",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "PE 258",
+      "courseName": "",
+      "lecturer": "Y. A. Sokama- Neuyam",
+      "venue": "ECR",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "PE 264",
+      "courseName": "",
+      "lecturer": "C. Y. Asante",
+      "venue": "304",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "PE 264",
+      "courseName": "",
+      "lecturer": "C. Y. Asante",
+      "venue": "304",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "PE 256",
+      "courseName": "",
+      "lecturer": "J. A. Quaye",
+      "venue": "304",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "PE 256",
+      "courseName": "",
+      "lecturer": "J. A. Quaye",
+      "venue": "304",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "PE 262",
+      "courseName": "",
+      "lecturer": "Y. A. Sokama- Neuyam",
+      "venue": "A110",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "PE 262",
+      "courseName": "",
+      "lecturer": "Y. A. Sokama- Neuyam",
+      "venue": "A110",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    }
+  ]
+}

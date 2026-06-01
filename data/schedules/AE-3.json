@@ -1,0 +1,271 @@
+{
+  "program": "AE",
+  "programName": "Agricultural Engineering",
+  "year": 3,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "ME 376",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "D/E",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 376",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "D/E",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AE 352",
+      "courseName": "",
+      "lecturer": "S. K. Agodzo",
+      "venue": "206",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AE 352",
+      "courseName": "",
+      "lecturer": "S. K. Agodzo",
+      "venue": "206",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AE 360",
+      "courseName": "",
+      "lecturer": "E. Mensah",
+      "venue": "303",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "AE 358",
+      "courseName": "",
+      "lecturer": "F. Kemausuor",
+      "venue": "303",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "AE 358",
+      "courseName": "",
+      "lecturer": "F. Kemausuor",
+      "venue": "303",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 376",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "PB014",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 376",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "PB014",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 366",
+      "courseName": "",
+      "lecturer": "F. K. Forson",
+      "venue": "A110",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "AE 360",
+      "courseName": "",
+      "lecturer": "E. Mensah",
+      "venue": "N2",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "AE 360",
+      "courseName": "",
+      "lecturer": "E. Mensah",
+      "venue": "N2",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "AE 356",
+      "courseName": "",
+      "lecturer": "S. H. M. Aikins",
+      "venue": "206",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AE 356",
+      "courseName": "",
+      "lecturer": "S. H. M. Aikins",
+      "venue": "206",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 374",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "PB020",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 374",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "PB020",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "AE 358",
+      "courseName": "",
+      "lecturer": "F. Kemausuor",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AE 358",
+      "courseName": "",
+      "lecturer": "F. Kemausuor",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AE 362",
+      "courseName": "",
+      "lecturer": "W. Amponsah",
+      "venue": "N1",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AE 362",
+      "courseName": "",
+      "lecturer": "W. Amponsah",
+      "venue": "N1",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 374",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "LT",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 366",
+      "courseName": "",
+      "lecturer": "F. K. Forson",
+      "venue": "PB020",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ME 366",
+      "courseName": "",
+      "lecturer": "F. K. Forson",
+      "venue": "PB020",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "AE 352",
+      "courseName": "",
+      "lecturer": "S. K. Agodzo",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AE 352",
+      "courseName": "",
+      "lecturer": "S. K. Agodzo",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AE 352",
+      "courseName": "",
+      "lecturer": "S. K. Agodzo",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AE 352",
+      "courseName": "",
+      "lecturer": "S. K. Agodzo",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AE 356",
+      "courseName": "",
+      "lecturer": "S. H. M. Aikins",
+      "venue": "206",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "AE 356",
+      "courseName": "",
+      "lecturer": "S. H. M. Aikins",
+      "venue": "206",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    }
+  ]
+}

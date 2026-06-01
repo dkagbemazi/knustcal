@@ -51,17 +51,28 @@ export function courseType(course: Course): CourseType {
   return "lecture";
 }
 
-// Group consecutive same-course slots (same code, same venue, end-of-one == start-of-next)
+// Largest gap (minutes) between two periods still treated as the same continuous
+// class. KNUST periods run e.g. 8:00-8:55 then 9:00-9:55 — a 5-minute changeover —
+// so back-to-back periods are never exactly adjacent. 10 minutes catches the
+// changeover but excludes real breaks (the next block starts 30+ min later).
+const CONSECUTIVE_GAP_MAX = 10;
+
+// Group consecutive same-course slots into one block. Same course code and venue,
+// with the next period starting within CONSECUTIVE_GAP_MAX minutes of this one ending.
 export function groupConsecutive(courses: Course[]): Course[] {
-  const sorted = [...courses].sort((a, b) => a.startTime.localeCompare(b.startTime));
+  const sorted = [...courses].sort((a, b) =>
+    a.startTime.localeCompare(b.startTime)
+  );
   const groups: Course[] = [];
   for (const c of sorted) {
     const last = groups[groups.length - 1];
+    const gap = last ? toMinutes(c.startTime) - toMinutes(last.endTime) : Infinity;
     if (
       last &&
       last.courseCode === c.courseCode &&
-      last.endTime === c.startTime &&
-      last.venue === c.venue
+      last.venue === c.venue &&
+      gap >= 0 &&
+      gap <= CONSECUTIVE_GAP_MAX
     ) {
       last.endTime = c.endTime;
     } else {
@@ -71,12 +82,26 @@ export function groupConsecutive(courses: Course[]): Course[] {
   return groups;
 }
 
+// Count classes per day AFTER grouping consecutive periods, so a course meeting
+// two back-to-back periods counts as one class — matching what the user sees.
 export function classesPerDay(courses: Course[]): Record<string, number> {
-  const map: Record<string, number> = Object.fromEntries(DAYS.map((d) => [d, 0]));
+  const byDay: Record<string, Course[]> = Object.fromEntries(
+    DAYS.map((d) => [d, [] as Course[]])
+  );
   for (const c of courses) {
-    if (c.day in map) map[c.day] = (map[c.day] || 0) + 1;
+    if (c.day in byDay) byDay[c.day].push(c);
+  }
+  const map: Record<string, number> = {};
+  for (const d of DAYS) {
+    map[d] = groupConsecutive(byDay[d]).length;
   }
   return map;
+}
+
+// Total distinct classes across the week, with consecutive periods grouped.
+export function totalClasses(courses: Course[]): number {
+  const counts = classesPerDay(courses);
+  return Object.values(counts).reduce((a, b) => a + b, 0);
 }
 
 export type EnrichedCourse = Course & { _when?: string };

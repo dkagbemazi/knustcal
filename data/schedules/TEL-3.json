@@ -4,7 +4,7 @@
   "year": 3,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "TE 354",
@@ -14,15 +14,6 @@
       "day": "Monday",
       "startTime": "08:00",
       "endTime": "08:55"
-    },
-    {
-      "courseCode": "TE 372",
-      "courseName": "",
-      "lecturer": "K.A.P. Agyekum",
-      "venue": "NEB-FF2",
-      "day": "Monday",
-      "startTime": "13:00",
-      "endTime": "13:55"
     },
     {
       "courseCode": "TE 358",
@@ -82,7 +73,7 @@
       "courseCode": "TE 356",
       "courseName": "",
       "lecturer": "K.A.P. Agyekum",
-      "venue": "PB208",
+      "venue": "PB001",
       "day": "Tuesday",
       "startTime": "13:00",
       "endTime": "13:55"
@@ -91,7 +82,7 @@
       "courseCode": "TE 356",
       "courseName": "",
       "lecturer": "K.A.P. Agyekum",
-      "venue": "PB208",
+      "venue": "PB001",
       "day": "Tuesday",
       "startTime": "14:00",
       "endTime": "14:55"
@@ -151,10 +142,19 @@
       "endTime": "18:55"
     },
     {
+      "courseCode": "TE 356",
+      "courseName": "",
+      "lecturer": "K.A.P. Agyekum",
+      "venue": "PB214",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
       "courseCode": "TE 352",
       "courseName": "",
       "lecturer": "J.D. Gadze",
-      "venue": "LT",
+      "venue": "VSLA",
       "day": "Thursday",
       "startTime": "09:00",
       "endTime": "09:55"

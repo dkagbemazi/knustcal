@@ -4,17 +4,8 @@
   "year": 2,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
-    {
-      "courseCode": "ENGL 264",
-      "courseName": "",
-      "lecturer": "P. Yeboah",
-      "venue": "304",
-      "day": "Monday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
     {
       "courseCode": "ME 252",
       "courseName": "",
@@ -70,25 +61,16 @@
       "endTime": "14:55"
     },
     {
-      "courseCode": "IE 296",
+      "courseCode": "ENGL 264",
       "courseName": "",
-      "lecturer": "Y. A. K. Fiagbe",
-      "venue": "LAB",
+      "lecturer": "P. Yeboah",
+      "venue": "ENG AUDIT",
       "day": "Tuesday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "IE 296",
-      "courseName": "",
-      "lecturer": "Y. A. K. Fiagbe",
-      "venue": "LAB",
-      "day": "Tuesday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "MME 274",
+      "courseCode": "IE 274",
       "courseName": "",
       "lecturer": "P.Y. Andoh",
       "venue": "VSLA",
@@ -97,13 +79,31 @@
       "endTime": "11:25"
     },
     {
-      "courseCode": "MME 274",
+      "courseCode": "IE 274",
       "courseName": "",
       "lecturer": "P.Y. Andoh",
       "venue": "VSLA",
       "day": "Wednesday",
       "startTime": "11:30",
       "endTime": "12:25"
+    },
+    {
+      "courseCode": "IE 296",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "IE 296",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
     },
     {
       "courseCode": "ME 266",
@@ -185,15 +185,6 @@
       "day": "Friday",
       "startTime": "10:30",
       "endTime": "11:25"
-    },
-    {
-      "courseCode": "ME 274",
-      "courseName": "",
-      "lecturer": "",
-      "venue": "PB012",
-      "day": "Friday",
-      "startTime": "11:30",
-      "endTime": "12:25"
     }
   ]
 }

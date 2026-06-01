@@ -4,13 +4,13 @@
   "year": 4,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "AME 496",
       "courseName": "",
       "lecturer": "S. A. Frimpong",
-      "venue": "PB212",
+      "venue": "ROOM B",
       "day": "Monday",
       "startTime": "13:00",
       "endTime": "13:55"
@@ -19,7 +19,7 @@
       "courseCode": "AME 496",
       "courseName": "",
       "lecturer": "S. A. Frimpong",
-      "venue": "PB212",
+      "venue": "ROOM B",
       "day": "Monday",
       "startTime": "14:00",
       "endTime": "14:55"
@@ -97,19 +97,19 @@
       "endTime": "14:55"
     },
     {
-      "courseCode": "ME 496",
-      "courseName": "/ME 456",
-      "lecturer": "S. M. Sackey",
-      "venue": "PB201/ECR",
+      "courseCode": "ME 456",
+      "courseName": "",
+      "lecturer": "P. Y. Andoh",
+      "venue": "NEB-FF2",
       "day": "Thursday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "ME 496",
-      "courseName": "/ME 456",
-      "lecturer": "S. M. Sackey",
-      "venue": "PB201/ECR",
+      "courseCode": "ME 456",
+      "courseName": "",
+      "lecturer": "P. Y. Andoh",
+      "venue": "NEB-FF2",
       "day": "Thursday",
       "startTime": "16:00",
       "endTime": "16:55"

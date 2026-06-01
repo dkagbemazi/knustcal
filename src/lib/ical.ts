@@ -1,4 +1,5 @@
 import { Course, SemesterConfig } from "./types";
+import { groupConsecutive } from "./format";
 
 const DAY_OFFSETS: Record<string, number> = {
   Monday: 0,
@@ -54,6 +55,39 @@ function escapeIcal(text: string): string {
     .replace(/\n/g, "\\n");
 }
 
+// Two reminders per class: 1 day before and 30 minutes before.
+function alarmLines(course: Course): string[] {
+  const summary = `${course.courseCode}${course.courseName ? " – " + course.courseName : ""}`;
+  const mk = (trigger: string, label: string) => [
+    "BEGIN:VALARM",
+    "ACTION:DISPLAY",
+    `DESCRIPTION:${escapeIcal(`${label}: ${summary} @ ${course.venue}`)}`,
+    `TRIGGER:${trigger}`,
+    "END:VALARM",
+  ];
+  return [...mk("-P1D", "Tomorrow"), ...mk("-PT30M", "In 30 min")];
+}
+
+function eventLines(
+  course: Course,
+  uid: string,
+  startDate: string,
+  untilDate: string
+): string[] {
+  return [
+    "BEGIN:VEVENT",
+    `UID:${uid}`,
+    `SUMMARY:${escapeIcal(course.courseCode)}${course.courseName ? " – " + escapeIcal(course.courseName) : ""}`,
+    `DTSTART:${formatDateTimeLocal(startDate, course.startTime)}`,
+    `DTEND:${formatDateTimeLocal(startDate, course.endTime)}`,
+    `RRULE:FREQ=WEEKLY;BYDAY=${DAY_RRULE[course.day]};UNTIL=${formatDateUTC(untilDate)}`,
+    `LOCATION:${escapeIcal(course.venue)}`,
+    `DESCRIPTION:Lecturer: ${escapeIcal(course.lecturer)}\\nCourse Code: ${escapeIcal(course.courseCode)}`,
+    ...alarmLines(course),
+    "END:VEVENT",
+  ];
+}
+
 export function generateIcal(
   courses: Course[],
   programCode: string,
@@ -67,56 +101,37 @@ export function generateIcal(
     "PRODID:-//KNUSTCal//Class Schedule//EN",
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
-    `X-WR-CALNAME:${programName} Year ${year}`,
+    `X-WR-CALNAME:${escapeIcal(programName)} Year ${year}`,
   ];
 
-  for (const course of courses) {
-    const dayOffset = DAY_OFFSETS[course.day];
-    if (dayOffset === undefined) continue;
+  // Group per day so consecutive same-course periods (e.g. 8:00-8:55 + 9:00-9:55)
+  // become a single calendar event (8:00-9:55) with a single set of reminders.
+  const byDay: Record<string, Course[]> = {};
+  for (const c of courses) {
+    if (DAY_OFFSETS[c.day] === undefined) continue;
+    (byDay[c.day] ||= []).push(c);
+  }
 
-    const uid_base = `${programCode.toLowerCase()}-${course.courseCode.replace(/\s+/g, "").toLowerCase()}-${course.day.toLowerCase()}-${course.startTime.replace(":", "")}`;
+  for (const day of Object.keys(byDay)) {
+    const merged = groupConsecutive(byDay[day]);
 
-    // Block 1: teachingStart to midsemStart (day before midsem)
-    const block1Start = getFirstOccurrence(config.teachingStart, course.day);
-    const block1UntilDate = addDays(config.midsemStart, -1);
+    for (const course of merged) {
+      const uidBase = `${programCode.toLowerCase()}-${course.courseCode.replace(/\s+/g, "").toLowerCase()}-${course.day.toLowerCase()}-${course.startTime.replace(":", "")}`;
 
-    // Block 2: teachingResumes to teachingEnd
-    const block2Start = getFirstOccurrence(config.teachingResumes, course.day);
-    const block2UntilDate = config.teachingEnd;
+      // Block 1: teachingStart → day before midsem
+      const block1Start = getFirstOccurrence(config.teachingStart, course.day);
+      const block1Until = addDays(config.midsemStart, -1);
+      lines.push(
+        ...eventLines(course, `${uidBase}-block1@knustcal`, block1Start, block1Until)
+      );
 
-    // Block 1 VEVENT
-    lines.push("BEGIN:VEVENT");
-    lines.push(`UID:${uid_base}-block1@knustcal`);
-    lines.push(
-      `SUMMARY:${escapeIcal(course.courseCode)}${course.courseName ? " – " + escapeIcal(course.courseName) : ""}`
-    );
-    lines.push(`DTSTART:${formatDateTimeLocal(block1Start, course.startTime)}`);
-    lines.push(`DTEND:${formatDateTimeLocal(block1Start, course.endTime)}`);
-    lines.push(
-      `RRULE:FREQ=WEEKLY;BYDAY=${DAY_RRULE[course.day]};UNTIL=${formatDateUTC(block1UntilDate)}`
-    );
-    lines.push(`LOCATION:${escapeIcal(course.venue)}`);
-    lines.push(
-      `DESCRIPTION:Lecturer: ${escapeIcal(course.lecturer)}\\nCourse Code: ${escapeIcal(course.courseCode)}`
-    );
-    lines.push("END:VEVENT");
-
-    // Block 2 VEVENT
-    lines.push("BEGIN:VEVENT");
-    lines.push(`UID:${uid_base}-block2@knustcal`);
-    lines.push(
-      `SUMMARY:${escapeIcal(course.courseCode)}${course.courseName ? " – " + escapeIcal(course.courseName) : ""}`
-    );
-    lines.push(`DTSTART:${formatDateTimeLocal(block2Start, course.startTime)}`);
-    lines.push(`DTEND:${formatDateTimeLocal(block2Start, course.endTime)}`);
-    lines.push(
-      `RRULE:FREQ=WEEKLY;BYDAY=${DAY_RRULE[course.day]};UNTIL=${formatDateUTC(block2UntilDate)}`
-    );
-    lines.push(`LOCATION:${escapeIcal(course.venue)}`);
-    lines.push(
-      `DESCRIPTION:Lecturer: ${escapeIcal(course.lecturer)}\\nCourse Code: ${escapeIcal(course.courseCode)}`
-    );
-    lines.push("END:VEVENT");
+      // Block 2: teachingResumes → teachingEnd
+      const block2Start = getFirstOccurrence(config.teachingResumes, course.day);
+      const block2Until = config.teachingEnd;
+      lines.push(
+        ...eventLines(course, `${uidBase}-block2@knustcal`, block2Start, block2Until)
+      );
+    }
   }
 
   lines.push("END:VCALENDAR");

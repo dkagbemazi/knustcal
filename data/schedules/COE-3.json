@@ -1,0 +1,271 @@
+{
+  "program": "COE",
+  "programName": "Computer Engineering",
+  "year": 3,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "COE 354",
+      "courseName": "",
+      "lecturer": "B. Kommey",
+      "venue": "NEB-GF",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "COE 354",
+      "courseName": "",
+      "lecturer": "B. Kommey",
+      "venue": "NEB-GF",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "COE 368",
+      "courseName": "",
+      "lecturer": "E. Keelson",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "COE 368",
+      "courseName": "",
+      "lecturer": "E. Keelson",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "COE 368",
+      "courseName": "",
+      "lecturer": "E. Keelson",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 392",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "COE 392",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "COE 392",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "COE 392",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "COE 392",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "COE 354",
+      "courseName": "",
+      "lecturer": "B. Kommey",
+      "venue": "NEB-TF",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "COE 354",
+      "courseName": "",
+      "lecturer": "B. Kommey",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "COE 354",
+      "courseName": "",
+      "lecturer": "B. Kommey",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 368",
+      "courseName": "",
+      "lecturer": "E. Keelson",
+      "venue": "NEB-SF",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "COE 368",
+      "courseName": "",
+      "lecturer": "E. Keelson",
+      "venue": "NEB-SF",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "COE 356",
+      "courseName": "",
+      "lecturer": "T-S M.A. Adjaidoo",
+      "venue": "NEB-SF",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "COE 356",
+      "courseName": "",
+      "lecturer": "T-S M.A. Adjaidoo",
+      "venue": "NEB-SF",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "COE 372",
+      "courseName": "",
+      "lecturer": "K.O. Boateng",
+      "venue": "NEB-TF",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "COE 372",
+      "courseName": "",
+      "lecturer": "K.O. Boateng",
+      "venue": "NEB-TF",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "COE 358",
+      "courseName": "",
+      "lecturer": "B. Kommey",
+      "venue": "NEB-GF",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "COE 358",
+      "courseName": "",
+      "lecturer": "B. Kommey",
+      "venue": "NEB-GF",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 372(P)",
+      "courseName": "",
+      "lecturer": "K. O. Boateng",
+      "venue": "N1",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "COE 372(P)",
+      "courseName": "",
+      "lecturer": "K. O. Boateng",
+      "venue": "N1",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "COE 372(P)",
+      "courseName": "",
+      "lecturer": "K. O. Boateng",
+      "venue": "N1",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "COE 372(P)",
+      "courseName": "",
+      "lecturer": "K. O. Boateng",
+      "venue": "N1",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "COE 358",
+      "courseName": "",
+      "lecturer": "B. Kommey",
+      "venue": "NEB-FF1",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 356",
+      "courseName": "",
+      "lecturer": "T-S M.A. Adjaidoo",
+      "venue": "NEB-FF1",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "COE 372",
+      "courseName": "",
+      "lecturer": "K. O. Boateng",
+      "venue": "NEB-TF",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "COE 372",
+      "courseName": "",
+      "lecturer": "K. O. Boateng",
+      "venue": "NEB-TF",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

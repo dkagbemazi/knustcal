@@ -4,7 +4,7 @@
   "year": 2,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "MATH 252 A",
@@ -131,15 +131,6 @@
       "day": "Thursday",
       "startTime": "09:00",
       "endTime": "09:55"
-    },
-    {
-      "courseCode": "MME 274",
-      "courseName": "",
-      "lecturer": "P.Y. Andoh",
-      "venue": "PB014",
-      "day": "Thursday",
-      "startTime": "10:30",
-      "endTime": "11:25"
     },
     {
       "courseCode": "ME 270",

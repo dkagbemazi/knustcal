@@ -4,25 +4,25 @@
   "year": 3,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "GED 364",
       "courseName": "",
       "lecturer": "M.C. Wilsonv",
-      "venue": "PB014",
+      "venue": "VSLA",
       "day": "Monday",
-      "startTime": "10:30",
-      "endTime": "11:25"
+      "startTime": "08:00",
+      "endTime": "08:55"
     },
     {
       "courseCode": "GED 364",
       "courseName": "",
       "lecturer": "M.C. Wilsonv",
-      "venue": "PB014",
+      "venue": "VSLA",
       "day": "Monday",
-      "startTime": "11:30",
-      "endTime": "12:25"
+      "startTime": "09:00",
+      "endTime": "09:55"
     },
     {
       "courseCode": "GED 366",
@@ -45,7 +45,7 @@
     {
       "courseCode": "GED 354",
       "courseName": "",
-      "lecturer": "B. Ali/D.O.B. Nuamah",
+      "lecturer": "B. Ali",
       "venue": "PB201",
       "day": "Monday",
       "startTime": "15:00",
@@ -54,7 +54,7 @@
     {
       "courseCode": "GED 354",
       "courseName": "",
-      "lecturer": "B. Ali/D.O.B. Nuamah",
+      "lecturer": "B. Ali",
       "venue": "PB201",
       "day": "Monday",
       "startTime": "16:00",
@@ -63,7 +63,7 @@
     {
       "courseCode": "GED 368",
       "courseName": "",
-      "lecturer": "E. K. Appiah- Adjei",
+      "lecturer": "E. K. Appiah- Adjei/B.A. Ayuba",
       "venue": "PB201",
       "day": "Tuesday",
       "startTime": "13:00",
@@ -72,7 +72,7 @@
     {
       "courseCode": "GED 354",
       "courseName": "",
-      "lecturer": "B. Ali/D.O.B. Nuamah",
+      "lecturer": "B. Ali",
       "venue": "PB001",
       "day": "Tuesday",
       "startTime": "15:00",
@@ -81,7 +81,7 @@
     {
       "courseCode": "GED 354",
       "courseName": "",
-      "lecturer": "B. Ali/D.O.B. Nuamah",
+      "lecturer": "B. Ali",
       "venue": "PB001",
       "day": "Tuesday",
       "startTime": "16:00",

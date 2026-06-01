@@ -4,7 +4,7 @@
   "year": 2,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "GE 282",
@@ -205,24 +205,6 @@
       "endTime": "16:55"
     },
     {
-      "courseCode": "GED 252",
-      "courseName": "",
-      "lecturer": "G. C. Amedjoe/P.",
-      "venue": "PB020",
-      "day": "Thursday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "GED 252",
-      "courseName": "",
-      "lecturer": "G. C. Amedjoe/P.",
-      "venue": "PB020",
-      "day": "Thursday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
       "courseCode": "GED 258",
       "courseName": "",
       "lecturer": "M. C. Wilson",
@@ -244,19 +226,19 @@
       "courseCode": "GED 252",
       "courseName": "",
       "lecturer": "G. C. Amedjoe/P.",
-      "venue": "FOSS B3",
+      "venue": "PB214",
       "day": "Thursday",
-      "startTime": "15:00",
-      "endTime": "15:55"
+      "startTime": "13:00",
+      "endTime": "13:55"
     },
     {
       "courseCode": "GED 252",
       "courseName": "",
       "lecturer": "G. C. Amedjoe/P.",
-      "venue": "FOSS B3",
+      "venue": "PB214",
       "day": "Thursday",
-      "startTime": "16:00",
-      "endTime": "16:55"
+      "startTime": "14:00",
+      "endTime": "14:55"
     },
     {
       "courseCode": "GED 262",

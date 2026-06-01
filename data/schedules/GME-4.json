@@ -1,0 +1,181 @@
+{
+  "program": "GME",
+  "programName": "Geomatic Engineering",
+  "year": 4,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "GE 472",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei /E.O. Akrofi",
+      "venue": "A110",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GE 472",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei /E.O. Akrofi",
+      "venue": "A110",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GE 464",
+      "courseName": "",
+      "lecturer": "J. W. D. Ayer /T. Tienaah",
+      "venue": "PB212",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GE 464",
+      "courseName": "",
+      "lecturer": "J. W. D. Ayer /T. Tienaah",
+      "venue": "PB212",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GE 476",
+      "courseName": "",
+      "lecturer": "E. O. Akrofi /I. Dadzie",
+      "venue": "A110",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "GE 476",
+      "courseName": "",
+      "lecturer": "E. O. Akrofi /I. Dadzie",
+      "venue": "A110",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "GE 476",
+      "courseName": "",
+      "lecturer": "E. O. Akrofi /I. Dadzie",
+      "venue": "304",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GE 474",
+      "courseName": "",
+      "lecturer": "J. A. Aryitey",
+      "venue": "PB201",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "GE 474",
+      "courseName": "",
+      "lecturer": "J. A. Aryitey",
+      "venue": "PB201",
+      "day": "Wednesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "GE 464",
+      "courseName": "",
+      "lecturer": "J. W. D. Ayer /T. Tienaah",
+      "venue": "GIS LAB",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GE 464",
+      "courseName": "",
+      "lecturer": "J. W. D. Ayer /T. Tienaah",
+      "venue": "GIS LAB",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GE 464",
+      "courseName": "",
+      "lecturer": "J. W. D. Ayer /T. Tienaah",
+      "venue": "GIS LAB",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GE 472 (P)",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GE 472 (P)",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GE 472 (P)",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GE 492",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GE 492",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GE 492",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GE 492",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

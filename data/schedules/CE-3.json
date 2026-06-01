@@ -1,0 +1,226 @@
+{
+  "program": "CE",
+  "programName": "Civil Engineering",
+  "year": 3,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "CE 352",
+      "courseName": "",
+      "lecturer": "M. Adom- Asamoah/R. O.",
+      "venue": "PB014",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 352",
+      "courseName": "",
+      "lecturer": "M. Adom- Asamoah/R. O.",
+      "venue": "PB014",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CE 360",
+      "courseName": "",
+      "lecturer": "V. K. A. Acquaah/F.",
+      "venue": "PB214",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "CE 360",
+      "courseName": "",
+      "lecturer": "V. K. A. Acquaah/F.",
+      "venue": "PB214",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "CE 356",
+      "courseName": "",
+      "lecturer": "K. A. Adjei/S.N. Odai",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 356",
+      "courseName": "",
+      "lecturer": "K. A. Adjei/S.N. Odai",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CE 376",
+      "courseName": "",
+      "lecturer": "J. B. Osei/E.Amposah",
+      "venue": "VSLA",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CE 376",
+      "courseName": "",
+      "lecturer": "J. B. Osei/E.Amposah",
+      "venue": "VSLA",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CE 378",
+      "courseName": "",
+      "lecturer": "F. J. Ayeh/E. Appiah-Effah",
+      "venue": "NEB-FF1",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "CE 378",
+      "courseName": "",
+      "lecturer": "F. J. Ayeh/E. Appiah-Effah",
+      "venue": "NEB-FF1",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "CE 364",
+      "courseName": "",
+      "lecturer": "K. B. Nyarko/E. Appiah-Effah",
+      "venue": "NEB-FF1",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "CE 378",
+      "courseName": "",
+      "lecturer": "F. J. Ayeh/E. Appiah-Effah",
+      "venue": "FOSS GF18",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 378",
+      "courseName": "",
+      "lecturer": "F. J. Ayeh/E. Appiah-Effah",
+      "venue": "FOSS GF18",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CE 364",
+      "courseName": "",
+      "lecturer": "K. B. Nyarko/E. Appiah-Effah",
+      "venue": "VSLA",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CE 364",
+      "courseName": "",
+      "lecturer": "K. B. Nyarko/E. Appiah-Effah",
+      "venue": "VSLA",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CE 360",
+      "courseName": "",
+      "lecturer": "V. K. A. Acquaah/F.",
+      "venue": "VSLA",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "CE 352",
+      "courseName": "",
+      "lecturer": "M. Adom- Asamoah/R. O.",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "CE 352",
+      "courseName": "",
+      "lecturer": "M. Adom- Asamoah/R. O.",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "CE 368",
+      "courseName": "",
+      "lecturer": "K. Tutu/M. Salifu",
+      "venue": "FOSS GF9",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 368",
+      "courseName": "",
+      "lecturer": "K. Tutu/M. Salifu",
+      "venue": "FOSS GF9",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CE 356",
+      "courseName": "",
+      "lecturer": "K. A. Adjei/S.N. Odai",
+      "venue": "NEB-FF1",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 356",
+      "courseName": "",
+      "lecturer": "K. A. Adjei/S.N. Odai",
+      "venue": "NEB-FF1",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CE 390",
+      "courseName": "",
+      "lecturer": "K.A. Tutu/M. Salifu",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "CE 390",
+      "courseName": "",
+      "lecturer": "K.A. Tutu/M. Salifu",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

@@ -4,8 +4,26 @@
   "year": 1,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
+    {
+      "courseCode": "ME 160",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 160",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
     {
       "courseCode": "EE 152",
       "courseName": "",
@@ -37,7 +55,7 @@
       "courseCode": "IE 174",
       "courseName": "",
       "lecturer": "F. K. A. Nyarko",
-      "venue": "304",
+      "venue": "NEB-TF",
       "day": "Tuesday",
       "startTime": "13:00",
       "endTime": "13:55"
@@ -46,7 +64,7 @@
       "courseCode": "IE 174",
       "courseName": "",
       "lecturer": "F. K. A. Nyarko",
-      "venue": "304",
+      "venue": "NEB-TF",
       "day": "Tuesday",
       "startTime": "14:00",
       "endTime": "14:55"
@@ -70,36 +88,36 @@
       "endTime": "09:55"
     },
     {
-      "courseCode": "ME 168",
+      "courseCode": "ME 164",
       "courseName": "",
-      "lecturer": "D. E. K. Dzebre",
+      "lecturer": "K. O. Amoabeng",
       "venue": "PB208",
       "day": "Wednesday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "ME 168",
+      "courseCode": "ME 164",
       "courseName": "",
-      "lecturer": "D. E. K. Dzebre",
+      "lecturer": "K. O. Amoabeng",
       "venue": "PB208",
       "day": "Wednesday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "ME 164",
+      "courseCode": "ME 168",
       "courseName": "",
-      "lecturer": "K. O. Amoabeng",
+      "lecturer": "D. E. K. Dzebre",
       "venue": "PB208",
       "day": "Wednesday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "ME 164",
+      "courseCode": "ME 168",
       "courseName": "",
-      "lecturer": "K. O. Amoabeng",
+      "lecturer": "D. E. K. Dzebre",
       "venue": "PB208",
       "day": "Wednesday",
       "startTime": "16:00",
@@ -172,7 +190,7 @@
       "courseCode": "MATH 152 B",
       "courseName": "",
       "lecturer": "J. Ezearn",
-      "venue": "PB208",
+      "venue": "PB214",
       "day": "Friday",
       "startTime": "10:30",
       "endTime": "11:25"
@@ -181,7 +199,7 @@
       "courseCode": "MATH 152 B",
       "courseName": "",
       "lecturer": "J. Ezearn",
-      "venue": "PB208",
+      "venue": "PB214",
       "day": "Friday",
       "startTime": "11:30",
       "endTime": "12:25"

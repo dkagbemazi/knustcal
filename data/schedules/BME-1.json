@@ -4,7 +4,7 @@
   "year": 1,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "PHY 154",
@@ -100,7 +100,7 @@
       "courseCode": "MATH 152 A",
       "courseName": "",
       "lecturer": "J.K.K. Asamoah",
-      "venue": "NEB-GF",
+      "venue": "NEB-TF",
       "day": "Wednesday",
       "startTime": "08:00",
       "endTime": "08:55"
@@ -109,7 +109,7 @@
       "courseCode": "MATH 152 A",
       "courseName": "",
       "lecturer": "J.K.K. Asamoah",
-      "venue": "NEB-GF",
+      "venue": "NEB-TF",
       "day": "Wednesday",
       "startTime": "09:00",
       "endTime": "09:55"

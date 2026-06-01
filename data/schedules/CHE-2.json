@@ -1,0 +1,190 @@
+{
+  "program": "CHE",
+  "programName": "Chemical Engineering",
+  "year": 2,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "CHE 258",
+      "courseName": "",
+      "lecturer": "L. Darkwah",
+      "venue": "VSLA",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CHE 258",
+      "courseName": "",
+      "lecturer": "L. Darkwah",
+      "venue": "VSLA",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CHE 258",
+      "courseName": "",
+      "lecturer": "L. Darkwah",
+      "venue": "PB014",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "CHE 256",
+      "courseName": "",
+      "lecturer": "Zs. Momade",
+      "venue": "PB020",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CHE 256",
+      "courseName": "",
+      "lecturer": "Zs. Momade",
+      "venue": "PB020",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CHE 252",
+      "courseName": "",
+      "lecturer": "M. A. Rockson",
+      "venue": "PB014",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CHE 252",
+      "courseName": "",
+      "lecturer": "M. A. Rockson",
+      "venue": "PB014",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "B. Barnes",
+      "venue": "VSLA",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "B. Barnes",
+      "venue": "VSLA",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "CHE 256",
+      "courseName": "",
+      "lecturer": "Zs. Momade",
+      "venue": "A110",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CHEM 280",
+      "courseName": "",
+      "lecturer": "F. Opoku/C. R. Kwawu",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CHEM 280",
+      "courseName": "",
+      "lecturer": "F. Opoku/C. R. Kwawu",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CHEM 280",
+      "courseName": "",
+      "lecturer": "F. Opoku/C. R. Kwawu",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CHEM 280",
+      "courseName": "",
+      "lecturer": "F. Opoku/C. R. Kwawu",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "B. Barnes",
+      "venue": "PB201",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "B. Barnes",
+      "venue": "PB201",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CHE 250",
+      "courseName": "",
+      "lecturer": "D. A. Anang",
+      "venue": "PB201",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CHE 250",
+      "courseName": "",
+      "lecturer": "D. A. Anang",
+      "venue": "PB201",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CHE 254",
+      "courseName": "",
+      "lecturer": "J. Bonsu",
+      "venue": "PB201",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CHE 254",
+      "courseName": "",
+      "lecturer": "J. Bonsu",
+      "venue": "PB201",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    }
+  ]
+}

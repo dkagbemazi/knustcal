@@ -1,0 +1,244 @@
+{
+  "program": "EE",
+  "programName": "Electrical & Electronic Engineering",
+  "year": 2,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "EE 262",
+      "courseName": "",
+      "lecturer": "P. Asigri",
+      "venue": "NEB-GF",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "TE 262",
+      "courseName": "",
+      "lecturer": "K. Oteng Gyasi",
+      "venue": "NEB-TF",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "TE 262",
+      "courseName": "",
+      "lecturer": "K. Oteng Gyasi",
+      "venue": "NEB-TF",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "MENSAH",
+      "venue": "NEB-SF",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "MENSAH",
+      "venue": "NEB-SF",
+      "day": "Monday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "EE 272",
+      "courseName": "",
+      "lecturer": "D. Opoku",
+      "venue": "NEB-GF",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "EE 272",
+      "courseName": "",
+      "lecturer": "D. Opoku",
+      "venue": "NEB-GF",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "EE 258",
+      "courseName": "",
+      "lecturer": "F.B. Effah",
+      "venue": "NEB-SF",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "EE 258",
+      "courseName": "",
+      "lecturer": "F.B. Effah",
+      "venue": "NEB-SF",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 262",
+      "courseName": "",
+      "lecturer": "P. Asigri",
+      "venue": "NEB-SF",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "EE 262",
+      "courseName": "",
+      "lecturer": "P. Asigri",
+      "venue": "NEB-SF",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "EE 292",
+      "courseName": "",
+      "lecturer": "E. A. Frimpong",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "EE 292",
+      "courseName": "",
+      "lecturer": "E. A. Frimpong",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "EE 292",
+      "courseName": "",
+      "lecturer": "E. A. Frimpong",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "EE 292",
+      "courseName": "",
+      "lecturer": "E. A. Frimpong",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 292",
+      "courseName": "",
+      "lecturer": "E. A. Frimpong",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "EE 292",
+      "courseName": "",
+      "lecturer": "E. A. Frimpong",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "EE 292",
+      "courseName": "",
+      "lecturer": "E. A. Frimpong",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ECON 152",
+      "courseName": "/ACF",
+      "lecturer": "P. O. Takyi / E. Yeboah",
+      "venue": "EA/PB020",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ECON 152",
+      "courseName": "/ACF",
+      "lecturer": "P. O. Takyi / E. Yeboah",
+      "venue": "EA/PB020",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "MENSAH",
+      "venue": "FOSS B4",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "MENSAH",
+      "venue": "FOSS B4",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 272",
+      "courseName": "",
+      "lecturer": "D. Opoku",
+      "venue": "NEB-TF",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "FC 182",
+      "courseName": "",
+      "lecturer": "C. Boakye Agyemang",
+      "venue": "FOSS B6",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "FC 182",
+      "courseName": "",
+      "lecturer": "C. Boakye Agyemang",
+      "venue": "FOSS B6",
+      "day": "Thursday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "TE 262",
+      "courseName": "",
+      "lecturer": "",
+      "venue": "NEB-GF",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    }
+  ]
+}

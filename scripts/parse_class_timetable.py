@@ -10,11 +10,25 @@ import json
 import os
 import re
 from collections import defaultdict
+from datetime import date
 
 import pdfplumber
 
-# Map column header abbreviations to program codes
+# Map column header abbreviations to program codes.
+# Covers both timetable parts: TT1 (Part 1) and TT2 (Part 2).
 HEADER_TO_CODE = {
+    # --- TT1 (Part 1) ---
+    "AEROSPACE": "AERO",
+    "AGRIC": "AE",
+    "CHEMICAL": "CHE",
+    "CIVIL": "CE",
+    "COMPUTER": "COE",
+    "ELECTRICAL": "EE",
+    "GEOMATIC": "GME",
+    "MECHANICAL": "ME",
+    "MATERIALS": "MSE",
+    "PETROLEUM": "PETE",
+    # --- TT2 (Part 2) ---
     "GEOLOGICAL": "GEOL",
     "TELECOM": "TEL",
     "BIOMEDICAL": "BME",
@@ -26,6 +40,18 @@ HEADER_TO_CODE = {
 }
 
 HEADER_TO_NAME = {
+    # --- TT1 (Part 1) ---
+    "AERO": "Aerospace Engineering",
+    "AE": "Agricultural Engineering",
+    "CHE": "Chemical Engineering",
+    "CE": "Civil Engineering",
+    "COE": "Computer Engineering",
+    "EE": "Electrical & Electronic Engineering",
+    "GME": "Geomatic Engineering",
+    "ME": "Mechanical Engineering",
+    "MSE": "Materials Science & Engineering",
+    "PETE": "Petroleum Engineering",
+    # --- TT2 (Part 2) ---
     "GEOL": "Geological Engineering",
     "TEL": "Telecommunications Engineering",
     "BME": "Biomedical Engineering",
@@ -264,17 +290,17 @@ def main():
         "--output", default="../data/schedules/", help="Output directory for JSON files"
     )
     parser.add_argument(
-        "--semester-start", default="2026-01-12", help="Teaching start date (YYYY-MM-DD)"
+        "--semester-start", default="2026-05-25", help="Teaching start date (YYYY-MM-DD)"
     )
     parser.add_argument(
-        "--semester-end", default="2026-05-08", help="Semester end date (YYYY-MM-DD)"
+        "--semester-end", default="2026-09-04", help="Semester end date (YYYY-MM-DD)"
     )
     parser.add_argument(
         "--last-updated", default=None, help="lastUpdated date (defaults to today)"
     )
     args = parser.parse_args()
 
-    last_updated = args.last_updated or __import__("datetime").date.today().isoformat()
+    last_updated = args.last_updated or date.today().isoformat()
 
     os.makedirs(args.output, exist_ok=True)
 

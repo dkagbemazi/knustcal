@@ -4,7 +4,7 @@
   "year": 1,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "CE 156",
@@ -81,7 +81,7 @@
     {
       "courseCode": "GED 164",
       "courseName": "",
-      "lecturer": "A. Asare/A.K.Kwa",
+      "lecturer": "A.K.Kwaw",
       "venue": "LT",
       "day": "Wednesday",
       "startTime": "08:00",
@@ -90,7 +90,7 @@
     {
       "courseCode": "GED 164",
       "courseName": "",
-      "lecturer": "A. Asare/A.K.Kwa",
+      "lecturer": "A.K.Kwaw",
       "venue": "LT",
       "day": "Wednesday",
       "startTime": "09:00",
@@ -216,7 +216,7 @@
     {
       "courseCode": "GED 164",
       "courseName": "",
-      "lecturer": "A. Asare/A.K.Kwa",
+      "lecturer": "A.K.Kwaw",
       "venue": "LAB",
       "day": "Friday",
       "startTime": "08:00",
@@ -225,7 +225,7 @@
     {
       "courseCode": "GED 164",
       "courseName": "",
-      "lecturer": "A. Asare/A.K.Kwa",
+      "lecturer": "A.K.Kwaw",
       "venue": "LAB",
       "day": "Friday",
       "startTime": "09:00",

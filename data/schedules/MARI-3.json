@@ -4,7 +4,7 @@
   "year": 3,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "MME 356",
@@ -43,28 +43,10 @@
       "endTime": "12:25"
     },
     {
-      "courseCode": "ME 352",
-      "courseName": "",
-      "lecturer": "G. F. K. Tay",
-      "venue": "ENG AUDIT",
-      "day": "Tuesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "ME 352",
-      "courseName": "",
-      "lecturer": "G. F. K. Tay",
-      "venue": "ENG AUDIT",
-      "day": "Tuesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
       "courseCode": "ME 366",
       "courseName": "",
       "lecturer": "F. K. Forson",
-      "venue": "PB212",
+      "venue": "A110",
       "day": "Tuesday",
       "startTime": "13:00",
       "endTime": "13:55"
@@ -106,10 +88,28 @@
       "endTime": "12:25"
     },
     {
+      "courseCode": "ME 352",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "ROOM B",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 352",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "ROOM B",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
       "courseCode": "ME 362",
       "courseName": "",
       "lecturer": "F. W. Adam",
-      "venue": "206",
+      "venue": "VSLA",
       "day": "Wednesday",
       "startTime": "16:00",
       "endTime": "16:55"
@@ -118,7 +118,7 @@
       "courseCode": "ME 362",
       "courseName": "",
       "lecturer": "F. W. Adam",
-      "venue": "206",
+      "venue": "VSLA",
       "day": "Wednesday",
       "startTime": "17:00",
       "endTime": "17:55"
@@ -136,10 +136,10 @@
       "courseCode": "ME 352",
       "courseName": "",
       "lecturer": "G. F. K. Tay",
-      "venue": "303",
+      "venue": "ROOM B",
       "day": "Thursday",
-      "startTime": "09:00",
-      "endTime": "09:55"
+      "startTime": "10:30",
+      "endTime": "11:25"
     },
     {
       "courseCode": "MME 356",
@@ -154,7 +154,7 @@
       "courseCode": "ME 366",
       "courseName": "",
       "lecturer": "F. K. Forson",
-      "venue": "ROOM A",
+      "venue": "PB020",
       "day": "Thursday",
       "startTime": "15:00",
       "endTime": "15:55"
@@ -163,7 +163,7 @@
       "courseCode": "ME 366",
       "courseName": "",
       "lecturer": "F. K. Forson",
-      "venue": "ROOM A",
+      "venue": "PB020",
       "day": "Thursday",
       "startTime": "16:00",
       "endTime": "16:55"

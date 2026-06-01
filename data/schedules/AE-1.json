@@ -1,0 +1,244 @@
+{
+  "program": "AE",
+  "programName": "Agricultural Engineering",
+  "year": 1,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "ME 160",
+      "courseName": "",
+      "lecturer": "J. Aveyire",
+      "venue": "PB008",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 160",
+      "courseName": "",
+      "lecturer": "J. Aveyire",
+      "venue": "PB008",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AE 158",
+      "courseName": "",
+      "lecturer": "E. Bessah",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AE 158",
+      "courseName": "",
+      "lecturer": "E. Bessah",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AE 196",
+      "courseName": "",
+      "lecturer": "M. Adusei-Bonsu",
+      "venue": "A110",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ME 162",
+      "courseName": "",
+      "lecturer": "D.K. Oppong",
+      "venue": "303",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 162",
+      "courseName": "",
+      "lecturer": "D.K. Oppong",
+      "venue": "303",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "NEB-TF",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "NEB-TF",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "N. Prah",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AE 196",
+      "courseName": "",
+      "lecturer": "M. Adusei-Bonsu",
+      "venue": "PRACTICALS",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AE 196",
+      "courseName": "",
+      "lecturer": "M. Adusei-Bonsu",
+      "venue": "PRACTICALS",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "AE 196",
+      "courseName": "",
+      "lecturer": "M. Adusei-Bonsu",
+      "venue": "PRACTICALS",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "P. Abakah",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "P. Abakah",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "NEB-FF1",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "NEB-FF1",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 162",
+      "courseName": "",
+      "lecturer": "D.K. Oppong",
+      "venue": "A110",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "N. Prah",
+      "venue": "FOSS B4",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "N. Prah",
+      "venue": "FOSS B4",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AE 162",
+      "courseName": "",
+      "lecturer": "E. Bessah",
+      "venue": "PB020",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AE 162",
+      "courseName": "",
+      "lecturer": "E. Bessah",
+      "venue": "PB008",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 160",
+      "courseName": "",
+      "lecturer": "J. Aveyire",
+      "venue": "PB008",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 160",
+      "courseName": "",
+      "lecturer": "J. Aveyire",
+      "venue": "PB008",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "PB020",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "PB020",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

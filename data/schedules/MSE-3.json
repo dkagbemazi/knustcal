@@ -1,0 +1,271 @@
+{
+  "program": "MSE",
+  "programName": "Materials Science & Engineering",
+  "year": 3,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "MSE 352",
+      "courseName": "",
+      "lecturer": "A. Andrews",
+      "venue": "PB208",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MSE 352",
+      "courseName": "",
+      "lecturer": "A. Andrews",
+      "venue": "PB208",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MSE 364",
+      "courseName": "",
+      "lecturer": "E.K. Arthur",
+      "venue": "PB014",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MSE 352",
+      "courseName": "",
+      "lecturer": "A. Andrews",
+      "venue": "ECR",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MSE 364",
+      "courseName": "",
+      "lecturer": "E.K. Arthur",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MSE 364",
+      "courseName": "",
+      "lecturer": "E.K. Arthur",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MSE 364",
+      "courseName": "",
+      "lecturer": "E.K. Arthur",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MSE 364",
+      "courseName": "",
+      "lecturer": "E.K. Arthur",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MSE 364",
+      "courseName": "",
+      "lecturer": "E.K. Arthur",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MSE 364",
+      "courseName": "",
+      "lecturer": "E.K. Arthur",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MSE 364",
+      "courseName": "",
+      "lecturer": "E.K. Arthur",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "MSE 364",
+      "courseName": "",
+      "lecturer": "E.K. Arthur",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "MSE 358",
+      "courseName": "",
+      "lecturer": "M. A. Nartey",
+      "venue": "PB014",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MSE 358",
+      "courseName": "",
+      "lecturer": "M. A. Nartey",
+      "venue": "PB014",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MSE 362",
+      "courseName": "",
+      "lecturer": "S. Kwofie",
+      "venue": "PB214",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MSE 362",
+      "courseName": "",
+      "lecturer": "S. Kwofie",
+      "venue": "PB214",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MSE 360",
+      "courseName": "",
+      "lecturer": "K. Mensah- Darkwa",
+      "venue": "PB212",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MSE 360",
+      "courseName": "",
+      "lecturer": "K. Mensah- Darkwa",
+      "venue": "PB212",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "MSE 360",
+      "courseName": "",
+      "lecturer": "K. Mensah- Darkwa",
+      "venue": "PB212",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "MSE 356",
+      "courseName": "",
+      "lecturer": "E. K. A. Asare",
+      "venue": "PB214",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MSE 356",
+      "courseName": "",
+      "lecturer": "E. K. A. Asare",
+      "venue": "PB214",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MSE 354",
+      "courseName": "",
+      "lecturer": "S. Kwofie",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MSE 354",
+      "courseName": "",
+      "lecturer": "S. Kwofie",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MSE 396",
+      "courseName": "",
+      "lecturer": "B. O. Sekyere",
+      "venue": "PB014",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MSE 396",
+      "courseName": "",
+      "lecturer": "B. O. Sekyere",
+      "venue": "PB014",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MSE 362",
+      "courseName": "",
+      "lecturer": "S. Kwofie",
+      "venue": "PB014",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MSE 396",
+      "courseName": "",
+      "lecturer": "B. O. Sekyere",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MSE 396",
+      "courseName": "",
+      "lecturer": "B. O. Sekyere",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MSE 396",
+      "courseName": "",
+      "lecturer": "B. O. Sekyere",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

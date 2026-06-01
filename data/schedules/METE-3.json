@@ -4,34 +4,34 @@
   "year": 3,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "METE 354",
       "courseName": "",
       "lecturer": "F.O. Agyemang",
-      "venue": "ECR",
+      "venue": "NEB-FF2",
       "day": "Monday",
-      "startTime": "08:00",
-      "endTime": "08:55"
+      "startTime": "11:30",
+      "endTime": "12:25"
     },
     {
       "courseCode": "METE 354",
       "courseName": "",
       "lecturer": "F.O. Agyemang",
-      "venue": "ECR",
+      "venue": "NEB-FF2",
       "day": "Monday",
-      "startTime": "09:00",
-      "endTime": "09:55"
+      "startTime": "13:00",
+      "endTime": "13:55"
     },
     {
       "courseCode": "METE 358",
       "courseName": "",
       "lecturer": "E.K. Arthur",
-      "venue": "VCR",
+      "venue": "PB014",
       "day": "Monday",
-      "startTime": "11:30",
-      "endTime": "12:25"
+      "startTime": "14:00",
+      "endTime": "14:55"
     },
     {
       "courseCode": "METE 352",
@@ -64,7 +64,7 @@
       "courseCode": "MSE 358",
       "courseName": "",
       "lecturer": "M. A. Nartey",
-      "venue": "VSLA",
+      "venue": "PB014",
       "day": "Wednesday",
       "startTime": "08:00",
       "endTime": "08:55"
@@ -73,7 +73,7 @@
       "courseCode": "MSE 358",
       "courseName": "",
       "lecturer": "M. A. Nartey",
-      "venue": "VSLA",
+      "venue": "PB014",
       "day": "Wednesday",
       "startTime": "09:00",
       "endTime": "09:55"
@@ -172,7 +172,7 @@
       "courseCode": "MSE 354",
       "courseName": "",
       "lecturer": "S. Kwofie",
-      "venue": "PB014",
+      "venue": "PB214",
       "day": "Friday",
       "startTime": "08:00",
       "endTime": "08:55"
@@ -181,7 +181,7 @@
       "courseCode": "MSE 354",
       "courseName": "",
       "lecturer": "S. Kwofie",
-      "venue": "PB014",
+      "venue": "PB214",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"

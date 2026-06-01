@@ -4,7 +4,7 @@
   "year": 3,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "AME 376",
@@ -136,16 +136,16 @@
       "courseCode": "ME 362",
       "courseName": "",
       "lecturer": "F. W. Adam",
-      "venue": "206",
+      "venue": "VSLA",
       "day": "Wednesday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "ME 362",
+      "courseCode": "AME 362",
       "courseName": "",
       "lecturer": "F. W. Adam",
-      "venue": "206",
+      "venue": "VSLA",
       "day": "Wednesday",
       "startTime": "17:00",
       "endTime": "17:55"
@@ -154,7 +154,7 @@
       "courseCode": "AME 362",
       "courseName": "",
       "lecturer": "F. W. Adam",
-      "venue": "LT",
+      "venue": "303",
       "day": "Thursday",
       "startTime": "08:00",
       "endTime": "08:55"

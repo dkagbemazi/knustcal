@@ -4,8 +4,26 @@
   "year": 1,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
+    {
+      "courseCode": "ME 160",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 160",
+      "courseName": "",
+      "lecturer": "C. K. K. Sekyere",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
     {
       "courseCode": "ME 164",
       "courseName": "",
@@ -43,19 +61,19 @@
       "endTime": "11:25"
     },
     {
-      "courseCode": "MME 174",
+      "courseCode": "ME 174",
       "courseName": "",
-      "lecturer": "F. K. A. Nyarko",
-      "venue": "PB001",
+      "lecturer": "F.K.A. Nyarko",
+      "venue": "NEB-TF",
       "day": "Tuesday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "MME 174",
+      "courseCode": "ME 174",
       "courseName": "",
-      "lecturer": "F. K. A. Nyarko",
-      "venue": "PB001",
+      "lecturer": "F.K.A. Nyarko",
+      "venue": "NEB-TF",
       "day": "Tuesday",
       "startTime": "14:00",
       "endTime": "14:55"

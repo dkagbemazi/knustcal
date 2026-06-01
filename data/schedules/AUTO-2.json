@@ -4,7 +4,7 @@
   "year": 2,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "AME 284",
@@ -46,7 +46,7 @@
       "courseCode": "ME 264",
       "courseName": "",
       "lecturer": "J. Ampofo",
-      "venue": "",
+      "venue": "LT",
       "day": "Tuesday",
       "startTime": "10:30",
       "endTime": "11:25"
@@ -55,7 +55,7 @@
       "courseCode": "ME 264",
       "courseName": "",
       "lecturer": "J. Ampofo",
-      "venue": "",
+      "venue": "LT",
       "day": "Tuesday",
       "startTime": "11:30",
       "endTime": "12:25"
@@ -106,7 +106,7 @@
       "endTime": "17:55"
     },
     {
-      "courseCode": "MME 274",
+      "courseCode": "AME 274",
       "courseName": "",
       "lecturer": "P.Y. Andoh",
       "venue": "VSLA",
@@ -115,22 +115,13 @@
       "endTime": "11:25"
     },
     {
-      "courseCode": "MME 274",
+      "courseCode": "AME 274",
       "courseName": "",
       "lecturer": "P.Y. Andoh",
       "venue": "VSLA",
       "day": "Wednesday",
       "startTime": "11:30",
       "endTime": "12:25"
-    },
-    {
-      "courseCode": "AME 274",
-      "courseName": "",
-      "lecturer": "P.Y. Andoh",
-      "venue": "PB014",
-      "day": "Thursday",
-      "startTime": "10:30",
-      "endTime": "11:25"
     },
     {
       "courseCode": "AME 270",
@@ -172,7 +163,7 @@
       "courseCode": "ME 252",
       "courseName": "",
       "lecturer": "Y. A. K. Fiagbe",
-      "venue": "N2",
+      "venue": "NEB-GF",
       "day": "Thursday",
       "startTime": "17:00",
       "endTime": "17:55"
@@ -181,7 +172,7 @@
       "courseCode": "ME 252",
       "courseName": "",
       "lecturer": "Y. A. K. Fiagbe",
-      "venue": "N2",
+      "venue": "NEB-GF",
       "day": "Thursday",
       "startTime": "18:00",
       "endTime": "18:55"

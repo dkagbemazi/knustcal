@@ -1,0 +1,235 @@
+{
+  "program": "AERO",
+  "programName": "Aerospace Engineering",
+  "year": 1,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "ME 164",
+      "courseName": "",
+      "lecturer": "D. E. K. Dzebre",
+      "venue": "ROOM A",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 164",
+      "courseName": "",
+      "lecturer": "D. E. K. Dzebre",
+      "venue": "ROOM A",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "N. Prah II",
+      "venue": "LAB",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 158",
+      "courseName": "",
+      "lecturer": "M. N. Sackey",
+      "venue": "D/E",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 158",
+      "courseName": "",
+      "lecturer": "M. N. Sackey",
+      "venue": "D/E",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 158",
+      "courseName": "",
+      "lecturer": "M. N. Sackey",
+      "venue": "D/E",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 158",
+      "courseName": "",
+      "lecturer": "M. N. Sackey",
+      "venue": "D/E",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AERO 174",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "NEB-TF",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "AERO 174",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "NEB-TF",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 168",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "VIRTUAL",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 168",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "VIRTUAL",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "N. Prah II",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "AERO 174",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "PRACTICALS",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "AERO 174",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "PRACTICALS",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "AERO 174",
+      "courseName": "",
+      "lecturer": "F. K. A. Nyarko",
+      "venue": "PRACTICALS",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "P. Abakah",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "P. Abakah",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "J. Ezearn",
+      "venue": "PB214",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "J. Ezearn",
+      "venue": "PB214",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "N. Prah II",
+      "venue": "FOSS B4",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "N. Prah II",
+      "venue": "FOSS B4",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "J. Ezearn",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "J. Ezearn",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 168",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "NEB-SF",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 168",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "NEB-SF",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    }
+  ]
+}

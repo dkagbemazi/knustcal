@@ -1,0 +1,172 @@
+{
+  "program": "MSE",
+  "programName": "Materials Science & Engineering",
+  "year": 2,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "MSE 258",
+      "courseName": "",
+      "lecturer": "E.K. Arthur",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "PB201",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "PB201",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MSE 254",
+      "courseName": "",
+      "lecturer": "A. Andrews",
+      "venue": "PB208",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "MSE 260",
+      "courseName": "",
+      "lecturer": "E. Gikunoo",
+      "venue": "PB201",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MSE 260",
+      "courseName": "",
+      "lecturer": "E. Gikunoo",
+      "venue": "PB201",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MSE 252",
+      "courseName": "",
+      "lecturer": "F.O. Agyemang",
+      "venue": "A110",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MSE 262",
+      "courseName": "",
+      "lecturer": "K. Mensah- Darkwa",
+      "venue": "PB201",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MSE 262",
+      "courseName": "",
+      "lecturer": "K. Mensah- Darkwa",
+      "venue": "PB201",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MSE 256",
+      "courseName": "",
+      "lecturer": "E. Asare",
+      "venue": "VCR",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MSE 256",
+      "courseName": "",
+      "lecturer": "E. Asare",
+      "venue": "VCR",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MSE 254",
+      "courseName": "",
+      "lecturer": "A. Andrews",
+      "venue": "PB001",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MSE 254",
+      "courseName": "",
+      "lecturer": "A. Andrews",
+      "venue": "PB001",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MSE 252",
+      "courseName": "",
+      "lecturer": "F.O. Agyemang",
+      "venue": "PB001",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MSE 252",
+      "courseName": "",
+      "lecturer": "F.O. Agyemang",
+      "venue": "PB001",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MSE 256",
+      "courseName": "",
+      "lecturer": "E. Asare",
+      "venue": "PB208",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "PB001",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "PB001",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    }
+  ]
+}

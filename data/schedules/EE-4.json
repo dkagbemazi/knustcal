@@ -1,0 +1,271 @@
+{
+  "program": "EE",
+  "programName": "Electrical & Electronic Engineering",
+  "year": 4,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "COE 486",
+      "courseName": "",
+      "lecturer": "A.S. Agbemenu",
+      "venue": "ECR",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "COE 486",
+      "courseName": "",
+      "lecturer": "A.S. Agbemenu",
+      "venue": "ECR",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 486",
+      "courseName": "",
+      "lecturer": "A.S. Agbemenu",
+      "venue": "NEB-FF2",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "TE 472",
+      "courseName": "",
+      "lecturer": "J. D. Gadze",
+      "venue": "NEB-FF2",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "TE 472",
+      "courseName": "",
+      "lecturer": "J. D. Gadze",
+      "venue": "NEB-FF2",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "EE 466",
+      "courseName": "",
+      "lecturer": "E. K. Anto",
+      "venue": "206",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "EE 466",
+      "courseName": "",
+      "lecturer": "E. K. Anto",
+      "venue": "206",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "EE 468",
+      "courseName": "",
+      "lecturer": "E. A. Frimpong",
+      "venue": "NEB-GF",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "EE 468",
+      "courseName": "",
+      "lecturer": "E. A. Frimpong",
+      "venue": "NEB-GF",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 492",
+      "courseName": "",
+      "lecturer": "L. Mensah/S. Aikins/C. Aseidu",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 492",
+      "courseName": "",
+      "lecturer": "L. Mensah/S. Aikins/C. Aseidu",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "TE 472",
+      "courseName": "",
+      "lecturer": "J. D. Gadze",
+      "venue": "PB212",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "EE 466",
+      "courseName": "",
+      "lecturer": "E. K. Anto",
+      "venue": "PB212",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "EE 472",
+      "courseName": "",
+      "lecturer": "J. J. Kponyo",
+      "venue": "PB020",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "EE 472",
+      "courseName": "",
+      "lecturer": "J. J. Kponyo",
+      "venue": "PB020",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "EE 484",
+      "courseName": "",
+      "lecturer": "D. Opoku",
+      "venue": "PB014",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "EE 484",
+      "courseName": "",
+      "lecturer": "D. Opoku",
+      "venue": "PB014",
+      "day": "Wednesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "EE 472",
+      "courseName": "",
+      "lecturer": "J. J. Kponyo",
+      "venue": "VSLA",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "EE 462",
+      "courseName": "",
+      "lecturer": "F.B. Effah",
+      "venue": "PB014",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "EE 462",
+      "courseName": "",
+      "lecturer": "F.B. Effah",
+      "venue": "PB014",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "COE 486",
+      "courseName": "",
+      "lecturer": "A.S. Agbemenu",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "COE 486",
+      "courseName": "",
+      "lecturer": "A.S. Agbemenu",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "EE 462",
+      "courseName": "",
+      "lecturer": "F.B. Effah",
+      "venue": "PB014",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "EE 468",
+      "courseName": "",
+      "lecturer": "E. A. Frimpong",
+      "venue": "NEB-TF",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 484",
+      "courseName": "",
+      "lecturer": "D. Opoku",
+      "venue": "NEB-TF",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "EE 498",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "EE 498",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "EE 498",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "EE 498",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    }
+  ]
+}

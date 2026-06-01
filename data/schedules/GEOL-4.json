@@ -4,7 +4,7 @@
   "year": 4,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "GED 452",
@@ -28,7 +28,7 @@
       "courseCode": "GED 466",
       "courseName": "",
       "lecturer": "G. Foli / P. K. Akabah",
-      "venue": "PB008",
+      "venue": "PB012",
       "day": "Monday",
       "startTime": "10:30",
       "endTime": "11:25"
@@ -37,7 +37,7 @@
       "courseCode": "GED 466",
       "courseName": "",
       "lecturer": "G. Foli / P. K. Akabah",
-      "venue": "PB008",
+      "venue": "PB012",
       "day": "Monday",
       "startTime": "11:30",
       "endTime": "12:25"
@@ -160,6 +160,24 @@
       "endTime": "12:25"
     },
     {
+      "courseCode": "GED 462",
+      "courseName": "",
+      "lecturer": "E. Mensah/A.K. Kwaw",
+      "venue": "206",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GED 462",
+      "courseName": "",
+      "lecturer": "E. Mensah/A.K. Kwaw",
+      "venue": "206",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
       "courseCode": "GED 464",
       "courseName": "",
       "lecturer": "G. Takyi",
@@ -194,24 +212,6 @@
       "day": "Thursday",
       "startTime": "09:00",
       "endTime": "09:55"
-    },
-    {
-      "courseCode": "GED 462",
-      "courseName": "",
-      "lecturer": "E. Mensah/A.K. Kwaw",
-      "venue": "ECR",
-      "day": "Thursday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "GED 462",
-      "courseName": "",
-      "lecturer": "E. Mensah/A.K. Kwaw",
-      "venue": "ECR",
-      "day": "Thursday",
-      "startTime": "14:00",
-      "endTime": "14:55"
     },
     {
       "courseCode": "GED 458",

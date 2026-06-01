@@ -4,7 +4,7 @@
   "year": 3,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "IE 356",
@@ -55,7 +55,7 @@
       "courseCode": "IE 358",
       "courseName": "",
       "lecturer": "F. K. A. Nyarko",
-      "venue": "ROOM A",
+      "venue": "PB014",
       "day": "Tuesday",
       "startTime": "08:00",
       "endTime": "08:55"
@@ -64,7 +64,7 @@
       "courseCode": "IE 358",
       "courseName": "",
       "lecturer": "F. K. A. Nyarko",
-      "venue": "ROOM A",
+      "venue": "PB014",
       "day": "Tuesday",
       "startTime": "09:00",
       "endTime": "09:55"
@@ -73,7 +73,7 @@
       "courseCode": "IE 360",
       "courseName": "",
       "lecturer": "S. M. Sackey",
-      "venue": "N1",
+      "venue": "VCR",
       "day": "Tuesday",
       "startTime": "13:00",
       "endTime": "13:55"
@@ -82,7 +82,7 @@
       "courseCode": "IE 360",
       "courseName": "",
       "lecturer": "S. M. Sackey",
-      "venue": "N1",
+      "venue": "VCR",
       "day": "Tuesday",
       "startTime": "14:00",
       "endTime": "14:55"

@@ -1,0 +1,199 @@
+{
+  "program": "EE",
+  "programName": "Electrical & Electronic Engineering",
+  "year": 1,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "Y. E. Ayekple",
+      "venue": "NEB-SF",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "Y. E. Ayekple",
+      "venue": "NEB-SF",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "Y. O. M. Sekyere",
+      "venue": "FOSS B4",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "Y. O. M. Sekyere",
+      "venue": "FOSS B4",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 188",
+      "courseName": "",
+      "lecturer": "N. Prah II",
+      "venue": "NEB-TF",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "EE 158",
+      "courseName": "",
+      "lecturer": "C. Adrah",
+      "venue": "NEB-TF",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "EE 158",
+      "courseName": "",
+      "lecturer": "C. Adrah",
+      "venue": "NEB-TF",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "EE 166",
+      "courseName": "",
+      "lecturer": "E. Twumasi",
+      "venue": "NEB-TF",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "EE 166",
+      "courseName": "",
+      "lecturer": "E. Twumasi",
+      "venue": "NEB-TF",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "Y. E. Ayekple",
+      "venue": "NEB-SF",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "Y. E. Ayekple",
+      "venue": "NEB-SF",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 166",
+      "courseName": "",
+      "lecturer": "D. A. Quansah",
+      "venue": "FOSS B3",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 166",
+      "courseName": "",
+      "lecturer": "D. A. Quansah",
+      "venue": "FOSS B3",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "EE 188",
+      "courseName": "",
+      "lecturer": "N. Prah II",
+      "venue": "NEB-TF",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "EE 188",
+      "courseName": "",
+      "lecturer": "N. Prah II",
+      "venue": "NEB-TF",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 158",
+      "courseName": "",
+      "lecturer": "C. Adrah",
+      "venue": "NEB-TF",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "EE 158",
+      "courseName": "",
+      "lecturer": "C. Adrah",
+      "venue": "NEB-TF",
+      "day": "Wednesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "EE 156",
+      "courseName": "",
+      "lecturer": "D. KWEGYIR",
+      "venue": "NEB-SF",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "EE 156",
+      "courseName": "",
+      "lecturer": "D. KWEGYIR",
+      "venue": "NEB-SF",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "K. Sarfo-Adu",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "K. Sarfo-Adu",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "year": 1,
   "semesterStart": "2026-05-25",
   "semesterEnd": "2026-09-04",
-  "lastUpdated": "2026-05-25",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
       "courseCode": "MSE 154",
@@ -41,24 +41,6 @@
       "day": "Monday",
       "startTime": "11:30",
       "endTime": "12:25"
-    },
-    {
-      "courseCode": "METE 154",
-      "courseName": "",
-      "lecturer": "B. Koomson",
-      "venue": "ECR",
-      "day": "Monday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "METE 154",
-      "courseName": "",
-      "lecturer": "B. Koomson",
-      "venue": "ECR",
-      "day": "Monday",
-      "startTime": "14:00",
-      "endTime": "14:55"
     },
     {
       "courseCode": "ME 162",
