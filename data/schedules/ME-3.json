@@ -1,0 +1,226 @@
+{
+  "program": "ME",
+  "programName": "Mechanical Engineering",
+  "year": 3,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "ME 356",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "VSLA",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 356",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "VSLA",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 252",
+      "courseName": "",
+      "lecturer": "Y. O. M. Sekyere",
+      "venue": "NEB-GF",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "EE 252",
+      "courseName": "",
+      "lecturer": "Y. O. M. Sekyere",
+      "venue": "NEB-GF",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 352",
+      "courseName": "",
+      "lecturer": "A.K. Sunnu/G. F. K. Tay",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 352",
+      "courseName": "",
+      "lecturer": "A.K. Sunnu/G. F. K. Tay",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 396",
+      "courseName": "",
+      "lecturer": "D. E. K. Dzebre",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 396",
+      "courseName": "",
+      "lecturer": "D. E. K. Dzebre",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 396",
+      "courseName": "",
+      "lecturer": "D. E. K. Dzebre",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ME 396",
+      "courseName": "",
+      "lecturer": "D. E. K. Dzebre",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 362",
+      "courseName": "",
+      "lecturer": "F. W. Adam",
+      "venue": "PB014",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "ME 362",
+      "courseName": "",
+      "lecturer": "F. W. Adam",
+      "venue": "PB014",
+      "day": "Tuesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "ME 366",
+      "courseName": "",
+      "lecturer": "F. K. Forson",
+      "venue": "NEB-GF",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 366",
+      "courseName": "",
+      "lecturer": "F. K. Forson",
+      "venue": "NEB-GF",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 370",
+      "courseName": "",
+      "lecturer": "F. Davis",
+      "venue": "FOSS B4",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 370",
+      "courseName": "",
+      "lecturer": "F. Davis",
+      "venue": "FOSS B4",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 374",
+      "courseName": "",
+      "lecturer": "P. Y. Andoh",
+      "venue": "PB214",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 374",
+      "courseName": "",
+      "lecturer": "P. Y. Andoh",
+      "venue": "PB214",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 352",
+      "courseName": "",
+      "lecturer": "A.K. Sunnu/G. F. K. Tay",
+      "venue": "NEB-FF1",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 362",
+      "courseName": "",
+      "lecturer": "F. W. Adam",
+      "venue": "VSLA",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 356",
+      "courseName": "",
+      "lecturer": "G. F. K. Tay",
+      "venue": "VSLA",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 374",
+      "courseName": "",
+      "lecturer": "P. Y. Andoh",
+      "venue": "NEB-GF",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 370",
+      "courseName": "",
+      "lecturer": "F. Davis",
+      "venue": "PB014",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ME 366",
+      "courseName": "",
+      "lecturer": "F. K. Forson",
+      "venue": "PB014",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    }
+  ]
+}

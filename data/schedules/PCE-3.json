@@ -2,234 +2,207 @@
   "program": "PCE",
   "programName": "Petrochemical Engineering",
   "year": 3,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
-      "courseCode": "PCE 357",
+      "courseCode": "PCE 350",
       "courseName": "",
-      "lecturer": "N. Y. Asiedu",
-      "venue": "PB012",
+      "lecturer": "A. Ntiamoah",
+      "venue": "PB212",
       "day": "Monday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "PCE 357",
+      "courseCode": "PCE 350",
       "courseName": "",
-      "lecturer": "N. Y. Asiedu",
-      "venue": "PB012",
+      "lecturer": "A. Ntiamoah",
+      "venue": "PB212",
       "day": "Monday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "CHE 357",
+      "courseCode": "PCE 354",
       "courseName": "",
-      "lecturer": "E. S. Dogbe",
-      "venue": "PB014",
+      "lecturer": "J. Bonsu",
+      "venue": "LAB",
       "day": "Monday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "CHE 357",
+      "courseCode": "PCE 354",
       "courseName": "",
-      "lecturer": "E. S. Dogbe",
-      "venue": "PB014",
+      "lecturer": "J. Bonsu",
+      "venue": "LAB",
       "day": "Monday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "PCE 353",
+      "courseCode": "PCE 354",
       "courseName": "",
-      "lecturer": "E. Awarikabey",
+      "lecturer": "J. Bonsu",
       "venue": "LAB",
       "day": "Monday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "PCE 353",
+      "courseCode": "PCE 354",
       "courseName": "",
-      "lecturer": "E. Awarikabey",
+      "lecturer": "J. Bonsu",
       "venue": "LAB",
       "day": "Monday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "PCE 353",
+      "courseCode": "PETE 354",
       "courseName": "",
-      "lecturer": "E. Awarikabey",
-      "venue": "LAB",
-      "day": "Monday",
-      "startTime": "15:00",
-      "endTime": "15:55"
+      "lecturer": "E. G. Ankudey",
+      "venue": "N2",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
     },
     {
-      "courseCode": "PCE 353",
+      "courseCode": "PETE 354",
       "courseName": "",
-      "lecturer": "E. Awarikabey",
-      "venue": "LAB",
-      "day": "Monday",
-      "startTime": "16:00",
-      "endTime": "16:55"
+      "lecturer": "E. G. Ankudey",
+      "venue": "N2",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
     },
     {
-      "courseCode": "PCE 353",
+      "courseCode": "CHE 358",
       "courseName": "",
-      "lecturer": "E. Awarikabey",
-      "venue": "LAB",
-      "day": "Monday",
-      "startTime": "17:00",
-      "endTime": "17:55"
+      "lecturer": "M. Mensah",
+      "venue": "PB208",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
     },
     {
-      "courseCode": "PCE 351",
+      "courseCode": "CHE 358",
+      "courseName": "",
+      "lecturer": "M. Mensah",
+      "venue": "PB208",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "PCE 350",
+      "courseName": "",
+      "lecturer": "A. Ntiamoah",
+      "venue": "ECR",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "PCE 350",
+      "courseName": "",
+      "lecturer": "A. Ntiamoah",
+      "venue": "ECR",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "PETE 354",
+      "courseName": "",
+      "lecturer": "E. G. Ankudey",
+      "venue": "N2",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "PCE 352",
       "courseName": "",
       "lecturer": "A. Ntiamoah",
       "venue": "303",
-      "day": "Tuesday",
-      "startTime": "08:00",
-      "endTime": "08:55"
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
     },
     {
-      "courseCode": "PCE 351",
+      "courseCode": "PCE 352",
       "courseName": "",
       "lecturer": "A. Ntiamoah",
       "venue": "303",
-      "day": "Tuesday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "PCE 359",
-      "courseName": "",
-      "lecturer": "C. D. Adenutsi",
-      "venue": "PB208",
-      "day": "Tuesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "PCE 359",
-      "courseName": "",
-      "lecturer": "C. D. Adenutsi",
-      "venue": "PB208",
-      "day": "Tuesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "CHE 357",
-      "courseName": "",
-      "lecturer": "E. S. Dogbe",
-      "venue": "PB008",
-      "day": "Wednesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "CHE 363",
-      "courseName": "",
-      "lecturer": "P. Boakye",
-      "venue": "PB014",
-      "day": "Wednesday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "CHE 363",
-      "courseName": "",
-      "lecturer": "P. Boakye",
-      "venue": "PB014",
       "day": "Wednesday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "ACF 255",
-      "courseName": "/ECON",
-      "lecturer": "E. Yeboah/P. Owusu Takyi",
-      "venue": "PB014/FOSS B4",
+      "courseCode": "CHE 350",
+      "courseName": "",
+      "lecturer": "D. A. Anang",
+      "venue": "PB212",
       "day": "Thursday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "ACF 255",
-      "courseName": "/ECON",
-      "lecturer": "E. Yeboah/P. Owusu Takyi",
-      "venue": "PB014/FOSS B4",
+      "courseCode": "CHE 350",
+      "courseName": "",
+      "lecturer": "D. A. Anang",
+      "venue": "PB212",
       "day": "Thursday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "PCE 355",
+      "courseCode": "CHE 366",
       "courseName": "",
-      "lecturer": "Zs. Momade",
-      "venue": "LT",
+      "lecturer": "E. K. Baah- Ennumh",
+      "venue": "303",
       "day": "Thursday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "PCE 355",
-      "courseName": "",
-      "lecturer": "Zs. Momade",
-      "venue": "LT",
+      "courseCode": "CHE 366",
+      "courseName": "/CHE 370",
+      "lecturer": "E. K. Baah- Ennumh/B. Afotey",
+      "venue": "303/304",
       "day": "Thursday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "PCE 351",
+      "courseCode": "CHE 370",
       "courseName": "",
-      "lecturer": "A. Ntiamoah",
-      "venue": "PB208",
+      "lecturer": "B. Afotey",
+      "venue": "304",
       "day": "Thursday",
-      "startTime": "15:00",
-      "endTime": "15:55"
+      "startTime": "13:00",
+      "endTime": "13:55"
     },
     {
-      "courseCode": "CHE 365",
+      "courseCode": "PETE 450",
       "courseName": "",
-      "lecturer": "L. Darkwah",
-      "venue": "A110",
+      "lecturer": "E. G. Ankudey",
+      "venue": "PB012",
       "day": "Friday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "CHE 365",
+      "courseCode": "PETE 450",
       "courseName": "",
-      "lecturer": "L. Darkwah",
-      "venue": "A110",
+      "lecturer": "E. G. Ankudey",
+      "venue": "PB012",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
-    },
-    {
-      "courseCode": "FC 181",
-      "courseName": "",
-      "lecturer": "C. Boakye- Agyeman",
-      "venue": "ENG AUDIT",
-      "day": "Friday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "FC 181",
-      "courseName": "",
-      "lecturer": "C. Boakye- Agyeman",
-      "venue": "ENG AUDIT",
-      "day": "Friday",
-      "startTime": "14:00",
-      "endTime": "14:55"
     }
   ]
 }

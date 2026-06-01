@@ -2,225 +2,216 @@
   "program": "BME",
   "programName": "Biomedical Engineering",
   "year": 4,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
-      "courseCode": "BME 451",
+      "courseCode": "COE 486",
       "courseName": "",
-      "lecturer": "E. K. T. Addison",
-      "venue": "ROOM B",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "ECR",
       "day": "Monday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "BME 451",
+      "courseCode": "COE 486",
       "courseName": "",
-      "lecturer": "E. K. T. Addison",
-      "venue": "ROOM B",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "ECR",
       "day": "Monday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "BME 451",
+      "courseCode": "COE 486",
       "courseName": "",
-      "lecturer": "E. K. T. Addison",
-      "venue": "ROOM B",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "NEB-FF2",
       "day": "Monday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "ME 491",
+      "courseCode": "COE 472",
       "courseName": "",
-      "lecturer": "L. D. Mensah/ S.H.M. Aikins",
-      "venue": "ENG AUDIT",
-      "day": "Monday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "ME 491",
-      "courseName": "",
-      "lecturer": "L. D. Mensah/ S.H.M. Aikins",
-      "venue": "ENG AUDIT",
-      "day": "Monday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "BME 461",
-      "courseName": "",
-      "lecturer": "P. Odame",
-      "venue": "ROOM B",
+      "lecturer": "P. Adjei",
+      "venue": "FOSS B3",
       "day": "Tuesday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "BME 461",
+      "courseCode": "COE 472",
       "courseName": "",
-      "lecturer": "P. Odame",
-      "venue": "ROOM B",
+      "lecturer": "P. Adjei",
+      "venue": "FOSS B3",
       "day": "Tuesday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "BME 451",
+      "courseCode": "ME 492",
       "courseName": "",
-      "lecturer": "E. K. T. Addison",
+      "lecturer": "S.H.M. Aikins",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 492",
+      "courseName": "",
+      "lecturer": "S.H.M. Aikins",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "BME 462",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "N1",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "BME 462",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "N1",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "BME 454",
+      "courseName": "",
+      "lecturer": "I. Acquah",
+      "venue": "NEB-FF2",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "BME 454",
+      "courseName": "",
+      "lecturer": "I. Acquah",
+      "venue": "NEB-FF2",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "BME 462",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "N1",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "BME 462",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "N1",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "COE 472",
+      "courseName": "",
+      "lecturer": "P. Adjei",
+      "venue": "VCR",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "COE 486",
+      "courseName": "",
+      "lecturer": "A. S. Agbemenu",
       "venue": "LAB",
-      "day": "Tuesday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "BME 463",
-      "courseName": "",
-      "lecturer": "D. A. Y. Agyapong",
-      "venue": "N1",
-      "day": "Wednesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "BME 463",
-      "courseName": "",
-      "lecturer": "D. A. Y. Agyapong",
-      "venue": "N1",
-      "day": "Wednesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "BME 471",
-      "courseName": "",
-      "lecturer": "",
-      "venue": "NEB-FF2",
-      "day": "Wednesday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "BME 471",
-      "courseName": "",
-      "lecturer": "I. Acquah",
-      "venue": "NEB-FF2",
-      "day": "Wednesday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "BME 471",
-      "courseName": "",
-      "lecturer": "I. Acquah",
-      "venue": "NEB-FF2",
-      "day": "Wednesday",
+      "day": "Thursday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "BME 463",
+      "courseCode": "COE 486",
       "courseName": "",
-      "lecturer": "D. A. Y. Agyapong",
-      "venue": "N2",
+      "lecturer": "A. S. Agbemenu",
+      "venue": "LAB",
       "day": "Thursday",
-      "startTime": "10:30",
-      "endTime": "11:25"
+      "startTime": "16:00",
+      "endTime": "16:55"
     },
     {
-      "courseCode": "BME 461",
+      "courseCode": "COE 472",
       "courseName": "",
-      "lecturer": "P. Odame",
-      "venue": "VCR",
-      "day": "Thursday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "BME 461",
-      "courseName": "",
-      "lecturer": "P. Odame",
-      "venue": "VCR",
-      "day": "Thursday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "BME 497",
-      "courseName": "",
-      "lecturer": "All Staff",
-      "venue": "PROJECT",
-      "day": "Friday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "BME 497",
-      "courseName": "",
-      "lecturer": "All Staff",
-      "venue": "PROJECT",
+      "lecturer": "P. Adjei",
+      "venue": "LAB",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "BME 497",
+      "courseCode": "COE 472",
       "courseName": "",
-      "lecturer": "All Staff",
-      "venue": "PROJECT",
+      "lecturer": "P. Adjei",
+      "venue": "LAB",
       "day": "Friday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "BME 497",
+      "courseCode": "BME 498",
       "courseName": "",
-      "lecturer": "All Staff",
+      "lecturer": "All Academic Staff",
       "venue": "PROJECT",
       "day": "Friday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "BME 497",
+      "courseCode": "BME 498",
       "courseName": "",
-      "lecturer": "",
+      "lecturer": "All Academic Staff",
       "venue": "PROJECT",
       "day": "Friday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "BME 497",
+      "courseCode": "BME 498",
       "courseName": "",
-      "lecturer": "All Staff",
+      "lecturer": "All Academic Staff",
       "venue": "PROJECT",
       "day": "Friday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "BME 497",
+      "courseCode": "BME 498",
       "courseName": "",
-      "lecturer": "All Staff",
-      "venue": "PROJECT",
-      "day": "Friday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "BME 497",
-      "courseName": "",
-      "lecturer": "All Staff",
-      "venue": "PROJECT",
+      "lecturer": "All Academic Staff",
+      "venue": "ENG AUDIT",
       "day": "Friday",
       "startTime": "16:00",
       "endTime": "16:55"
+    },
+    {
+      "courseCode": "BME 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "ENG AUDIT",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "17:55"
     }
   ]
 }

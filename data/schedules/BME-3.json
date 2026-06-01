@@ -2,234 +2,189 @@
   "program": "BME",
   "programName": "Biomedical Engineering",
   "year": 3,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
-      "courseCode": "BME 397",
+      "courseCode": "BME 364",
       "courseName": "",
-      "lecturer": "I. Acquah",
-      "venue": "PB208",
+      "lecturer": "E. K. T. Addison",
+      "venue": "VCR",
       "day": "Monday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "BME 397",
+      "courseCode": "BME 364",
       "courseName": "",
-      "lecturer": "I. Acquah",
-      "venue": "PB208",
+      "lecturer": "E. K. T. Addison",
+      "venue": "VCR",
       "day": "Monday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "COE 351 (P)",
+      "courseCode": "BME 364",
       "courseName": "",
-      "lecturer": "E. T Tchao",
-      "venue": "MT LAB",
+      "lecturer": "E. K. T. Addison",
+      "venue": "VCR",
       "day": "Monday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "COE 351 (P)",
+      "courseCode": "BME 366",
       "courseName": "",
-      "lecturer": "E. T Tchao",
-      "venue": "MT LAB",
-      "day": "Monday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "COE 381",
-      "courseName": "",
-      "lecturer": "E. Keelson",
-      "venue": "N2",
-      "day": "Monday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "COE 381",
-      "courseName": "",
-      "lecturer": "E. Keelson",
-      "venue": "N2",
+      "lecturer": "P.E. Adjei",
+      "venue": "N1",
       "day": "Monday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "COE 371",
+      "courseCode": "BME 366",
       "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "304",
-      "day": "Tuesday",
-      "startTime": "08:00",
-      "endTime": "08:55"
+      "lecturer": "P.E. Adjei",
+      "venue": "N1",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
     },
     {
-      "courseCode": "COE 371",
+      "courseCode": "BME 374",
       "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "304",
-      "day": "Tuesday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "COE 381",
-      "courseName": "",
-      "lecturer": "E. Keelson",
-      "venue": "LAB",
-      "day": "Tuesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "COE 381",
-      "courseName": "",
-      "lecturer": "E. Keelson",
-      "venue": "LAB",
-      "day": "Tuesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "STAT 253",
-      "courseName": "",
-      "lecturer": "",
-      "venue": "NEB-SF1",
-      "day": "Tuesday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "STAT 253",
-      "courseName": "",
-      "lecturer": "A. Adu",
-      "venue": "NEB-SF1",
-      "day": "Tuesday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "TE 385",
-      "courseName": "",
-      "lecturer": "B. Yeboah- Akowuah",
-      "venue": "ECR",
-      "day": "Wednesday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "TE 385",
-      "courseName": "",
-      "lecturer": "B. Yeboah- Akowuah",
-      "venue": "ECR",
-      "day": "Wednesday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "BME 397",
-      "courseName": "",
-      "lecturer": "I. Acquah",
-      "venue": "ECR",
-      "day": "Wednesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "COE 351",
-      "courseName": "",
-      "lecturer": "E. T. Tchao",
-      "venue": "206",
-      "day": "Wednesday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "COE 351",
-      "courseName": "",
-      "lecturer": "E. T. Tchao",
-      "venue": "206",
-      "day": "Wednesday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "MATH 351",
-      "courseName": "",
-      "lecturer": "R. OWUSU",
-      "venue": "PB201",
-      "day": "Wednesday",
+      "lecturer": "E. K. T. Addison",
+      "venue": "N1",
+      "day": "Monday",
       "startTime": "17:00",
       "endTime": "17:55"
     },
     {
-      "courseCode": "MATH 351",
+      "courseCode": "BME 372",
       "courseName": "",
-      "lecturer": "R. OWUSU",
-      "venue": "PB201",
-      "day": "Wednesday",
-      "startTime": "18:00",
-      "endTime": "18:55"
+      "lecturer": "I. Acquah",
+      "venue": "VCR",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
     },
     {
-      "courseCode": "COE 371",
+      "courseCode": "BME 372",
       "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "LAB",
-      "day": "Thursday",
+      "lecturer": "I. Acquah",
+      "venue": "VCR",
+      "day": "Tuesday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "COE 371",
+      "courseCode": "COE 358",
       "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "LAB",
+      "lecturer": "B. Kommey",
+      "venue": "N2",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "BME 374",
+      "courseName": "",
+      "lecturer": "E. K. T. Addison",
+      "venue": "ROOM A",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "BME 374",
+      "courseName": "",
+      "lecturer": "E. K. T. Addison",
+      "venue": "ROOM A",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "BME 374",
+      "courseName": "",
+      "lecturer": "E. K. T. Addison",
+      "venue": "ROOM A",
+      "day": "Tuesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "BME 362",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "N1",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "BME 362",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "N1",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "BME 366",
+      "courseName": "",
+      "lecturer": "P.E. Adjei",
+      "venue": "ROOM A",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "BME 372",
+      "courseName": "",
+      "lecturer": "I. Acquah",
+      "venue": "ROOM B",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "BME 362",
+      "courseName": "",
+      "lecturer": "P. Odame",
+      "venue": "PB012",
       "day": "Thursday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "COE 371",
+      "courseCode": "COE 358",
       "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "LAB",
+      "lecturer": "B. Kommey",
+      "venue": "PB212",
       "day": "Thursday",
-      "startTime": "11:30",
-      "endTime": "12:25"
+      "startTime": "17:00",
+      "endTime": "17:55"
     },
     {
-      "courseCode": "COE 371",
+      "courseCode": "COE 358",
       "courseName": "",
-      "lecturer": "",
-      "venue": "LAB",
+      "lecturer": "B. Kommey",
+      "venue": "PB212",
       "day": "Thursday",
-      "startTime": "13:00",
-      "endTime": "13:55"
+      "startTime": "18:00",
+      "endTime": "18:55"
     },
     {
-      "courseCode": "COE 371",
+      "courseCode": "COE 358",
       "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "303",
-      "day": "Thursday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "COE 371",
-      "courseName": "",
-      "lecturer": "A. S. Agbemenu",
-      "venue": "303",
-      "day": "Thursday",
-      "startTime": "16:00",
-      "endTime": "16:55"
+      "lecturer": "B. Kommey",
+      "venue": "VCR",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
     }
   ]
 }

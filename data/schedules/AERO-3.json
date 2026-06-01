@@ -1,0 +1,199 @@
+{
+  "program": "AERO",
+  "programName": "Aerospace Engineering",
+  "year": 3,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "AERO 374",
+      "courseName": "",
+      "lecturer": "A. Agyei- Agyemang",
+      "venue": "PB208",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AERO 374",
+      "courseName": "",
+      "lecturer": "A. Agyei- Agyemang",
+      "venue": "PB208",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AERO 362",
+      "courseName": "",
+      "lecturer": "D.K. Oppong",
+      "venue": "206",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AERO 362",
+      "courseName": "",
+      "lecturer": "D.K. Oppong",
+      "venue": "206",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AERO 368",
+      "courseName": "",
+      "lecturer": "K. K. Bofah",
+      "venue": "PB008",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AERO 368",
+      "courseName": "",
+      "lecturer": "K. K. Bofah",
+      "venue": "PB008",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AERO 368",
+      "courseName": "",
+      "lecturer": "K. K. Bofah",
+      "venue": "NEB-FF2",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 366",
+      "courseName": "",
+      "lecturer": "F. K. Forson",
+      "venue": "NEB-GF",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 366",
+      "courseName": "",
+      "lecturer": "F. K. Forson",
+      "venue": "NEB-GF",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 392",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 392",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "ENG AUDIT",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AERO 362",
+      "courseName": "",
+      "lecturer": "D.K. Oppong",
+      "venue": "ROOM A",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ME 362",
+      "courseName": "",
+      "lecturer": "F. W. Adam",
+      "venue": "VSLA",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 362",
+      "courseName": "",
+      "lecturer": "F. W. Adam",
+      "venue": "VSLA",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "ME 362",
+      "courseName": "",
+      "lecturer": "F. W. Adam",
+      "venue": "303",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AERO 374",
+      "courseName": "",
+      "lecturer": "A. Agyei- Agyemang",
+      "venue": "303",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 366",
+      "courseName": "",
+      "lecturer": "F. K. Forson",
+      "venue": "N1",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AERO 396",
+      "courseName": "",
+      "lecturer": "D. K. Oppong",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AERO 396",
+      "courseName": "",
+      "lecturer": "D. K. Oppong",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AERO 396",
+      "courseName": "",
+      "lecturer": "D. K. Oppong",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "AERO 396",
+      "courseName": "",
+      "lecturer": "D. K. Oppong",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    }
+  ]
+}

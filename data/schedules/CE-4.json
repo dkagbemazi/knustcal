@@ -1,0 +1,271 @@
+{
+  "program": "CE",
+  "programName": "Civil Engineering",
+  "year": 4,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "CE 456",
+      "courseName": "",
+      "lecturer": "M. Adom- Asamoah/J.W.",
+      "venue": "PB012",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 456",
+      "courseName": "",
+      "lecturer": "M. Adom- Asamoah/J.W.",
+      "venue": "PB012",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CE 476",
+      "courseName": "",
+      "lecturer": "J.B. Osei/V.M.K. Ampadu",
+      "venue": "FOSS B3",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 476",
+      "courseName": "",
+      "lecturer": "J.B. Osei/V.M.K. Ampadu",
+      "venue": "FOSS B3",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CE 464",
+      "courseName": "",
+      "lecturer": "E. Appiah- Effah/K.B. Nyarko",
+      "venue": "A110",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CE 464",
+      "courseName": "",
+      "lecturer": "E. Appiah- Effah/K.B. Nyarko",
+      "venue": "A110",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CE 468",
+      "courseName": "",
+      "lecturer": "Y. A. Tuffour",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "CE 468",
+      "courseName": "",
+      "lecturer": "Y. A. Tuffour",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "CE 452",
+      "courseName": "",
+      "lecturer": "F.J. Ayeh/E. Amponsah",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "CE 452",
+      "courseName": "",
+      "lecturer": "F.J. Ayeh/E. Amponsah",
+      "venue": "LT",
+      "day": "Monday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "CE 458",
+      "courseName": "",
+      "lecturer": "K. A. Adjei/G. K. Anornu",
+      "venue": "PB012",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 458",
+      "courseName": "",
+      "lecturer": "K. A. Adjei/G. K. Anornu",
+      "venue": "PB012",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CE 462",
+      "courseName": "",
+      "lecturer": "D.A. Obeng",
+      "venue": "NEB-FF2",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CE 478",
+      "courseName": "",
+      "lecturer": "S. I. K Ampadu./F.J.",
+      "venue": "PB212",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "CE 478",
+      "courseName": "",
+      "lecturer": "S. I. K Ampadu./F.J.",
+      "venue": "PB212",
+      "day": "Tuesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "CE 468",
+      "courseName": "",
+      "lecturer": "Y. A. Tuffour",
+      "venue": "N2",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 476",
+      "courseName": "",
+      "lecturer": "J.B. Osei/V.M.K. Ampadu",
+      "venue": "PB201",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 458",
+      "courseName": "",
+      "lecturer": "K. A. Adjei/G. K. Anornu",
+      "venue": "PB001",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "CE 480",
+      "courseName": "",
+      "lecturer": "J. O. Twumasi/E. Amponsah",
+      "venue": "PB020",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "CE 480",
+      "courseName": "",
+      "lecturer": "J. O. Twumasi/E. Amponsah",
+      "venue": "PB020",
+      "day": "Wednesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "CE 478",
+      "courseName": "",
+      "lecturer": "S. I. K Ampadu./F.J.",
+      "venue": "PB208",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 478",
+      "courseName": "",
+      "lecturer": "S. I. K Ampadu./F.J.",
+      "venue": "PB208",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CE 462",
+      "courseName": "",
+      "lecturer": "D.A. Obeng",
+      "venue": "FOSS B4",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "CE 462",
+      "courseName": "",
+      "lecturer": "D.A. Obeng",
+      "venue": "FOSS B4",
+      "day": "Thursday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "CE 464",
+      "courseName": "",
+      "lecturer": "E. Appiah- Effah/K.B. Nyarko",
+      "venue": "PB208",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 480",
+      "courseName": "",
+      "lecturer": "J. O. Twumasi/E. Amponsah",
+      "venue": "PB208",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CE 456",
+      "courseName": "",
+      "lecturer": "M. Adom- Asamoah/J.W.",
+      "venue": "PB201",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 456",
+      "courseName": "",
+      "lecturer": "M. Adom- Asamoah/J.W.",
+      "venue": "PB201",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CE 452",
+      "courseName": "",
+      "lecturer": "F.J. Ayeh/E. Amponsah",
+      "venue": "PB201",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    }
+  ]
+}

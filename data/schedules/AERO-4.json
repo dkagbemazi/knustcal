@@ -1,0 +1,208 @@
+{
+  "program": "AERO",
+  "programName": "Aerospace Engineering",
+  "year": 4,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "AERO 492",
+      "courseName": "",
+      "lecturer": "P.O. Tawiah",
+      "venue": "ECR",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AERO 492",
+      "courseName": "",
+      "lecturer": "P.O. Tawiah",
+      "venue": "ECR",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 472",
+      "courseName": "",
+      "lecturer": "G.Y. Obeng",
+      "venue": "PB212",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 472",
+      "courseName": "",
+      "lecturer": "G.Y. Obeng",
+      "venue": "PB212",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "ME 472",
+      "courseName": "",
+      "lecturer": "G.Y. Obeng",
+      "venue": "PB212",
+      "day": "Monday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "ME 462",
+      "courseName": "",
+      "lecturer": "D.K. Oppong",
+      "venue": "PB001",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 462",
+      "courseName": "",
+      "lecturer": "D.K. Oppong",
+      "venue": "PB001",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 492",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 492",
+      "courseName": "",
+      "lecturer": "L. D. Mensah",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 468",
+      "courseName": "",
+      "lecturer": "F. K. Forson",
+      "venue": "PB020",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "ME 468",
+      "courseName": "",
+      "lecturer": "F. K. Forson",
+      "venue": "PB020",
+      "day": "Tuesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "AERO 452",
+      "courseName": "",
+      "lecturer": "K. K. Bofah",
+      "venue": "ROOM B",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AERO 452",
+      "courseName": "",
+      "lecturer": "K. K. Bofah",
+      "venue": "ROOM B",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "IE 458",
+      "courseName": "",
+      "lecturer": "S.M. Sackey",
+      "venue": "NEB-FF2",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 468",
+      "courseName": "",
+      "lecturer": "F. K. Forson",
+      "venue": "PB014",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "IE 458",
+      "courseName": "",
+      "lecturer": "S.M. Sackey",
+      "venue": "NEB-FF2",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "IE 458",
+      "courseName": "",
+      "lecturer": "S.M. Sackey",
+      "venue": "NEB-FF2",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "AERO 456",
+      "courseName": "",
+      "lecturer": "P. J. Asilevi",
+      "venue": "N2",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AERO 456",
+      "courseName": "",
+      "lecturer": "P. J. Asilevi",
+      "venue": "N2",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    }
+  ]
+}

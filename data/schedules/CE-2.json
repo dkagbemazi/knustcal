@@ -1,0 +1,343 @@
+{
+  "program": "CE",
+  "programName": "Civil Engineering",
+  "year": 2,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "R.N. Borkor",
+      "venue": "FOSS B4",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "R.N. Borkor",
+      "venue": "FOSS B4",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GE 282",
+      "courseName": "",
+      "lecturer": "I. Dadzie",
+      "venue": "FOSS B4",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "GE 282",
+      "courseName": "",
+      "lecturer": "I. Dadzie",
+      "venue": "FOSS B4",
+      "day": "Monday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "GE 282 (P)",
+      "courseName": "",
+      "lecturer": "I. Dadzie",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GE 282 (P)",
+      "courseName": "",
+      "lecturer": "I. Dadzie",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GE 282 (P)",
+      "courseName": "",
+      "lecturer": "I. Dadzie",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GE 282 (P)",
+      "courseName": "",
+      "lecturer": "I. Dadzie",
+      "venue": "PRACTICALS",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CE 264",
+      "courseName": "",
+      "lecturer": "R. Buamah/H.M.K Essandoh",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CE 264",
+      "courseName": "",
+      "lecturer": "R. Buamah/H.M.K Essandoh",
+      "venue": "NEB-FF1",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CE 258",
+      "courseName": "",
+      "lecturer": "C. K. Kankam/J.O.",
+      "venue": "NEB-TF",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "CE 258",
+      "courseName": "",
+      "lecturer": "C. K. Kankam/J.O.",
+      "venue": "NEB-SF",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 258",
+      "courseName": "",
+      "lecturer": "C. K. Kankam/J.O.",
+      "venue": "NEB-SF",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CE 264",
+      "courseName": "",
+      "lecturer": "R. Buamah/H.M.K Essandoh",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 264",
+      "courseName": "",
+      "lecturer": "R. Buamah/H.M.K Essandoh",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CE 264",
+      "courseName": "",
+      "lecturer": "R. Buamah/H.M.K Essandoh",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CE 264",
+      "courseName": "",
+      "lecturer": "R. Buamah/H.M.K Essandoh",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CE 264",
+      "courseName": "",
+      "lecturer": "R. Buamah/H.M.K Essandoh",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "CE 264",
+      "courseName": "",
+      "lecturer": "R. Buamah/H.M.K Essandoh",
+      "venue": "LAB",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "CE 260",
+      "courseName": "",
+      "lecturer": "F.O.Nimo/F. N.Charkley",
+      "venue": "NEB-GF",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "CE 260",
+      "courseName": "",
+      "lecturer": "F.O.Nimo/F. N.Charkley",
+      "venue": "NEB-GF",
+      "day": "Wednesday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "CE 256",
+      "courseName": "",
+      "lecturer": "G. K. Anornu/C. Gyamfi",
+      "venue": "NEB-TF",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 256",
+      "courseName": "",
+      "lecturer": "G. K. Anornu/C. Gyamfi",
+      "venue": "NEB-TF",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CE 272",
+      "courseName": "",
+      "lecturer": "F.J. Ayeh/ A. Ababio-Donkor",
+      "venue": "FOSS B4",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "B.M. Akwasi",
+      "venue": "FOSS B4",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "B.M. Akwasi",
+      "venue": "FOSS B4",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "CE 256",
+      "courseName": "",
+      "lecturer": "G. K. Anornu/C. Gyamfi",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "CE 256",
+      "courseName": "",
+      "lecturer": "G. K. Anornu/C. Gyamfi",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "CE 272",
+      "courseName": "",
+      "lecturer": "F.J. Ayeh/ A. Ababio-Donkor",
+      "venue": "ENG AUDIT",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 272",
+      "courseName": "",
+      "lecturer": "F.J. Ayeh/ A. Ababio-Donkor",
+      "venue": "ENG AUDIT",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CE 262",
+      "courseName": "",
+      "lecturer": "N. Dzikunu- Bansah.",
+      "venue": "NEB-GF",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CE 262",
+      "courseName": "",
+      "lecturer": "N. Dzikunu- Bansah.",
+      "venue": "NEB-GF",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "CE 262",
+      "courseName": "",
+      "lecturer": "N. Dzikunu- Bansah.",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "CE 262",
+      "courseName": "",
+      "lecturer": "N. Dzikunu- Bansah.",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CE 262",
+      "courseName": "",
+      "lecturer": "N. Dzikunu- Bansah.",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "CE 262",
+      "courseName": "",
+      "lecturer": "N. Dzikunu- Bansah.",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "CE 262",
+      "courseName": "",
+      "lecturer": "N. Dzikunu- Bansah.",
+      "venue": "LAB",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    }
+  ]
+}

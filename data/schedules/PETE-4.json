@@ -1,0 +1,235 @@
+{
+  "program": "PETE",
+  "programName": "Petroleum Engineering",
+  "year": 4,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "PE 458",
+      "courseName": "",
+      "lecturer": "C.D. Adenutsi",
+      "venue": "NEB-FF2",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "PE 458",
+      "courseName": "",
+      "lecturer": "C.D. Adenutsi",
+      "venue": "NEB-FF2",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "PE 464",
+      "courseName": "",
+      "lecturer": "E. Kwao-Boateng",
+      "venue": "PB020",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "PE 464",
+      "courseName": "",
+      "lecturer": "E. Kwao-Boateng",
+      "venue": "PB020",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "PE 472",
+      "courseName": "",
+      "lecturer": "K. Sarkodie",
+      "venue": "PB008",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "PE 472",
+      "courseName": "",
+      "lecturer": "K. Sarkodie",
+      "venue": "PB008",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "PE 454",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "PE 454",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "PE 454",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "PE 454",
+      "courseName": "",
+      "lecturer": "All Staff",
+      "venue": "PROJECT",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "PE 474",
+      "courseName": "",
+      "lecturer": "S. Adjei",
+      "venue": "304",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "PE 474",
+      "courseName": "",
+      "lecturer": "S. Adjei",
+      "venue": "304",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "PE 466",
+      "courseName": "",
+      "lecturer": "E. K. Amoah",
+      "venue": "PB001",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "PE 466",
+      "courseName": "",
+      "lecturer": "E. K. Amoah",
+      "venue": "PB001",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "PE 456",
+      "courseName": "",
+      "lecturer": "S. Erzuah",
+      "venue": "PB208",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "PE 456",
+      "courseName": "",
+      "lecturer": "S. Erzuah",
+      "venue": "PB208",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "PE 452",
+      "courseName": "",
+      "lecturer": "K. Sarkodie",
+      "venue": "A110",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "PE 452",
+      "courseName": "",
+      "lecturer": "K. Sarkodie",
+      "venue": "A110",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "PE 468",
+      "courseName": "",
+      "lecturer": "J. A. Quaye",
+      "venue": "PB212",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "PE 468",
+      "courseName": "",
+      "lecturer": "J. A. Quaye",
+      "venue": "PB212",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "PE 476",
+      "courseName": "",
+      "lecturer": "Y. A. Sokama- Neuyam",
+      "venue": "A110",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "PE 476",
+      "courseName": "",
+      "lecturer": "Y. A. Sokama- Neuyam",
+      "venue": "A110",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "PE 452",
+      "courseName": "",
+      "lecturer": "K. Sarkodie",
+      "venue": "PB012",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "PE 450",
+      "courseName": "",
+      "lecturer": "C .D. Adenutsi",
+      "venue": "PB020",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "PE 450",
+      "courseName": "",
+      "lecturer": "C .D. Adenutsi",
+      "venue": "PB020",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    }
+  ]
+}

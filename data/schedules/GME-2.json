@@ -1,0 +1,316 @@
+{
+  "program": "GME",
+  "programName": "Geomatic Engineering",
+  "year": 2,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "GE 272",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei/S. Osah",
+      "venue": "PB020",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GE 272",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei/S. Osah",
+      "venue": "PB020",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GE 262",
+      "courseName": "",
+      "lecturer": "Y.M. Asare/A. A. Duker",
+      "venue": "PB020",
+      "day": "Monday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GE 262",
+      "courseName": "",
+      "lecturer": "Y.M. Asare/A. A. Duker",
+      "venue": "PB020",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "PB001",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "PB001",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "CE 260",
+      "courseName": "",
+      "lecturer": "F.O.Nimo",
+      "venue": "NEB-FF2",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 260",
+      "courseName": "",
+      "lecturer": "F.O.Nimo",
+      "venue": "NEB-FF2",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GE 284",
+      "courseName": "",
+      "lecturer": "C. Y. Asante/ Y. M. Asare",
+      "venue": "PB014",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GE 284",
+      "courseName": "",
+      "lecturer": "C. Y. Asante/ Y. M. Asare",
+      "venue": "PB014",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ENGL 264",
+      "courseName": "",
+      "lecturer": "P.A.O. Yeboah",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "PB208",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "J.K.K. Asamoah",
+      "venue": "PB208",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GE 262",
+      "courseName": "",
+      "lecturer": "Y.M. Asare/A. A. Duker",
+      "venue": "GIS LAB",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GE 262",
+      "courseName": "",
+      "lecturer": "Y.M. Asare/A. A. Duker",
+      "venue": "GIS LAB",
+      "day": "Wednesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GE 262",
+      "courseName": "",
+      "lecturer": "Y.M. Asare/A. A. Duker",
+      "venue": "GIS LAB",
+      "day": "Wednesday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "GE 262",
+      "courseName": "",
+      "lecturer": "Y.M. Asare/A. A. Duker",
+      "venue": "GIS LAB",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "CE 260",
+      "courseName": "",
+      "lecturer": "F.O.Nimo",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 260",
+      "courseName": "",
+      "lecturer": "F.O.Nimo",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CE 260",
+      "courseName": "",
+      "lecturer": "F.O.Nimo",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GE 272",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei/S. Osah",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GE 272",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei/S. Osah",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GE 272",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei/S. Osah",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GE 272",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei/S. Osah",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GE 272",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei/S. Osah",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "GE 272",
+      "courseName": "",
+      "lecturer": "A. Arko-Adjei/S. Osah",
+      "venue": "PRACTICALS",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "GE 292",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GE 292",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GE 292",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GE 292",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GE 292",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GE 292",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GE 292",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GE 292",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

@@ -2,171 +2,180 @@
   "program": "MARI",
   "programName": "Marine Engineering",
   "year": 4,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
-      "courseCode": "MME 495",
+      "courseCode": "MME 462",
       "courseName": "",
-      "lecturer": "K. O. Amoabeng",
-      "venue": "PB012",
+      "lecturer": "M. N. Sackey",
+      "venue": "304",
       "day": "Monday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "MME 495",
-      "courseName": "",
-      "lecturer": "K. O. Amoabeng",
-      "venue": "PB012",
-      "day": "Monday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "MME 465",
-      "courseName": "",
-      "lecturer": "",
-      "venue": "206",
-      "day": "Monday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "ME 491",
-      "courseName": "",
-      "lecturer": "",
-      "venue": "ENG AUDIT",
-      "day": "Wednesday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "ME 491",
-      "courseName": "",
-      "lecturer": "L. D. Mensah/S. H. M. Aikins",
-      "venue": "ENG AUDIT",
-      "day": "Wednesday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "MME 453",
-      "courseName": "",
-      "lecturer": "Y. A. K. Fiagbe",
-      "venue": "NEB-FF2",
-      "day": "Thursday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "MME 453",
+      "courseCode": "MME 494",
       "courseName": "",
-      "lecturer": "Y. A. K. Fiagbe",
-      "venue": "NEB-FF2",
-      "day": "Thursday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "MME 473",
-      "courseName": "",
-      "lecturer": "M. N. Sackey",
-      "venue": "ROOM B",
-      "day": "Thursday",
+      "lecturer": "P. O. Tawiah",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "MME 473",
+      "courseCode": "MME 494",
       "courseName": "",
-      "lecturer": "M. N. Sackey",
-      "venue": "ROOM B",
-      "day": "Thursday",
+      "lecturer": "P. O. Tawiah",
+      "venue": "ENG AUDIT",
+      "day": "Monday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "MME 465",
+      "courseCode": "MME 494",
       "courseName": "",
-      "lecturer": "C. K. K. Sekyere",
-      "venue": "ROOM B",
-      "day": "Thursday",
+      "lecturer": "P. O. Tawiah",
+      "venue": "ECR",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MME 462",
+      "courseName": "",
+      "lecturer": "M. N. Sackey",
+      "venue": "PB008",
+      "day": "Tuesday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "MME 465",
+      "courseCode": "MME 462",
       "courseName": "",
-      "lecturer": "C. K. K. Sekyere",
-      "venue": "ROOM B",
-      "day": "Thursday",
+      "lecturer": "M. N. Sackey",
+      "venue": "PB008",
+      "day": "Tuesday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "ME 453",
+      "courseCode": "MME 492",
       "courseName": "",
-      "lecturer": "Y. A. K. Fiagbe",
-      "venue": "LAB",
+      "lecturer": "M. N. Sackey",
+      "venue": "ROOM B",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MME 492",
+      "courseName": "",
+      "lecturer": "M. N. Sackey",
+      "venue": "ROOM B",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MME 486",
+      "courseName": "",
+      "lecturer": "F. L. Larkai",
+      "venue": "ROOM A",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MME 486",
+      "courseName": "",
+      "lecturer": "F. L. Larkai",
+      "venue": "ROOM A",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MME 498",
+      "courseName": "",
+      "lecturer": "All staff",
+      "venue": "PROJECT",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "MME 498",
+      "courseName": "",
+      "lecturer": "All staff",
+      "venue": "PROJECT",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "MME 498",
+      "courseName": "",
+      "lecturer": "All staff",
+      "venue": "PROJECT",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MME 498",
+      "courseName": "",
+      "lecturer": "All staff",
+      "venue": "PROJECT",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MME 498",
+      "courseName": "",
+      "lecturer": "All staff",
+      "venue": "PROJECT",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MME 476",
+      "courseName": "",
+      "lecturer": "J.E. Deh",
+      "venue": "ECR",
       "day": "Friday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "ME 453",
+      "courseCode": "MME 476",
       "courseName": "",
-      "lecturer": "Y. A. K. Fiagbe",
-      "venue": "LAB",
+      "lecturer": "J.E. Deh",
+      "venue": "ECR",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "MME 467",
+      "courseCode": "MME 482",
       "courseName": "",
-      "lecturer": "K. O. Amoabeng",
-      "venue": "ROOM B",
+      "lecturer": "E. Y. M. Kudzedzi",
+      "venue": "ECR",
       "day": "Friday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "MME 467",
+      "courseCode": "MME 482",
       "courseName": "",
-      "lecturer": "K. O. Amoabeng",
-      "venue": "ROOM B",
+      "lecturer": "E. Y. M. Kudzedzi",
+      "venue": "ECR",
       "day": "Friday",
       "startTime": "11:30",
       "endTime": "12:25"
-    },
-    {
-      "courseCode": "MME 497",
-      "courseName": "",
-      "lecturer": "All Lecturers",
-      "venue": "PROJECT",
-      "day": "Friday",
-      "startTime": "17:00",
-      "endTime": "17:55"
-    },
-    {
-      "courseCode": "MME 497",
-      "courseName": "",
-      "lecturer": "All Lecturers",
-      "venue": "PROJECT",
-      "day": "Friday",
-      "startTime": "18:00",
-      "endTime": "18:55"
-    },
-    {
-      "courseCode": "MME 497",
-      "courseName": "",
-      "lecturer": "All Lecturers",
-      "venue": "PROJECT",
-      "day": "Friday",
-      "startTime": "19:00",
-      "endTime": "19:55"
     }
   ]
 }

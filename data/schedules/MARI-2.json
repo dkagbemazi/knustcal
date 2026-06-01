@@ -2,216 +2,216 @@
   "program": "MARI",
   "programName": "Marine Engineering",
   "year": 2,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
-      "courseCode": "MATH 251 A",
+      "courseCode": "MATH 252 A",
       "courseName": "",
-      "lecturer": "M. BOATENG",
-      "venue": "FOSS B4",
+      "lecturer": "M. A. BOATENG",
+      "venue": "NEB-TF",
       "day": "Monday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "MATH 251 A",
-      "courseName": "",
-      "lecturer": "M. BOATENG",
-      "venue": "FOSS B4",
-      "day": "Monday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "ME 281",
-      "courseName": "",
-      "lecturer": "S. Boahen",
-      "venue": "N1",
-      "day": "Monday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "ME 281",
-      "courseName": "",
-      "lecturer": "S. Boahen",
-      "venue": "N1",
-      "day": "Monday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "MME 255",
-      "courseName": "",
-      "lecturer": "D. E. K. Dzebre",
-      "venue": "PB001",
-      "day": "Monday",
-      "startTime": "17:00",
-      "endTime": "17:55"
-    },
-    {
-      "courseCode": "MME 255",
-      "courseName": "",
-      "lecturer": "D. E. K. Dzebre",
-      "venue": "PB001",
-      "day": "Monday",
-      "startTime": "18:00",
-      "endTime": "18:55"
-    },
-    {
-      "courseCode": "CENG 291",
-      "courseName": "",
-      "lecturer": "F. W. Adam",
-      "venue": "ENG AUDIT",
-      "day": "Tuesday",
-      "startTime": "17:00",
-      "endTime": "17:55"
-    },
-    {
-      "courseCode": "CENG 291",
-      "courseName": "",
-      "lecturer": "F. W. Adam",
-      "venue": "ENG AUDIT",
-      "day": "Tuesday",
-      "startTime": "18:00",
-      "endTime": "18:55"
-    },
-    {
-      "courseCode": "MME 291",
-      "courseName": "",
-      "lecturer": "I. Boneudi",
-      "venue": "ROOM A",
-      "day": "Wednesday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "MME 291",
-      "courseName": "",
-      "lecturer": "I. Boneudi",
-      "venue": "ROOM A",
-      "day": "Wednesday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "MME 255",
+      "courseCode": "MATH 252 A",
       "courseName": "",
-      "lecturer": "D. E. K. Dzebre",
+      "lecturer": "M. A. BOATENG",
+      "venue": "NEB-TF",
+      "day": "Monday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 252",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LT",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 252",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LT",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 264",
+      "courseName": "",
+      "lecturer": "J. Ampofo",
+      "venue": "LT",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 264",
+      "courseName": "",
+      "lecturer": "J. Ampofo",
+      "venue": "LT",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MME 296",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MME 296",
+      "courseName": "",
+      "lecturer": "Y. A. K. Fiagbe",
+      "venue": "LAB",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MME 274",
+      "courseName": "",
+      "lecturer": "P.Y. Andoh",
       "venue": "VSLA",
       "day": "Wednesday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "MATH 251 B",
-      "courseName": "",
-      "lecturer": "M. BOATENG",
-      "venue": "NEB-FF1",
-      "day": "Thursday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "MATH 251 B",
-      "courseName": "",
-      "lecturer": "M. BOATENG",
-      "venue": "NEB-FF1",
-      "day": "Thursday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "ME 259",
-      "courseName": "",
-      "lecturer": "G. K. K. Ayetor",
-      "venue": "MAIN LIB. LAB",
-      "day": "Thursday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "ME 259",
+      "courseCode": "MME 274",
       "courseName": "",
-      "lecturer": "G. K. K. Ayetor",
-      "venue": "MAIN LIB. LAB",
-      "day": "Thursday",
+      "lecturer": "P.Y. Andoh",
+      "venue": "VSLA",
+      "day": "Wednesday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "ME 261",
+      "courseCode": "MME 292",
       "courseName": "",
-      "lecturer": "J. Ampofo",
-      "venue": "FOSS B6",
-      "day": "Thursday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "ME 261",
-      "courseName": "",
-      "lecturer": "J. Ampofo",
-      "venue": "FOSS B6",
-      "day": "Thursday",
+      "lecturer": "F. L. Larkai",
+      "venue": "N2",
+      "day": "Wednesday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "ME 251",
+      "courseCode": "MME 292",
       "courseName": "",
-      "lecturer": "B. Baah",
-      "venue": "LT",
+      "lecturer": "F. L. Larkai",
+      "venue": "N2",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "M. A. BOATENG",
+      "venue": "NEB-TF",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "M. A. BOATENG",
+      "venue": "NEB-TF",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 270",
+      "courseName": "",
+      "lecturer": "S. Boahen",
+      "venue": "FOSS B3",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MME 264",
+      "courseName": "",
+      "lecturer": "J. Ampofo",
+      "venue": "FOSS B3",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 270",
+      "courseName": "",
+      "lecturer": "S. Boahen",
+      "venue": "VSLA",
       "day": "Friday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "ME 251",
+      "courseCode": "ME 270",
       "courseName": "",
-      "lecturer": "B. Baah",
-      "venue": "LT",
+      "lecturer": "S. Boahen",
+      "venue": "VSLA",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "SES 171",
+      "courseCode": "MME 274",
       "courseName": "",
-      "lecturer": "D. Afrifa",
-      "venue": "304",
+      "lecturer": "P.Y. Andoh",
+      "venue": "VSLA",
       "day": "Friday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "SES 171",
+      "courseCode": "SES 172",
       "courseName": "",
       "lecturer": "D. Afrifa",
-      "venue": "304",
-      "day": "Friday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "SES 171",
-      "courseName": "",
-      "lecturer": "",
-      "venue": "PRACTICALS",
+      "venue": "PRACTICAL",
       "day": "Friday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "SES 171",
+      "courseCode": "SES 172",
       "courseName": "",
       "lecturer": "D. Afrifa",
-      "venue": "PRACTICALS",
+      "venue": "PRACTICAL",
       "day": "Friday",
       "startTime": "14:00",
       "endTime": "14:55"
+    },
+    {
+      "courseCode": "SES 172",
+      "courseName": "",
+      "lecturer": "D. Afrifa",
+      "venue": "DB2",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "SES 172",
+      "courseName": "",
+      "lecturer": "D. Afrifa",
+      "venue": "DB2",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
     }
   ]
 }

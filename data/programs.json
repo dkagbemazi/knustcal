@@ -1,10 +1,20 @@
 [
-  { "code": "GEOL", "name": "Geological Engineering", "college": "Engineering" },
-  { "code": "TEL", "name": "Telecommunications Engineering", "college": "Engineering" },
-  { "code": "BME", "name": "Biomedical Engineering", "college": "Engineering" },
-  { "code": "PCE", "name": "Petrochemical Engineering", "college": "Engineering" },
-  { "code": "METE", "name": "Metallurgical Engineering", "college": "Engineering" },
-  { "code": "MARI", "name": "Marine Engineering", "college": "Engineering" },
+  { "code": "AERO", "name": "Aerospace Engineering", "college": "Engineering" },
+  { "code": "AE", "name": "Agricultural Engineering", "college": "Engineering" },
   { "code": "AUTO", "name": "Automobile Engineering", "college": "Engineering" },
-  { "code": "IND", "name": "Industrial Engineering", "college": "Engineering" }
+  { "code": "BME", "name": "Biomedical Engineering", "college": "Engineering" },
+  { "code": "CHE", "name": "Chemical Engineering", "college": "Engineering" },
+  { "code": "CE", "name": "Civil Engineering", "college": "Engineering" },
+  { "code": "COE", "name": "Computer Engineering", "college": "Engineering" },
+  { "code": "EE", "name": "Electrical & Electronic Engineering", "college": "Engineering" },
+  { "code": "GEOL", "name": "Geological Engineering", "college": "Engineering" },
+  { "code": "GME", "name": "Geomatic Engineering", "college": "Engineering" },
+  { "code": "IND", "name": "Industrial Engineering", "college": "Engineering" },
+  { "code": "MARI", "name": "Marine Engineering", "college": "Engineering" },
+  { "code": "MSE", "name": "Materials Science & Engineering", "college": "Engineering" },
+  { "code": "ME", "name": "Mechanical Engineering", "college": "Engineering" },
+  { "code": "METE", "name": "Metallurgical Engineering", "college": "Engineering" },
+  { "code": "PCE", "name": "Petrochemical Engineering", "college": "Engineering" },
+  { "code": "PETE", "name": "Petroleum Engineering", "college": "Engineering" },
+  { "code": "TEL", "name": "Telecommunications Engineering", "college": "Engineering" }
 ]

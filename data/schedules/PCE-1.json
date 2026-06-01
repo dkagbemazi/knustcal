@@ -2,216 +2,198 @@
   "program": "PCE",
   "programName": "Petrochemical Engineering",
   "year": 1,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
-      "courseCode": "EE 151",
+      "courseCode": "PCE 158",
       "courseName": "",
-      "lecturer": "C. M Adrah",
-      "venue": "NEB-FF2",
+      "lecturer": "M. F. Baidoo",
+      "venue": "ROOM A",
       "day": "Monday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "EE 151",
+      "courseCode": "PCE 158",
       "courseName": "",
-      "lecturer": "C. M Adrah",
-      "venue": "NEB-FF2",
+      "lecturer": "M. F. Baidoo",
+      "venue": "ROOM A",
       "day": "Monday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "ME 159",
+      "courseCode": "CHE 156",
       "courseName": "",
-      "lecturer": "S. Boahen",
-      "venue": "N2",
-      "day": "Tuesday",
+      "lecturer": "P. Boakye",
+      "venue": "ROOM A",
+      "day": "Monday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "ME 159",
+      "courseCode": "CHE 156",
       "courseName": "",
-      "lecturer": "S. Boahen",
-      "venue": "N2",
-      "day": "Tuesday",
+      "lecturer": "P. Boakye",
+      "venue": "ROOM A",
+      "day": "Monday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "EE 151",
+      "courseCode": "PHY 170",
       "courseName": "",
-      "lecturer": "",
-      "venue": "PB208",
-      "day": "Tuesday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "CHEM 169",
-      "courseName": "",
-      "lecturer": "F. Opoku/M. K. Laryea",
-      "venue": "LAB",
-      "day": "Wednesday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "CHEM 169",
-      "courseName": "",
-      "lecturer": "F. Opoku/M. K. Laryea",
-      "venue": "LAB",
-      "day": "Wednesday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "CHEM 169",
-      "courseName": "",
-      "lecturer": "F. Opoku/M. K. Laryea",
-      "venue": "LAB",
-      "day": "Wednesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "CHEM 169",
-      "courseName": "",
-      "lecturer": "F. Opoku/M. K. Laryea",
-      "venue": "LAB",
-      "day": "Wednesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "CHEM 169",
-      "courseName": "",
-      "lecturer": "F. Opoku/M. K. Laryea",
-      "venue": "LAB",
-      "day": "Wednesday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "CHEM 169",
-      "courseName": "",
-      "lecturer": "F. Opoku/M. K. Laryea",
-      "venue": "LAB",
-      "day": "Wednesday",
+      "lecturer": "C. D. Boateng",
+      "venue": "NEB-GF",
+      "day": "Monday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "CHE 153",
+      "courseCode": "EE 152",
       "courseName": "",
-      "lecturer": "M. K. Laryea",
-      "venue": "304",
-      "day": "Wednesday",
+      "lecturer": "N. K. Prah II",
+      "venue": "PB214",
+      "day": "Monday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "CHE 153",
+      "courseCode": "EE 152",
       "courseName": "",
-      "lecturer": "M. K. Laryea",
-      "venue": "304",
-      "day": "Wednesday",
+      "lecturer": "N. K. Prah II",
+      "venue": "PB214",
+      "day": "Monday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "MATH 151 A",
+      "courseCode": "PHY 170",
       "courseName": "",
-      "lecturer": "J. EZEARN",
-      "venue": "VSLA",
-      "day": "Wednesday",
-      "startTime": "17:00",
-      "endTime": "17:55"
+      "lecturer": "C. D. Boateng",
+      "venue": "PB214",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
     },
     {
-      "courseCode": "MATH 151 A",
+      "courseCode": "PHY 170",
       "courseName": "",
-      "lecturer": "J. EZEARN",
-      "venue": "VSLA",
-      "day": "Wednesday",
-      "startTime": "18:00",
-      "endTime": "18:55"
+      "lecturer": "C. D. Boateng",
+      "venue": "PB214",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
     },
     {
-      "courseCode": "ENGL 157",
+      "courseCode": "ME 162",
       "courseName": "",
-      "lecturer": "P. Yeboah",
-      "venue": "ENG AUDIT",
+      "lecturer": "S. Boahen",
+      "venue": "206",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 162",
+      "courseName": "",
+      "lecturer": "S. Boahen",
+      "venue": "206",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "I. AZURE",
+      "venue": "FOSS B4",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 152 A",
+      "courseName": "",
+      "lecturer": "I. AZURE",
+      "venue": "FOSS B4",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "CHE 158",
+      "courseName": "",
+      "lecturer": "M.F. Baidoo/Kwao-",
+      "venue": "ICT LAB",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "CHE 158",
+      "courseName": "",
+      "lecturer": "M.F. Baidoo/Kwao-",
+      "venue": "ICT LAB",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "",
+      "lecturer": "N. K. Prah II",
+      "venue": "LAB",
       "day": "Thursday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "ENGL 157",
+      "courseCode": "ENGL 158",
       "courseName": "",
       "lecturer": "P. Yeboah",
       "venue": "ENG AUDIT",
       "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "",
+      "lecturer": "P. Yeboah",
+      "venue": "ENG AUDIT",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 162",
+      "courseName": "",
+      "lecturer": "S. Boahen",
+      "venue": "ROOM A",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "I. AZURE",
+      "venue": "NEB-SF",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 152 B",
+      "courseName": "",
+      "lecturer": "I. AZURE",
+      "venue": "NEB-SF",
+      "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
-    },
-    {
-      "courseCode": "ME 159",
-      "courseName": "",
-      "lecturer": "S. Boahen",
-      "venue": "PB012",
-      "day": "Thursday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "ME 159",
-      "courseName": "",
-      "lecturer": "S. Boahen",
-      "venue": "PB012",
-      "day": "Thursday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "CHE 151",
-      "courseName": "",
-      "lecturer": "F. Opoku",
-      "venue": "A110",
-      "day": "Thursday",
-      "startTime": "17:00",
-      "endTime": "17:55"
-    },
-    {
-      "courseCode": "CHE 151",
-      "courseName": "",
-      "lecturer": "F. Opoku",
-      "venue": "A110",
-      "day": "Thursday",
-      "startTime": "18:00",
-      "endTime": "18:55"
-    },
-    {
-      "courseCode": "MATH 151 B",
-      "courseName": "",
-      "lecturer": "J. EZEARN",
-      "venue": "NEB-FF1",
-      "day": "Friday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "MATH 151 B",
-      "courseName": "",
-      "lecturer": "J. EZEARN",
-      "venue": "NEB-FF1",
-      "day": "Friday",
-      "startTime": "16:00",
-      "endTime": "16:55"
     }
   ]
 }

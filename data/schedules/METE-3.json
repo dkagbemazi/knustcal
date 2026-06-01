@@ -2,261 +2,243 @@
   "program": "METE",
   "programName": "Metallurgical Engineering",
   "year": 3,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
-      "courseCode": "MSE 353",
+      "courseCode": "METE 354",
       "courseName": "",
-      "lecturer": "F. O. Agyemeng",
-      "venue": "PB201",
+      "lecturer": "F.O. Agyemang",
+      "venue": "NEB-FF2",
       "day": "Monday",
-      "startTime": "08:00",
-      "endTime": "08:55"
+      "startTime": "11:30",
+      "endTime": "12:25"
     },
     {
-      "courseCode": "MSE 353",
+      "courseCode": "METE 354",
       "courseName": "",
-      "lecturer": "F. O. Agyemeng",
-      "venue": "PB201",
-      "day": "Monday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "METE 355",
-      "courseName": "",
-      "lecturer": "E. Gikunoo",
-      "venue": "A110",
-      "day": "Monday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "MSE 357",
-      "courseName": "",
-      "lecturer": "S. Kwofie/B. O. Sekyere",
-      "venue": "PB020",
+      "lecturer": "F.O. Agyemang",
+      "venue": "NEB-FF2",
       "day": "Monday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "MSE 357",
+      "courseCode": "METE 358",
       "courseName": "",
-      "lecturer": "S. Kwofie/B. O. Sekyere",
-      "venue": "PB020",
+      "lecturer": "E.K. Arthur",
+      "venue": "PB014",
       "day": "Monday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "MSE 363",
+      "courseCode": "METE 352",
       "courseName": "",
-      "lecturer": "E. K. A. Asare",
+      "lecturer": "H. Agbe",
       "venue": "304",
-      "day": "Monday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "MSE 363",
-      "courseName": "",
-      "lecturer": "E. K. A. Asare",
-      "venue": "304",
-      "day": "Monday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "METE 351",
-      "courseName": "",
-      "lecturer": "B. Koomson",
-      "venue": "PB008",
       "day": "Tuesday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "METE 351",
+      "courseCode": "METE 352",
       "courseName": "",
-      "lecturer": "B. Koomson",
-      "venue": "PB008",
+      "lecturer": "H. Agbe",
+      "venue": "304",
       "day": "Tuesday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "METE 353",
+      "courseCode": "METE 352",
       "courseName": "",
-      "lecturer": "K. Mensah- Darkwa",
-      "venue": "NEB-GF1",
-      "day": "Wednesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "METE 353",
-      "courseName": "",
-      "lecturer": "K. Mensah- Darkwa",
-      "venue": "NEB-GF1",
-      "day": "Wednesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "METE 353",
-      "courseName": "",
-      "lecturer": "K. Mensah- Darkwa",
-      "venue": "NEB-GF1",
-      "day": "Wednesday",
+      "lecturer": "H. Agbe",
+      "venue": "ROOM A",
+      "day": "Tuesday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "MSE 353",
+      "courseCode": "MSE 358",
       "courseName": "",
-      "lecturer": "F. O. Agyemeng",
-      "venue": "NEB-GF1",
+      "lecturer": "M. A. Nartey",
+      "venue": "PB014",
       "day": "Wednesday",
-      "startTime": "15:00",
-      "endTime": "15:55"
+      "startTime": "08:00",
+      "endTime": "08:55"
     },
     {
-      "courseCode": "STAT 253",
+      "courseCode": "MSE 358",
       "courseName": "",
-      "lecturer": "R. D. Ridwan",
-      "venue": "NEB-SF1",
+      "lecturer": "M. A. Nartey",
+      "venue": "PB014",
       "day": "Wednesday",
-      "startTime": "17:00",
-      "endTime": "17:55"
+      "startTime": "09:00",
+      "endTime": "09:55"
     },
     {
-      "courseCode": "STAT 253",
+      "courseCode": "MSE 362",
       "courseName": "",
-      "lecturer": "R. D. Ridwan",
-      "venue": "NEB-SF1",
+      "lecturer": "S. Kwofie",
+      "venue": "PB214",
       "day": "Wednesday",
-      "startTime": "18:00",
-      "endTime": "18:55"
+      "startTime": "10:30",
+      "endTime": "11:25"
     },
     {
-      "courseCode": "ACF 255",
-      "courseName": "/ECON",
-      "lecturer": "E. Yeboah/P. Owusu Takyi",
-      "venue": "PB014/FOSS B4",
+      "courseCode": "MSE 362",
+      "courseName": "",
+      "lecturer": "S. Kwofie",
+      "venue": "PB214",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "METE 358",
+      "courseName": "",
+      "lecturer": "E.K. Arthur",
+      "venue": "LAB",
       "day": "Thursday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "ACF 255",
-      "courseName": "/ECON",
-      "lecturer": "E. Yeboah/P. Owusu Takyi",
-      "venue": "PB014/FOSS B4",
+      "courseCode": "METE 358",
+      "courseName": "",
+      "lecturer": "E.K. Arthur",
+      "venue": "LAB",
       "day": "Thursday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "METE 355",
+      "courseCode": "METE 358",
       "courseName": "",
-      "lecturer": "E. Gikunoo",
+      "lecturer": "E.K. Arthur",
       "venue": "LAB",
       "day": "Thursday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "METE 355",
+      "courseCode": "METE 358",
       "courseName": "",
-      "lecturer": "E. Gikunoo",
+      "lecturer": "E.K. Arthur",
       "venue": "LAB",
       "day": "Thursday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "METE 355",
+      "courseCode": "METE 358",
       "courseName": "",
-      "lecturer": "",
+      "lecturer": "E.K. Arthur",
       "venue": "LAB",
       "day": "Thursday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "METE 355",
+      "courseCode": "METE 358",
       "courseName": "",
-      "lecturer": "E. Gikunoo",
+      "lecturer": "E.K. Arthur",
       "venue": "LAB",
       "day": "Thursday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "METE 355",
+      "courseCode": "METE 358",
       "courseName": "",
-      "lecturer": "E. Gikunoo",
+      "lecturer": "E.K. Arthur",
       "venue": "LAB",
       "day": "Thursday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "METE 355",
+      "courseCode": "METE 358",
       "courseName": "",
-      "lecturer": "E. Gikunoo",
+      "lecturer": "E.K. Arthur",
       "venue": "LAB",
       "day": "Thursday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "METE 355",
+      "courseCode": "MSE 354",
       "courseName": "",
-      "lecturer": "E. Gikunoo",
-      "venue": "LAB",
-      "day": "Thursday",
-      "startTime": "17:00",
-      "endTime": "17:55"
+      "lecturer": "S. Kwofie",
+      "venue": "PB214",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
     },
     {
-      "courseCode": "METE 351",
+      "courseCode": "MSE 354",
       "courseName": "",
-      "lecturer": "B. Koomson",
-      "venue": "VCR",
+      "lecturer": "S. Kwofie",
+      "venue": "PB214",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "MSE 357",
+      "courseCode": "METE 356",
       "courseName": "",
-      "lecturer": "S. Kwofie/B. O. Sekyere",
-      "venue": "NEB-FF1",
+      "lecturer": "B. O. Sekyere",
+      "venue": "PB014",
       "day": "Friday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "FC 181",
+      "courseCode": "METE 356",
       "courseName": "",
-      "lecturer": "C. Boakye Agyema",
-      "venue": "ENG AUDIT",
+      "lecturer": "B. O. Sekyere",
+      "venue": "PB014",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MSE 362",
+      "courseName": "",
+      "lecturer": "S. Kwofie",
+      "venue": "PB014",
       "day": "Friday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "FC 181",
+      "courseCode": "MSE 396",
       "courseName": "",
-      "lecturer": "C. Boakye Agyema",
-      "venue": "ENG AUDIT",
+      "lecturer": "B. O. Sekyere",
+      "venue": "PRACTICALS",
       "day": "Friday",
       "startTime": "14:00",
       "endTime": "14:55"
+    },
+    {
+      "courseCode": "MSE 396",
+      "courseName": "",
+      "lecturer": "B. O. Sekyere",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "MSE 396",
+      "courseName": "",
+      "lecturer": "B. O. Sekyere",
+      "venue": "PRACTICALS",
+      "day": "Friday",
+      "startTime": "16:00",
+      "endTime": "16:55"
     }
   ]
 }

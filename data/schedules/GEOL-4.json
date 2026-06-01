@@ -2,252 +2,270 @@
   "program": "GEOL",
   "programName": "Geological Engineering",
   "year": 4,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
-      "courseCode": "GED 451",
+      "courseCode": "GED 452",
       "courseName": "",
-      "lecturer": "G. Foli/B.O.B. Nuamah",
-      "venue": "LT",
+      "lecturer": "S. S. R. Gidigasu/C.",
+      "venue": "LAB",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GED 452",
+      "courseName": "",
+      "lecturer": "S. S. R. Gidigasu/C.",
+      "venue": "LAB",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 466",
+      "courseName": "",
+      "lecturer": "G. Foli / P. K. Akabah",
+      "venue": "PB012",
       "day": "Monday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "GED 451",
+      "courseCode": "GED 466",
       "courseName": "",
-      "lecturer": "G. Foli/B.O.B. Nuamah",
-      "venue": "LT",
+      "lecturer": "G. Foli / P. K. Akabah",
+      "venue": "PB012",
       "day": "Monday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "CE 477",
-      "courseName": "A",
-      "lecturer": "S. I. K. Ampadu/B. Ali",
-      "venue": "LT",
+      "courseCode": "GED 468",
+      "courseName": "",
+      "lecturer": "D.O.B. Nuamah",
+      "venue": "206",
       "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GED 468",
+      "courseName": "",
+      "lecturer": "D.O.B. Nuamah",
+      "venue": "303",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GED 468",
+      "courseName": "",
+      "lecturer": "D.O.B. Nuamah",
+      "venue": "303",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 454",
+      "courseName": "",
+      "lecturer": "G. Foli/S.S.R Gidigasu",
+      "venue": "VSLA",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "GED 454",
+      "courseName": "",
+      "lecturer": "G. Foli/S.S.R Gidigasu",
+      "venue": "VSLA",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "GED 476",
+      "courseName": "",
+      "lecturer": "B. Ali",
+      "venue": "VSLA",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GED 476",
+      "courseName": "",
+      "lecturer": "B. Ali",
+      "venue": "VSLA",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "CE 478",
+      "courseName": "",
+      "lecturer": "S.I.K. Ampadu",
+      "venue": "PB208",
+      "day": "Tuesday",
       "startTime": "17:00",
       "endTime": "17:55"
     },
     {
-      "courseCode": "CE 477",
-      "courseName": "A",
-      "lecturer": "S. I. K. Ampadu/B. Ali",
-      "venue": "LT",
-      "day": "Monday",
+      "courseCode": "CE 478",
+      "courseName": "",
+      "lecturer": "S.I.K. Ampadu",
+      "venue": "PB208",
+      "day": "Tuesday",
       "startTime": "18:00",
       "endTime": "18:55"
     },
     {
-      "courseCode": "GED 459",
+      "courseCode": "GED 462",
       "courseName": "",
-      "lecturer": "S. K. Y. Gawu/B. A.",
-      "venue": "NEB-FF1",
-      "day": "Tuesday",
+      "lecturer": "E. Mensah/A.K. Kwaw",
+      "venue": "LAB",
+      "day": "Wednesday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "GED 459",
+      "courseCode": "GED 462",
       "courseName": "",
-      "lecturer": "S. K. Y. Gawu/B. A.",
-      "venue": "NEB-FF1",
-      "day": "Tuesday",
+      "lecturer": "E. Mensah/A.K. Kwaw",
+      "venue": "LAB",
+      "day": "Wednesday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "GED 459 (P)",
+      "courseCode": "GED 476",
       "courseName": "",
-      "lecturer": "S. K. Y. Gawu",
-      "venue": "PRACTICALS",
-      "day": "Tuesday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "GED 459 (P)",
-      "courseName": "",
-      "lecturer": "S. K. Y. Gawu",
-      "venue": "PRACTICALS",
-      "day": "Tuesday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "GED 465",
-      "courseName": "",
-      "lecturer": "B. Ali/A. C Amenuvor",
-      "venue": "NEB-FF1",
-      "day": "Tuesday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "GED 465",
-      "courseName": "",
-      "lecturer": "B. Ali/A. C Amenuvor",
-      "venue": "NEB-FF1",
-      "day": "Tuesday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "GED 461",
-      "courseName": "",
-      "lecturer": "B. Ali / A. Asare",
-      "venue": "PB014",
-      "day": "Wednesday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "CE 477",
-      "courseName": "",
-      "lecturer": "S. I. K. Ampadu/B. Ali",
-      "venue": "NEB-FF2",
+      "lecturer": "B. Ali",
+      "venue": "LAB",
       "day": "Wednesday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "CE 477",
+      "courseCode": "GED 476",
       "courseName": "",
-      "lecturer": "S. I. K. Ampadu/B. Ali",
-      "venue": "NEB-FF2",
+      "lecturer": "B. Ali",
+      "venue": "LAB",
       "day": "Wednesday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "GED 457",
+      "courseCode": "GED 462",
       "courseName": "",
-      "lecturer": "E.K. Appiah- Adjei/All Staff",
+      "lecturer": "E. Mensah/A.K. Kwaw",
+      "venue": "206",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "GED 462",
+      "courseName": "",
+      "lecturer": "E. Mensah/A.K. Kwaw",
+      "venue": "206",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GED 464",
+      "courseName": "",
+      "lecturer": "G. Takyi",
       "venue": "303",
-      "day": "Thursday",
-      "startTime": "08:00",
-      "endTime": "08:55"
-    },
-    {
-      "courseCode": "GED 457",
-      "courseName": "",
-      "lecturer": "E.K. Appiah- Adjei/All Staff",
-      "venue": "303",
-      "day": "Thursday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "GED 451",
-      "courseName": "",
-      "lecturer": "G. Foli/B.O.B. Nuamah",
-      "venue": "PB201",
-      "day": "Thursday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "GED 461",
-      "courseName": "",
-      "lecturer": "B. Ali / A. Asare",
-      "venue": "A110",
-      "day": "Thursday",
+      "day": "Wednesday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "GED 461",
+      "courseCode": "GED 464",
       "courseName": "",
-      "lecturer": "B. Ali / A. Asare",
-      "venue": "A110",
-      "day": "Thursday",
+      "lecturer": "G. Takyi",
+      "venue": "303",
+      "day": "Wednesday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "GED 475",
+      "courseCode": "CE 478",
       "courseName": "",
-      "lecturer": "E. K. Appiah- Adjei/ A. Asare",
-      "venue": "PB020",
+      "lecturer": "S.I.K. Ampadu",
+      "venue": "NEB-FF2",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "CE 478",
+      "courseName": "",
+      "lecturer": "S.I.K. Ampadu",
+      "venue": "NEB-FF2",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GED 458",
+      "courseName": "",
+      "lecturer": "B.K. Amoah/ All Staff",
+      "venue": "PROJECT",
       "day": "Friday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "GED 475",
+      "courseCode": "GED 458",
       "courseName": "",
-      "lecturer": "E. K. Appiah- Adjei/ A. Asare",
-      "venue": "PB020",
+      "lecturer": "B.K. Amoah/ All Staff",
+      "venue": "PROJECT",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "GED 475",
+      "courseCode": "GED 458",
       "courseName": "",
-      "lecturer": "E. K. Appiah- Adjei/ A. Asare",
-      "venue": "PB020",
+      "lecturer": "B.K. Amoah/ All Staff",
+      "venue": "PROJECT",
       "day": "Friday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "GED 457",
+      "courseCode": "GED 458",
       "courseName": "",
-      "lecturer": "E.K. Appiah- Adjei/All Staff",
+      "lecturer": "B.K. Amoah/ All Staff",
       "venue": "PROJECT",
       "day": "Friday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "GED 457",
+      "courseCode": "GED 452",
       "courseName": "",
-      "lecturer": "",
-      "venue": "PROJECT",
+      "lecturer": "S. S. R. Gidigasu/C.",
+      "venue": "PB012",
       "day": "Friday",
       "startTime": "13:00",
       "endTime": "13:55"
     },
     {
-      "courseCode": "GED 457",
+      "courseCode": "GED 452",
       "courseName": "",
-      "lecturer": "E.K. Appiah- Adjei/All Staff",
-      "venue": "PROJECT",
+      "lecturer": "S. S. R. Gidigasu/C.",
+      "venue": "PB012",
       "day": "Friday",
       "startTime": "14:00",
       "endTime": "14:55"
-    },
-    {
-      "courseCode": "GED 457",
-      "courseName": "",
-      "lecturer": "E.K. Appiah- Adjei/All Staff",
-      "venue": "PROJECT",
-      "day": "Friday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "GED 457",
-      "courseName": "",
-      "lecturer": "E.K. Appiah- Adjei/All Staff",
-      "venue": "PROJECT",
-      "day": "Friday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "GED 457",
-      "courseName": "",
-      "lecturer": "E.K. Appiah- Adjei/All Staff",
-      "venue": "PROJECT",
-      "day": "Friday",
-      "startTime": "17:00",
-      "endTime": "17:55"
     }
   ]
 }

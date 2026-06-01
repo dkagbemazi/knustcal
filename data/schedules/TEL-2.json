@@ -2,288 +2,216 @@
   "program": "TEL",
   "programName": "Telecommunications Engineering",
   "year": 2,
-  "semesterStart": "2024-01-15",
-  "semesterEnd": "2024-05-10",
-  "lastUpdated": "2024-01-10",
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
   "courses": [
     {
-      "courseCode": "EE 287",
+      "courseCode": "TE 258",
       "courseName": "",
-      "lecturer": "J. D. Gadze",
+      "lecturer": "J. O. Agyemang",
+      "venue": "VSLA",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "TE 258",
+      "courseName": "",
+      "lecturer": "J. O. Agyemang",
+      "venue": "VSLA",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "TE 254",
+      "courseName": "",
+      "lecturer": "K. Oteng Gyasi",
+      "venue": "VSLA",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "TE 254",
+      "courseName": "",
+      "lecturer": "K. Oteng Gyasi",
+      "venue": "VSLA",
+      "day": "Monday",
+      "startTime": "18:00",
+      "endTime": "18:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "F. A. Wireko",
+      "venue": "FOSS B4",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "F. A. Wireko",
+      "venue": "FOSS B4",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "TE 254",
+      "courseName": "",
+      "lecturer": "K. Oteng Gyasi",
       "venue": "PB014",
-      "day": "Monday",
-      "startTime": "09:00",
-      "endTime": "09:55"
-    },
-    {
-      "courseCode": "TE 253",
-      "courseName": "",
-      "lecturer": "K. O. B Obour- Agyekum",
-      "venue": "VSLA",
-      "day": "Monday",
-      "startTime": "10:30",
-      "endTime": "11:25"
-    },
-    {
-      "courseCode": "TE 253",
-      "courseName": "",
-      "lecturer": "K. O. B Obour- Agyekum",
-      "venue": "VSLA",
-      "day": "Monday",
-      "startTime": "11:30",
-      "endTime": "12:25"
-    },
-    {
-      "courseCode": "CENG 291",
-      "courseName": "",
-      "lecturer": "K.S.O. Kwakye",
-      "venue": "PB214",
-      "day": "Monday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "CENG 291",
-      "courseName": "",
-      "lecturer": "K.S.O. Kwakye",
-      "venue": "PB214",
-      "day": "Monday",
+      "day": "Tuesday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "TE 291 (P)",
+      "courseCode": "TE 292",
       "courseName": "",
-      "lecturer": "F.A. Acheampong",
+      "lecturer": "K.O.-B. Obour Agyekum",
       "venue": "LAB",
-      "day": "Tuesday",
+      "day": "Wednesday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "TE 291 (P)",
+      "courseCode": "TE 292",
       "courseName": "",
-      "lecturer": "F.A. Acheampong",
+      "lecturer": "K.O.-B. Obour Agyekum",
       "venue": "LAB",
-      "day": "Tuesday",
+      "day": "Wednesday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "TE 291 (P)",
+      "courseCode": "TE 292",
       "courseName": "",
-      "lecturer": "F.A. Acheampong",
+      "lecturer": "K.O.-B. Obour Agyekum",
       "venue": "LAB",
-      "day": "Tuesday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "TE 291 (P)",
-      "courseName": "",
-      "lecturer": "F.A. Acheampong",
-      "venue": "LAB",
-      "day": "Tuesday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "MATH 251 A",
-      "courseName": "",
-      "lecturer": "F. A. WIREKO",
-      "venue": "FOSS B6",
-      "day": "Tuesday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "MATH 251 A",
-      "courseName": "",
-      "lecturer": "F. A. WIREKO",
-      "venue": "FOSS B6",
-      "day": "Tuesday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "TE 253",
-      "courseName": "",
-      "lecturer": "K. O. B Obour- Agyekum",
-      "venue": "VSLA",
       "day": "Wednesday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "EE 287",
+      "courseCode": "TE 252",
       "courseName": "",
-      "lecturer": "",
-      "venue": "PB020",
-      "day": "Wednesday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "EE 287",
-      "courseName": "",
-      "lecturer": "J. D. Gadze",
-      "venue": "PB020",
+      "lecturer": "K.O.-B. Obour Agyekum",
+      "venue": "PB014",
       "day": "Wednesday",
       "startTime": "14:00",
       "endTime": "14:55"
     },
     {
-      "courseCode": "TE 251",
+      "courseCode": "MATH 252 B",
       "courseName": "",
-      "lecturer": "E. A. Affum",
-      "venue": "PB201",
+      "lecturer": "R. E. Eghan",
+      "venue": "NEB-GF",
       "day": "Wednesday",
       "startTime": "15:00",
       "endTime": "15:55"
     },
     {
-      "courseCode": "TE 251",
+      "courseCode": "MATH 252 B",
       "courseName": "",
-      "lecturer": "E. A. Affum",
-      "venue": "PB201",
+      "lecturer": "R. E. Eghan",
+      "venue": "NEB-GF",
       "day": "Wednesday",
       "startTime": "16:00",
       "endTime": "16:55"
     },
     {
-      "courseCode": "TE 255",
-      "courseName": "",
-      "lecturer": "J. O. Agyemang",
-      "venue": "PB001",
-      "day": "Wednesday",
-      "startTime": "17:00",
-      "endTime": "17:55"
-    },
-    {
-      "courseCode": "TE 255",
-      "courseName": "",
-      "lecturer": "J. O. Agyemang",
-      "venue": "PB001",
-      "day": "Wednesday",
-      "startTime": "18:00",
-      "endTime": "18:55"
-    },
-    {
-      "courseCode": "ACF 255",
-      "courseName": "/ECON",
-      "lecturer": "E. Yeboah/P. Owusu Takyi",
-      "venue": "PB014/FOSS B4",
+      "courseCode": "ECON 152",
+      "courseName": "/ACF",
+      "lecturer": "P. O. Takyi / E. Yeboah",
+      "venue": "EA/PB020",
       "day": "Thursday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "ACF 255",
-      "courseName": "/ECON",
-      "lecturer": "E. Yeboah/P. Owusu Takyi",
-      "venue": "FOSS B4/PB014",
+      "courseCode": "ECON 152",
+      "courseName": "/ACF",
+      "lecturer": "P. O. Takyi / E. Yeboah",
+      "venue": "EA/PB020",
       "day": "Thursday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "MATH 251 B",
+      "courseCode": "MATH 252 B",
       "courseName": "",
-      "lecturer": "F.A. WIREKO",
-      "venue": "FOSS B6",
+      "lecturer": "F. A. Wireko",
+      "venue": "NEB-SF",
       "day": "Thursday",
       "startTime": "10:30",
       "endTime": "11:25"
     },
     {
-      "courseCode": "MATH 251 B",
+      "courseCode": "MATH 252 B",
       "courseName": "",
-      "lecturer": "F.A. WIREKO",
-      "venue": "FOSS B6",
+      "lecturer": "F. A. Wireko",
+      "venue": "NEB-SF",
       "day": "Thursday",
       "startTime": "11:30",
       "endTime": "12:25"
     },
     {
-      "courseCode": "TE 291 (P)",
+      "courseCode": "FC 182",
       "courseName": "",
-      "lecturer": "F.A. Acheampong",
-      "venue": "LAB",
-      "day": "Thursday",
-      "startTime": "13:00",
-      "endTime": "13:55"
-    },
-    {
-      "courseCode": "TE 291 (P)",
-      "courseName": "",
-      "lecturer": "F.A. Acheampong",
-      "venue": "LAB",
-      "day": "Thursday",
-      "startTime": "14:00",
-      "endTime": "14:55"
-    },
-    {
-      "courseCode": "TE 291 (P)",
-      "courseName": "",
-      "lecturer": "F.A. Acheampong",
-      "venue": "LAB",
-      "day": "Thursday",
-      "startTime": "15:00",
-      "endTime": "15:55"
-    },
-    {
-      "courseCode": "TE 291 (P)",
-      "courseName": "",
-      "lecturer": "F.A. Acheampong",
-      "venue": "LAB",
-      "day": "Thursday",
-      "startTime": "16:00",
-      "endTime": "16:55"
-    },
-    {
-      "courseCode": "FC 181",
-      "courseName": "",
-      "lecturer": "H. Osei-Danso",
-      "venue": "ENG AUDIT",
+      "lecturer": "C. Boakye Agyemang",
+      "venue": "FOSS B6",
       "day": "Thursday",
       "startTime": "17:00",
       "endTime": "17:55"
     },
     {
-      "courseCode": "FC 181",
+      "courseCode": "FC 182",
       "courseName": "",
-      "lecturer": "H. Osei-Danso",
-      "venue": "ENG AUDIT",
+      "lecturer": "C. Boakye Agyemang",
+      "venue": "FOSS B6",
       "day": "Thursday",
       "startTime": "18:00",
       "endTime": "18:55"
     },
     {
-      "courseCode": "TE 255",
+      "courseCode": "TE 256",
       "courseName": "",
-      "lecturer": "J. O. Agyemang",
-      "venue": "VSLA",
+      "lecturer": "A.-R Ahmed",
+      "venue": "PB020",
       "day": "Friday",
       "startTime": "08:00",
       "endTime": "08:55"
     },
     {
-      "courseCode": "TE 255",
+      "courseCode": "TE 256",
       "courseName": "",
-      "lecturer": "J. O. Agyemang",
-      "venue": "VSLA",
+      "lecturer": "A.-R Ahmed",
+      "venue": "PB020",
       "day": "Friday",
       "startTime": "09:00",
       "endTime": "09:55"
     },
     {
-      "courseCode": "TE 255",
+      "courseCode": "TE 252",
       "courseName": "",
-      "lecturer": "J. O. Agyemang",
+      "lecturer": "K.O.-B. Obour Agyekum",
       "venue": "VSLA",
       "day": "Friday",
-      "startTime": "10:30",
-      "endTime": "11:25"
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "TE 252",
+      "courseName": "",
+      "lecturer": "K.O.-B. Obour Agyekum",
+      "venue": "VSLA",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
     }
   ]
 }

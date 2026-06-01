@@ -2,12 +2,14 @@
 
 import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
-import { Course } from "@/lib/types";
+import { Course, DAYS } from "@/lib/types";
 import {
   classesPerDay,
   currentDayName,
   findCurrentClass,
   findNextClass,
+  groupConsecutive,
+  totalClasses,
 } from "@/lib/format";
 import TopBar from "@/components/TopBar";
 import UpNextCard from "@/components/UpNextCard";
@@ -43,10 +45,32 @@ export default function ScheduleView({
     () => courses.filter((c) => c.day === selectedDay),
     [courses, selectedDay]
   );
+  // Distinct classes for the selected day (consecutive periods grouped as one).
+  const dayClassCount = useMemo(
+    () => groupConsecutive(dayCourses).length,
+    [dayCourses]
+  );
+  const weekClassCount = useMemo(() => totalClasses(courses), [courses]);
+
+  // Grouped course list (consecutive periods merged) for "Up Next" so it shows
+  // the full block time range, not just the first period.
+  const groupedCourses = useMemo(() => {
+    const out: Course[] = [];
+    for (const day of DAYS) {
+      out.push(...groupConsecutive(courses.filter((c) => c.day === day)));
+    }
+    return out;
+  }, [courses]);
 
   // Up Next — based on real "now"; if today has no classes, look forward
-  const current = useMemo(() => findCurrentClass(courses), [courses]);
-  const next = useMemo(() => current || findNextClass(courses), [courses, current]);
+  const current = useMemo(
+    () => findCurrentClass(groupedCourses),
+    [groupedCourses]
+  );
+  const next = useMemo(
+    () => current || findNextClass(groupedCourses),
+    [groupedCourses, current]
+  );
 
   return (
     <div className="scroll-y">
@@ -81,7 +105,10 @@ export default function ScheduleView({
       <div className="todaystrip">
         <span className="todaystrip-dot" />
         <div className="todaystrip-text" style={{ flex: 1 }}>
-          <strong>{courses.length} sessions</strong> this week
+          <strong>
+            {weekClassCount} {weekClassCount === 1 ? "class" : "classes"}
+          </strong>{" "}
+          this week
         </div>
         <button
           className="btn btn-outline"
@@ -108,7 +135,7 @@ export default function ScheduleView({
           <div className="section-h">
             <div className="title">{selectedDay}</div>
             <div className="meta mono">
-              {dayCourses.length} {dayCourses.length === 1 ? "class" : "classes"}
+              {dayClassCount} {dayClassCount === 1 ? "class" : "classes"}
             </div>
           </div>
 
@@ -118,7 +145,9 @@ export default function ScheduleView({
         <>
           <div className="section-h">
             <div className="title">Week overview</div>
-            <div className="meta mono">{courses.length} sessions</div>
+            <div className="meta mono">
+              {weekClassCount} {weekClassCount === 1 ? "class" : "classes"}
+            </div>
           </div>
           <WeekMap courses={courses} onCourseClick={setSelectedCourse} />
         </>

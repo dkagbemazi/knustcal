@@ -1,0 +1,217 @@
+{
+  "program": "AE",
+  "programName": "Agricultural Engineering",
+  "year": 2,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "F.A. Wireko",
+      "venue": "NEB-GF",
+      "day": "Monday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "MATH 252 A",
+      "courseName": "",
+      "lecturer": "F.A. Wireko",
+      "venue": "NEB-GF",
+      "day": "Monday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GE 286",
+      "courseName": "",
+      "lecturer": "A. Acheampong",
+      "venue": "PB001",
+      "day": "Monday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "EE 252",
+      "courseName": "",
+      "lecturer": "Y. O. M. Sekyere",
+      "venue": "NEB-GF",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "EE 252",
+      "courseName": "",
+      "lecturer": "Y. O. M. Sekyere",
+      "venue": "NEB-GF",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "ME 262",
+      "courseName": "",
+      "lecturer": "F. W. Adam",
+      "venue": "VSLA",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "ME 262",
+      "courseName": "",
+      "lecturer": "F. W. Adam",
+      "venue": "VSLA",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 282",
+      "courseName": "",
+      "lecturer": "F.O. Agyemang",
+      "venue": "PB001",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 282",
+      "courseName": "",
+      "lecturer": "F.O. Agyemang",
+      "venue": "PB001",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "EE 252",
+      "courseName": "",
+      "lecturer": "Y. O. M. Sekyere",
+      "venue": "PB201",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ENGL 264",
+      "courseName": "",
+      "lecturer": "P. Yeboah",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "GE 286 (P)",
+      "courseName": "",
+      "lecturer": "A. Acheampong",
+      "venue": "PRACTICALS",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GE 286 (P)",
+      "courseName": "",
+      "lecturer": "A. Acheampong",
+      "venue": "PRACTICALS",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "GE 286 (P)",
+      "courseName": "",
+      "lecturer": "A. Acheampong",
+      "venue": "PRACTICALS",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "ME 282",
+      "courseName": "",
+      "lecturer": "F.O. Agyemang",
+      "venue": "A110",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "F.A. Wireko",
+      "venue": "NEB-GF",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "MATH 252 B",
+      "courseName": "",
+      "lecturer": "F.A. Wireko",
+      "venue": "NEB-GF",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "GE 286",
+      "courseName": "",
+      "lecturer": "A. Acheampong",
+      "venue": "PB201",
+      "day": "Thursday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "GE 286",
+      "courseName": "",
+      "lecturer": "A. Acheampong",
+      "venue": "PB201",
+      "day": "Thursday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "ME 262",
+      "courseName": "",
+      "lecturer": "F. W. Adam",
+      "venue": "LT",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 296",
+      "courseName": "",
+      "lecturer": "S. Boahen",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "ME 296",
+      "courseName": "",
+      "lecturer": "S. Boahen",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "ME 296",
+      "courseName": "",
+      "lecturer": "S. Boahen",
+      "venue": "LAB",
+      "day": "Thursday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    }
+  ]
+}

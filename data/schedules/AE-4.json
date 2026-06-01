@@ -1,0 +1,226 @@
+{
+  "program": "AE",
+  "programName": "Agricultural Engineering",
+  "year": 4,
+  "semesterStart": "2026-05-25",
+  "semesterEnd": "2026-09-04",
+  "lastUpdated": "2026-06-01",
+  "courses": [
+    {
+      "courseCode": "AE 452",
+      "courseName": "",
+      "lecturer": "W. A. Agyare",
+      "venue": "206",
+      "day": "Monday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "AE 452",
+      "courseName": "",
+      "lecturer": "W. A. Agyare",
+      "venue": "206",
+      "day": "Monday",
+      "startTime": "15:00",
+      "endTime": "15:55"
+    },
+    {
+      "courseCode": "AE 460",
+      "courseName": "",
+      "lecturer": "E. Y. H. Bobobee",
+      "venue": "NEB-FF2",
+      "day": "Monday",
+      "startTime": "16:00",
+      "endTime": "16:55"
+    },
+    {
+      "courseCode": "AE 458",
+      "courseName": "",
+      "lecturer": "J. O. Darko",
+      "venue": "NEB-FF2",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "17:55"
+    },
+    {
+      "courseCode": "AE 464",
+      "courseName": "",
+      "lecturer": "A. Bart-Plange",
+      "venue": "N1",
+      "day": "Tuesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AE 464",
+      "courseName": "",
+      "lecturer": "A. Bart-Plange",
+      "venue": "N1",
+      "day": "Tuesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AE 464",
+      "courseName": "",
+      "lecturer": "A. Bart-Plange",
+      "venue": "N1",
+      "day": "Tuesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AE 464",
+      "courseName": "",
+      "lecturer": "A. Bart-Plange",
+      "venue": "N1",
+      "day": "Tuesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "ME 492",
+      "courseName": "",
+      "lecturer": "S.H.M. Aikins",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "ME 492",
+      "courseName": "",
+      "lecturer": "S.H.M. Aikins",
+      "venue": "ENG AUDIT",
+      "day": "Tuesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "AE 482",
+      "courseName": "",
+      "lecturer": "J. Aveyire",
+      "venue": "303",
+      "day": "Wednesday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AE 482",
+      "courseName": "",
+      "lecturer": "J. Aveyire",
+      "venue": "303",
+      "day": "Wednesday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AE 460",
+      "courseName": "",
+      "lecturer": "E. Y. H. Bobobee",
+      "venue": "303",
+      "day": "Wednesday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AE 460",
+      "courseName": "",
+      "lecturer": "E. Y. H. Bobobee",
+      "venue": "303",
+      "day": "Wednesday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AE 452",
+      "courseName": "",
+      "lecturer": "W. A. Agyare",
+      "venue": "LT",
+      "day": "Wednesday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "AE 452",
+      "courseName": "",
+      "lecturer": "W. A. Agyare",
+      "venue": "LT",
+      "day": "Wednesday",
+      "startTime": "14:00",
+      "endTime": "14:55"
+    },
+    {
+      "courseCode": "AE 458",
+      "courseName": "",
+      "lecturer": "J. O. Darko",
+      "venue": "N2",
+      "day": "Thursday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AE 458",
+      "courseName": "",
+      "lecturer": "J. O. Darko",
+      "venue": "N2",
+      "day": "Thursday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AE 458",
+      "courseName": "",
+      "lecturer": "J. O. Darko",
+      "venue": "PRACTICAL",
+      "day": "Thursday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    },
+    {
+      "courseCode": "AE 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "08:00",
+      "endTime": "08:55"
+    },
+    {
+      "courseCode": "AE 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "09:00",
+      "endTime": "09:55"
+    },
+    {
+      "courseCode": "AE 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "10:30",
+      "endTime": "11:25"
+    },
+    {
+      "courseCode": "AE 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "11:30",
+      "endTime": "12:25"
+    },
+    {
+      "courseCode": "AE 498",
+      "courseName": "",
+      "lecturer": "All Academic Staff",
+      "venue": "PROJECT",
+      "day": "Friday",
+      "startTime": "13:00",
+      "endTime": "13:55"
+    }
+  ]
+}

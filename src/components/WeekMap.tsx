@@ -2,7 +2,13 @@
 
 import { CSSProperties } from "react";
 import { Course, DAYS } from "@/lib/types";
-import { courseHue, DAYS_SHORT, durationMin, toMinutes } from "@/lib/format";
+import {
+  courseHue,
+  DAYS_SHORT,
+  durationMin,
+  groupConsecutive,
+  toMinutes,
+} from "@/lib/format";
 
 const START_H = 7;
 const END_H = 19;
@@ -72,7 +78,9 @@ export default function WeekMap({
           ))}
         </div>
         {DAYS.map((day) => {
-          const dayCourses = courses.filter((c) => c.day === day);
+          const dayCourses = groupConsecutive(
+            courses.filter((c) => c.day === day)
+          );
           return (
             <div
               key={day}
