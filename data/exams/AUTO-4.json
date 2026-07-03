@@ -1,0 +1,53 @@
+{
+  "program": "AUTO",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "ME 456",
+      "courseName": "INTRODUCTION TO FINITE ELEMENT",
+      "examiner": "Andoh Prince Yaw",
+      "venue": "Computer Based",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "",
+      "courseName": "SPECIAL VEHICLE DESIGN",
+      "examiner": "Ayetor Godwin Kafui Kwesi",
+      "venue": "LT/206",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "AME 496",
+      "courseName": "VEHICLE MAINTENANCE AND REGULATION",
+      "examiner": "Abu Frimpong Solomon",
+      "venue": "PB014",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "AME 476",
+      "courseName": "MODERN AUTOMOBILE TECHNOLOGY",
+      "examiner": "Ayetor Godwin Kafui Kwesi",
+      "venue": "NEB-TF",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    }
+  ]
+}

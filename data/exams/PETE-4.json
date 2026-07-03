@@ -1,0 +1,119 @@
+{
+  "program": "PETE",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "PE 472",
+      "courseName": "NATURAL GAS ENGINEERING II",
+      "examiner": "Sarkodie Kwame",
+      "venue": "NEB-FF2/NEB-TF",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "PE 474",
+      "courseName": "PIPELINE ENGINEERING",
+      "examiner": "Adjei Stephen",
+      "venue": "",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "PE 450",
+      "courseName": "RESERVOIR RECOVERY TECHNIQUES",
+      "examiner": "Adenutsi Caspar Daniel",
+      "venue": "303/N1/NAF1",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "PE 466",
+      "courseName": "FUNDAMENTALS OF PETROLEUM LAW",
+      "examiner": "Amoah Enoch Kwabena",
+      "venue": "VSLA/303/LT",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "PE 464",
+      "courseName": "REFINING PROCESS TECHNOLOGY",
+      "examiner": "Kwao-Boateng Emmanuela",
+      "venue": "EA/A110/NAF1",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "PE 452",
+      "courseName": "PETROLEUM PROJECT EVALUATION",
+      "examiner": "Sarkodie Kwame",
+      "venue": "EA/A110/NAF1",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "PE 458",
+      "courseName": "OILFIELD GEOLCHEMISTRY",
+      "examiner": "Adenutsi Caspar Daniel",
+      "venue": "303/RMA/RMB/N1",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "PE 476",
+      "courseName": "ENERGY AND CLIMATE CHANGE",
+      "examiner": "Sokama-Neuyam Yen Adams",
+      "venue": "PB212",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "PE 468",
+      "courseName": "PETROLEUM BUSINESS: STRUCTURES, LOGISTICS",
+      "examiner": "Quaye Jonathan Atuquaye",
+      "venue": "NEB-TF",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "PE 456",
+      "courseName": "WELL COMPLETION AND STIMULATION",
+      "examiner": "Erzuah Samuel",
+      "venue": "NAF1/EA/VCR",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

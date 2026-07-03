@@ -1,0 +1,53 @@
+{
+  "program": "MSE",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "MSE 458",
+      "courseName": "PROCESS DYNAMICS AND CONTROL",
+      "examiner": "Adjaottor Albert Amatey",
+      "venue": "206/RMA/RMB",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "MSE 454",
+      "courseName": "SURFACE TREATMENT OF MATERIALS",
+      "examiner": "Andrews Anthony",
+      "venue": "RMB/N2/LT",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "MSE 456",
+      "courseName": "MATERIALS QUALITY CONTROL, ASSURRANCE AND SELECTION",
+      "examiner": "Arthur Emmanuel Kwesi",
+      "venue": "NAF1/EA",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "MSE 452",
+      "courseName": "WASTE MANAGEMENT",
+      "examiner": "Koomson Bennetta",
+      "venue": "PB214/PB212",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

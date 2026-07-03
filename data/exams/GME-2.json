@@ -1,0 +1,64 @@
+{
+  "program": "GME",
+  "year": 2,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "GE 272",
+      "courseName": "ENGINEERING SURVEY II",
+      "examiner": "Arko-Adjei Anthony",
+      "venue": "VSLA/303/LT/RMA/304",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "CE 260",
+      "courseName": "SOIL AND ROCK MECHANICS",
+      "examiner": "Owusu-Nimo Frederick",
+      "venue": "PB201/PB214/PB008/PB208",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "GE 262",
+      "courseName": "PRINCIPLES OF REMOTE SENSING",
+      "examiner": "Yaw Mensah Asare",
+      "venue": "VSLA/LT/RMA/RMB/206",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "MATH 252",
+      "courseName": "CALCULUS WITH SEVERAL VARIABLES",
+      "examiner": "Asamoah Joshua Kiddy Kwasi",
+      "venue": "VSLA/LT/RMA/RMB/206",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "GE 284",
+      "courseName": "HYDROGRAPHIC SURVEYING AND MARINE SCIENCE",
+      "examiner": "Asante Cosmas Yaw",
+      "venue": "VSLA/LT/RMA/RMB/206",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    }
+  ]
+}

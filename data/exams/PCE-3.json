@@ -1,0 +1,108 @@
+{
+  "program": "PCE",
+  "year": 3,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "CHE 350",
+      "courseName": "MATERIALS SCIENCE",
+      "examiner": "Anang Daniel Adjah",
+      "venue": "NEB-FF1",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "PCE 354",
+      "courseName": "PETROCHEMICAL ENGINEERING LABORATORY II",
+      "examiner": "Bonsu Jude Kwaku",
+      "venue": "NEB-TF",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "PCE 352",
+      "courseName": "SEPARATION PROCESSES II",
+      "examiner": "Augustine Ntiamoah",
+      "venue": "NEB-FF1",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "PCE 350",
+      "courseName": "KINETICS AND REACTIONS ENGINEERING",
+      "examiner": "Augustine Ntiamoah",
+      "venue": "A110/EA",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "CHE 370",
+      "courseName": "ENVIRONMENTAL IMPACT ASSESSMENT",
+      "examiner": "Afotey Benjamin",
+      "venue": "A110",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "CHE 358",
+      "courseName": "NUMERICAL METHODS FOR CHEMICAL ENGINEERS",
+      "examiner": "Mensah Mary",
+      "venue": "NEB-FF1",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "CHE 366",
+      "courseName": "RENEWABLE ENERGY RESOURCES",
+      "examiner": "Baah-Ennumh Emmanuel Kwaku",
+      "venue": "PB208",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "PETE 354",
+      "courseName": "PETROLEUM PRODUCTION ENGINEERING",
+      "examiner": "Ankudey Emmanuel Godwin",
+      "venue": "NEB-FF1",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "PETE 450",
+      "courseName": "NATURAL GAS ENGINEERING",
+      "examiner": "Ankudey Emmanuel Godwin",
+      "venue": "NEB-FF1",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    }
+  ]
+}

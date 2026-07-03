@@ -1,0 +1,86 @@
+{
+  "program": "MSE",
+  "year": 3,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "MSE 352",
+      "courseName": "GLASS AND CEMENT TECHNOLOGIES",
+      "examiner": "Andrews Anthony",
+      "venue": "N1/206/304/N2",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "MSE 360",
+      "courseName": "MECHANICS OF MATERIALS",
+      "examiner": "Mensah-Darkwa Kwadwo",
+      "venue": "LT/RMB/RMA/206",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "MSE 354",
+      "courseName": "PHYSICAL METALLURGY OF FERROUS METALS",
+      "examiner": "Kwofie Samuel",
+      "venue": "NEB-TF",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "MSE 362",
+      "courseName": "MATERIALS JOINING PROCESSES",
+      "examiner": "Kwofie Samuel",
+      "venue": "NEB-FF1/NEB-FF2",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "MSE 396",
+      "courseName": "THIRD YEAR DESIGN PROJECT",
+      "examiner": "Bota Osei Sekyere",
+      "venue": "NEB-FF1/NEB-FF2",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "MSE 358",
+      "courseName": "NUMERICAL METHODS FOR ENGINEERS",
+      "examiner": "Nartey Martinson Addo",
+      "venue": "RMB/206/303/304",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "MSE 356",
+      "courseName": "ENGINEERING PROPERTIES OF POLYMERS",
+      "examiner": "Asare Eric Kwame Anokye",
+      "venue": "NEB-FF1/A110",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

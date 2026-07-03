@@ -1,5 +1,10 @@
 import { notFound } from "next/navigation";
-import { getSchedule, getPrograms, getSemesterConfig } from "@/lib/timetable";
+import {
+  getSchedule,
+  getPrograms,
+  getSemesterConfig,
+  getExamSchedule,
+} from "@/lib/timetable";
 import ScheduleView from "./ScheduleView";
 
 export function generateStaticParams() {
@@ -34,6 +39,7 @@ export default function SchedulePage({
   const programInfo = programs.find((p) => p.code === programCode);
   const programName = programInfo?.name || schedule.programName;
   const config = getSemesterConfig();
+  const examSchedule = getExamSchedule(programCode, year);
 
   return (
     <ScheduleView
@@ -42,6 +48,8 @@ export default function SchedulePage({
       year={year}
       courses={schedule.courses}
       semesterLabel={config.semester}
+      exams={examSchedule?.exams ?? []}
+      examType={examSchedule?.examType ?? null}
     />
   );
 }

@@ -1,0 +1,97 @@
+{
+  "program": "AE",
+  "year": 3,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "AE 358",
+      "courseName": "RENEWABLE ENERGY SYSTEMS AND MANAGEMENT",
+      "examiner": "Kemausuor Francis",
+      "venue": "NEB-FF2/NEB-SF",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "ME 366",
+      "courseName": "HEAT TRANSFER",
+      "examiner": "Forson Francis Kofi",
+      "venue": "EA/A110/NAF1",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "AE 360",
+      "courseName": "RURAL ENGINEERING",
+      "examiner": "Mensah Ebenezer",
+      "venue": "PB214/PB201/PB008",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "ME 374",
+      "courseName": "MACHINE DESIGN II",
+      "examiner": "Afriyie Nyarko Frank Kwabena",
+      "venue": "NEB-SF",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "AE 352",
+      "courseName": "SOIL MECHANICS APPLICATION TO MECHANISATION",
+      "examiner": "Agodzo Sampson Kwaku",
+      "venue": "VSLA/RMA/304/206",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "AE 356",
+      "courseName": "FARM POWER AND MACHINERY",
+      "examiner": "Aikins Stephen Hill Mends",
+      "venue": "A110/EA/NAF1",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "ME 376",
+      "courseName": "INTRODUCTION TO CAD/CAM",
+      "examiner": "Afriyie Nyarko Frank Kwabena",
+      "venue": "PB001/PB020/PB008",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "AE 362",
+      "courseName": "RESEARCH METHODS FOR ENGINEERS",
+      "examiner": "Amponsah William",
+      "venue": "VSLA/LT/RMA/RMB",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    }
+  ]
+}

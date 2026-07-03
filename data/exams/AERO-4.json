@@ -1,0 +1,64 @@
+{
+  "program": "AERO",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "AERO 452",
+      "courseName": "AERODYNAMICS II",
+      "examiner": "Bofah Kwasi Kete",
+      "venue": "RMB/206/N1",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "ME 472",
+      "courseName": "MACHINE SHOP AND FACTORY DESIGN",
+      "examiner": "Obeng George Yaw",
+      "venue": "N1/303",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "AERO 456",
+      "courseName": "APPLIED METEOROLOGY",
+      "examiner": "Prince Junior Asilevi",
+      "venue": "PB214/PB212",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "ME 468",
+      "courseName": "INTERNAL COMBUSTION ENGINES",
+      "examiner": "Forson Francis Kofi",
+      "venue": "VCR",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "AERO 492",
+      "courseName": "AEROSPACE SAFETY AND AIR SECURITY",
+      "examiner": "Peter Oppong Tawiah",
+      "venue": "PB214/PB208",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    }
+  ]
+}

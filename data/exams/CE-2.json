@@ -1,0 +1,97 @@
+{
+  "program": "CE",
+  "year": 2,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "CE 262",
+      "courseName": "SOIL AND ROCKS MECHANICS LABORATORY",
+      "examiner": "Dzikunu-Bansah Nancy Anataba Kyorku",
+      "venue": "PB001/PB014/PB020/PB201/PB214/PB008/PB208/PB212",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "CE 260",
+      "courseName": "SOIL AND ROCK MECHANICS",
+      "examiner": "Frederick Owusu-Nimo",
+      "venue": "NEB-TF/NEB-SF/NEB-FF2/NEB-FF1",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "CE 256",
+      "courseName": "FLUID MECHANICS",
+      "examiner": "Anornu Geophrey Kwame",
+      "venue": "PB001/PB014/PB020/PB201/PB214/PB008/PB212/PB208",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "CE 272",
+      "courseName": "PRINCIPLE OF DESIGN",
+      "examiner": "Ayeh Felix Jojo Fianko",
+      "venue": "VSLA/303/LT/N1/RMA/RMB/206/N2/304/VCR",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "CE 264",
+      "courseName": "INTRO TO ENVIRONMENTAL ENG.",
+      "examiner": "Essandoh Helen Michelle Korkor",
+      "venue": "PB001/PB014/PB020/PB201/PB214/PB008/PB212",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "CE 258",
+      "courseName": "STRUCTURAL ANALYSIS",
+      "examiner": "Kankam Charles Kwame",
+      "venue": "PB001/PB020/PB014/PB201/PB214/PB008/PB212",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "MATH 252",
+      "courseName": "CALCULUS WITH SEVERAL VARIABLES",
+      "examiner": "Reindorf Nartey Borkor",
+      "venue": "",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "GE 282",
+      "courseName": "LARGE SCALE SURVEYING",
+      "examiner": "Dadzie Isaac",
+      "venue": "NEB-TF/NEB-SF/NEB-FF1/NEB-FF2",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    }
+  ]
+}

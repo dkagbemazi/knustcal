@@ -1,0 +1,64 @@
+{
+  "program": "TEL",
+  "year": 3,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "TE 374",
+      "courseName": "COMPUTER NETWORKING",
+      "examiner": "Kwasi Adu-Boahen Opare",
+      "venue": "303/LT/N1/N2/VSLA",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "TE 356",
+      "courseName": "SWITCHING ENGINEERING IN COMMUNICATION",
+      "examiner": "Agyekum Kwame Agyeman-Prempeh",
+      "venue": "PB001/PB014/PB020/PB008",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "TE 358",
+      "courseName": "DIGITAL COMMUNICATION SYSTEMS",
+      "examiner": "Affum Emmanuel Ampoma",
+      "venue": "PB201/PB214/PB008/PB208",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "TE 352",
+      "courseName": "DATA COMMUNICATION PRINCIPLES",
+      "examiner": "Gadze James Dzisi",
+      "venue": "NEB-TF/NEB-SF",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "TE 372",
+      "courseName": "ENGINEERING PROJECT DESIGN AND MANAGEMENT",
+      "examiner": "Agyekum Kwame Agyeman-Prempeh",
+      "venue": "NEB-SF/NEB-FF1",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    }
+  ]
+}

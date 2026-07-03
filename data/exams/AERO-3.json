@@ -1,0 +1,75 @@
+{
+  "program": "AERO",
+  "year": 3,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "ME 366",
+      "courseName": "HEAT TRANSFER",
+      "examiner": "Forson Francis Kofi",
+      "venue": "NEB-TF",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "ME 392",
+      "courseName": "INDUSTRIAL ENGINEERING AND ERGONOMICS",
+      "examiner": "Mensah Lena Dzifa",
+      "venue": "A110/EA/VCR",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "ME 362",
+      "courseName": "VIBRATIONS I",
+      "examiner": "Adam Faisal Wahib",
+      "venue": "EA/A110/VCR",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "AERO 368",
+      "courseName": "PROPULSION",
+      "examiner": "Bofah Kwasi Kete",
+      "venue": "NEB-FF1/NEB-FF2",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "AERO 374",
+      "courseName": "AIRCRAFT PERFORMANCE AND DESIGN",
+      "examiner": "Agyei Agyemang Anthony",
+      "venue": "EA/A110/VCR",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "AERO 362",
+      "courseName": "AIR VEHICLE STABILITY AND CONTROL",
+      "examiner": "Oppong David Kofi",
+      "venue": "NEB-SF",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    }
+  ]
+}

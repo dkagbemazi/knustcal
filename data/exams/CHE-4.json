@@ -1,0 +1,75 @@
+{
+  "program": "CHE",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "CHE 470",
+      "courseName": "PHARMACEUTICAL TECHNOLOGY",
+      "examiner": "Johnson Raphael",
+      "venue": "NEB-FF2/NEB-FF1",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "CHE 466",
+      "courseName": "PULP AND PAPER TECHNOLOGY",
+      "examiner": "Rockson Mizpah Ama Dziedzorm",
+      "venue": "NEB-FF1/NEB-FF2",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "CHE 468",
+      "courseName": "ENVIRONMENTAL ENG. TECHNOLOGY",
+      "examiner": "Afotey Benjamin",
+      "venue": "PB208/PB212",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "CHE 456",
+      "courseName": "PROCESS CONTROL AND SIMULATION",
+      "examiner": "Baah-Ennumh Emmanuel Kwaku",
+      "venue": "EA/A110/VCR/NAF1",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "PCE 464",
+      "courseName": "REFINING PROCESSES TECHNOLOGY",
+      "examiner": "Kwao-Boateng Emmanuela",
+      "venue": "VCR/NAF1",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "CHE 458",
+      "courseName": "ENTREPRENEURSHIP AND BUSINESS DEVELOPMENT",
+      "examiner": "Asamoah Boateng Kenneth",
+      "venue": "NAF1/EA/A110/VCR",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

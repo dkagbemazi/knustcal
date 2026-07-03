@@ -1,0 +1,64 @@
+{
+  "program": "EE",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "COE 486",
+      "courseName": "INTRODUCTION TO VLSI",
+      "examiner": "Agbemenu Andrew Selasi",
+      "venue": "RMA",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "EE 462",
+      "courseName": "ELECTRIC DRIVES",
+      "examiner": "Effah Francis Boafo",
+      "venue": "PB001/PB014/PB020/PB201/PB214",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "EE 466",
+      "courseName": "POWER SYSTEMS PLANNING AND OPTIMIZATION",
+      "examiner": "Antoh Emmanuel Kwaku",
+      "venue": "PB001/PB014/PB020/PB208/PB212",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "EE 472",
+      "courseName": "DIGITAL SIGNAL PROCESSING",
+      "examiner": "Kponyo Jerry John",
+      "venue": "PB212",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "TE 472",
+      "courseName": "MOBILE AND SATELLITE COMMUNICATION SYSTEM",
+      "examiner": "Gadze James Dzisi",
+      "venue": "VCR",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

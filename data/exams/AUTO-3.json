@@ -1,0 +1,86 @@
+{
+  "program": "AUTO",
+  "year": 3,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "AME 368",
+      "courseName": "AUTOMOTIVE SPARK-IGNITION ENGINES",
+      "examiner": "Abu Frimpong Solomon",
+      "venue": "206/304",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "AME 384",
+      "courseName": "MICROPROCESSORS AND MECHATRONICS APPLICATIONS Sackey Michael Nii",
+      "examiner": "",
+      "venue": "206/304",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "AME 392",
+      "courseName": "INDUSTRIAL ENGINEERING AND ERGONOMICS",
+      "examiner": "Mensah Lena Dzifa",
+      "venue": "NAF1",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "AME 362",
+      "courseName": "VIBRATIONS FOR AUTOMOBILE ENGINEERS",
+      "examiner": "Adam Faisal Wahib",
+      "venue": "PB014",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "AME 386",
+      "courseName": "MANUAL POWER TRAIN",
+      "examiner": "Abu Frimpong Solomon",
+      "venue": "303/304",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "AME 356",
+      "courseName": "LAND VEHICLE STRUCTURES",
+      "examiner": "Ayetor Godwin Kafui Kwesi",
+      "venue": "303/206",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "AME 376",
+      "courseName": "AUTOMOTIVE CHASSIS",
+      "examiner": "Ayetor Godwin Kafui Kwesi",
+      "venue": "NEB-TF",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    }
+  ]
+}

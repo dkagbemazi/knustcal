@@ -1,0 +1,97 @@
+{
+  "program": "PETE",
+  "year": 2,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "PE 264",
+      "courseName": "PRINCIPLES OF LAND SURVEYING AND HYDROGRAPHIC SCIENCE",
+      "examiner": "Asante Cosmas Yaw",
+      "venue": "NAF1/EA/VCR",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "PE 262",
+      "courseName": "COMPUTER PROGRAMMING IN OIL AND GAS",
+      "examiner": "Sokama-Neuyam Yen Adams",
+      "venue": "PB014/PB208/PB008",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "PE 256",
+      "courseName": "REGIONAL GEOLOGY",
+      "examiner": "Quaye Jonathan Atuquaye",
+      "venue": "NEB-TF",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "PE 258",
+      "courseName": "PETROLEUM ENGINEERING THERMODYNAMICS II",
+      "examiner": "Sokama-Neuyam Yen Adams",
+      "venue": "VSLA/LT/303",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "PE 252",
+      "courseName": "HEAT TRANSPORT PROCESSES",
+      "examiner": "Adjei Stephen",
+      "venue": "",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "PE 260",
+      "courseName": "RESERVOIR FLUID PROPERTIES",
+      "examiner": "Casper Daniel Adenutsi",
+      "venue": "LT/RMB/RMA/N2/304",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "PE 254",
+      "courseName": "DRAWING FOR ENGINEERS",
+      "examiner": "Jones Twumasi",
+      "venue": "NAF1/EA/A110",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "MATH 252",
+      "courseName": "CALCULUS OF SEVERAL VARIABLES",
+      "examiner": "Eghan Rhydal Esi",
+      "venue": "",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    }
+  ]
+}

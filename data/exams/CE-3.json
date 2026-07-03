@@ -1,0 +1,64 @@
+{
+  "program": "CE",
+  "year": 3,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "CE 352",
+      "courseName": "STEEL AND TIMBER DESIGN",
+      "examiner": "Mark Adom-Asamoah",
+      "venue": "PB001/PB014/PB020/PB201/PB214/PB008/PB208",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "CE 356",
+      "courseName": "HYDRAULIC ENGINEERING",
+      "examiner": "Adjei Kwaku Amaning",
+      "venue": "NEB-SF/NEB-TF/NEB-FF2/NEB-FF1",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "CE 376",
+      "courseName": "QUANTITIES AND COST ESTIMATION IN CIVIL ENGINEERING Osei Jack Banahene",
+      "examiner": "",
+      "venue": "PB001/PB014/PB020/PB201/PB214/PB008",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "CE 368",
+      "courseName": "HIGHWAY ENGINEERING",
+      "examiner": "Tutu Kenneth Adomako",
+      "venue": "PB001/PB020/PB014/PB201/PB214/PB008",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "CE 360",
+      "courseName": "FOUNDATION ENGINEERING",
+      "examiner": "Acquaah Vincent Kofi Abaka",
+      "venue": "PB001/PB020/PB014/PB201/PB214/PB008/PB208",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    }
+  ]
+}

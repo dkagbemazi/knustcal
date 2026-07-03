@@ -1,0 +1,86 @@
+{
+  "program": "EE",
+  "year": 3,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "COE 382",
+      "courseName": "DIGITAL COMPUTER DESIGN",
+      "examiner": "Boateng Kwame Osei",
+      "venue": "A110",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "TE 384",
+      "courseName": "SWITCHING ENGINEERING IN COMMUNICATION",
+      "examiner": "Obour Agyekum Kwame Opuni-Boachie",
+      "venue": "VCR",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "EE 360",
+      "courseName": "HIGH VOLTAGE ENGINEERING",
+      "examiner": "Asigri Peter",
+      "venue": "VSLA/303/LT/N1/N2/RMA/RMB",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "EE 366",
+      "courseName": "POWER ELECTRONICS",
+      "examiner": "Effah Francis Boafo",
+      "venue": "PB001/PB014/PB020/PB201/PB214/PB008/PB212",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "EE 362",
+      "courseName": "SUBSTATIONS AND TRANSMISSION LINE DESIGN",
+      "examiner": "Antoh Emmanuel Kwaku",
+      "venue": "NEB-TF/NEB-SF/NEB-FF1/NEB-FF2",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "EE 368",
+      "courseName": "POWER SYSTEMS ANALYSIS",
+      "examiner": "Twumasi Elvis",
+      "venue": "PB001/PB020/PB014/PB201/PB214/PB008/PB208",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "",
+      "courseName": "DIGITAL COMMUNICATION SYSTEMS",
+      "examiner": "Charles Mawutor Adrah",
+      "venue": "",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

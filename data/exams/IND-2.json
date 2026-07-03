@@ -1,0 +1,75 @@
+{
+  "program": "IND",
+  "year": 2,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "ME 252",
+      "courseName": "FLUID DYNAMICS I",
+      "examiner": "Fiagbe Yesuenyeagbe Atsu Kwabla",
+      "venue": "NEB-FF2/NEB-FF1",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "ME 264",
+      "courseName": "MECHANISMS SYNTHESIS AND ANALYSIS I",
+      "examiner": "Ampofo Joshua",
+      "venue": "NEB-FF2/NEB-FF1",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "IE 274",
+      "courseName": "SECOND YEAR DESIGN PROJECT",
+      "examiner": "Andoh Prince Yaw",
+      "venue": "",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "ME 270",
+      "courseName": "MANUFACTURING TECHNOLOGY",
+      "examiner": "Boahen Samuel",
+      "venue": "NEB-TF",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "MATH 252",
+      "courseName": "CALCULUS WITH SEVERAL VARIABLES",
+      "examiner": "Wireko Fredrick Asenso",
+      "venue": "",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "ME 266",
+      "courseName": "THERMODYNAMICS I",
+      "examiner": "Amoabeng Kofi Owura",
+      "venue": "NEB-SF",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "program": "ME",
+  "year": 2,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "ME 252",
+      "courseName": "FLUID DYNAMICS I",
+      "examiner": "Fiagbe Yesuenyeagbe Atsu Kwabla",
+      "venue": "PB001/PB014/PB201/PB214/PB008/PB208/PB212",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "ME 264",
+      "courseName": "MECHANISMS SYNTHESIS AND ANALYSIS I",
+      "examiner": "Ampofo Joshua",
+      "venue": "PB001/PB014/PB201/PB214/PB008/PB208/PB212",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "ME 292",
+      "courseName": "INDUSTRIAL ENGINEERING AND ERGONOMICS",
+      "examiner": "Mensah Lena Dzifa",
+      "venue": "NEB-SF/NEB-TF/NEB-FF1/NEB-FF2",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "ME 274",
+      "courseName": "MACHINE DESIGN PROJECT",
+      "examiner": "Andoh Prince Yaw",
+      "venue": "",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "MATH 252",
+      "courseName": "CALCULUS WITH SEVERAL VARIABLES",
+      "examiner": "Boateng Maxwell Akwasi",
+      "venue": "PB001/PB020/PB014/PB201/PB214/PB008/PB208",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "ME 266",
+      "courseName": "THERMODYNAMICS I",
+      "examiner": "Amoabeng Kofi Owura",
+      "venue": "PB001/PB020/PB014/PB201/PB214/PB008/PB208",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    }
+  ]
+}

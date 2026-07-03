@@ -1,0 +1,108 @@
+{
+  "program": "BME",
+  "year": 2,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "COE 254",
+      "courseName": "OBJECT-ORIENTED PROGRAMMING",
+      "examiner": "Adjaidoo Theresa-Samuelle Maame Atwemaah",
+      "venue": "NEB-TF",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "MSE 154",
+      "courseName": "PRINCIPLES OF MATERIAL SCIENCE",
+      "examiner": "Agyemang Frank Ofori",
+      "venue": "NEB-FF2/NEB-FF1",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "BME 286",
+      "courseName": "ANATOMY AND PHYSIOLOGY FOR ENGINEERS II",
+      "examiner": "Agyapong Dorothy Araba Yakoba",
+      "venue": "NEB-FF1/NEB-FF2",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "COE 288",
+      "courseName": "CIRCUIT THEORY",
+      "examiner": "Yeboah-Akowuah Bright",
+      "venue": "NEB-FF2/NEB-FF1",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "ECON 152",
+      "courseName": "ELEMENTS OF ECONOMICS II",
+      "examiner": "Paul Owusu Takyi",
+      "venue": "VCR",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "COE 272",
+      "courseName": "DIGITAL SYSTEMS DESIGN I",
+      "examiner": "Nunoo-Mensah Henry",
+      "venue": "NEB-FF2/NEB-FF1",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "CSM 158",
+      "courseName": "FINANCIAL ACCOUNTING II",
+      "examiner": "Yeboah Edward",
+      "venue": "304",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "MATH 252",
+      "courseName": "CALCULUS WITH SEVERAL VARIABLES",
+      "examiner": "Eghan Rhydal Esi",
+      "venue": "Computer Based",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "FC 182",
+      "courseName": "FRENCH FOR COMMUNICATION II",
+      "examiner": "Pharis Jeel Darko",
+      "venue": "304/N2",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    }
+  ]
+}

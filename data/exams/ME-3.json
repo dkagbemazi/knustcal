@@ -1,0 +1,86 @@
+{
+  "program": "ME",
+  "year": 3,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "ME 356",
+      "courseName": "STRENGTH OF MATERIALS II",
+      "examiner": "Tay Godwin Fabiola Kwaku",
+      "venue": "PB001/PB014/PB201/PB214/PB008/PB212/PB208",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "ME 366",
+      "courseName": "HEAT TRANSFER",
+      "examiner": "Forson Francis Kofi",
+      "venue": "PB001/PB014/PB201/PB214/PB008/PB208/PB212",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "EE 252",
+      "courseName": "ELECTRICAL ENGINEERING MACHINES",
+      "examiner": "Yaw Opoku Mensah Sekyere",
+      "venue": "VSLA/303/LT/N1/RMB/304/206/N2/RMA",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "ME 362",
+      "courseName": "VIBRATIONS I",
+      "examiner": "Adam Faisal Wahib",
+      "venue": "NEB-SF/NEB-FF1/NEB-FF2/NEB-TF",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "ME 374",
+      "courseName": "MACHINE ELEMENTS DESIGN II",
+      "examiner": "Andoh Prince Yaw",
+      "venue": "NEB-TF/NEB-SF",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "ME 352",
+      "courseName": "FLUID DYNAMICS II",
+      "examiner": "A. K. Sunnu",
+      "venue": "PB001/PB020/PB014/PB201/PB214/PB008",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "",
+      "courseName": "",
+      "examiner": "",
+      "venue": "PB001/PB020/PB014/PB201/PB214/PB008/PB208",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    }
+  ]
+}

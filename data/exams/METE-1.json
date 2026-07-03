@@ -1,0 +1,97 @@
+{
+  "program": "METE",
+  "year": 1,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "COMMUNICATION SKILLS II",
+      "examiner": "Alhassan Yakubu",
+      "venue": "",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "MSE 154",
+      "courseName": "OPTICAL AND THERMAL BEHAVIOUR OF MATERIALS",
+      "examiner": "Nartey Martinson Addo",
+      "venue": "303/N1/LT",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "ME 162",
+      "courseName": "BASIC MECHANICS",
+      "examiner": "Opoku Richard",
+      "venue": "NEB-SF",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "GED 162",
+      "courseName": "BASIC GEOLOGY",
+      "examiner": "Gawu Simon Kafui Yawo",
+      "venue": "VSLA/RMA/RMB",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "METE 154",
+      "courseName": "ENVIRONMENTAL SCIENCE",
+      "examiner": "Koomson Bennetta",
+      "venue": "NEB-SF",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "MATH 152",
+      "courseName": "CALCULUS WITH ANALYSIS",
+      "examiner": "Isaac Azure",
+      "venue": "303/LT/304",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "ME 160",
+      "courseName": "ENGINEERING DRAWING",
+      "examiner": "Aveyire Joseph",
+      "venue": "303/304/N1",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "METE 152",
+      "courseName": "CHEMISTRY FOR METALLURGICAL ENGINEERS",
+      "examiner": "Patrick Aggrey",
+      "venue": "NEB-FF1/NEB-FF2",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

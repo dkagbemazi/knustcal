@@ -1,0 +1,75 @@
+{
+  "program": "MSE",
+  "year": 1,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "COMMUNICATION SKILLS II",
+      "examiner": "Alhassan Yakubu",
+      "venue": "",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "MSE 154",
+      "courseName": "OPTICAL AND THERMAL BEHAVIOUR OF MATERIALS",
+      "examiner": "Nartey Martinson Addo",
+      "venue": "NEB-FF2/NEB-SF",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "METE 154",
+      "courseName": "ENVIRONMENTAL SCIENCE",
+      "examiner": "Koomson Bennetta",
+      "venue": "303/304/N2",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "MATH 152",
+      "courseName": "CALCULUS WITH ANALYSIS",
+      "examiner": "Isaac Azure",
+      "venue": "NEB-SF/NEB-FF2",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "ME 160",
+      "courseName": "ENGINEERING DRAWING",
+      "examiner": "Peter Oppong Tawiah",
+      "venue": "PB001/PB020/PB008",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "MSE 152",
+      "courseName": "KINETICS OF CHEMICAL REACTIONS",
+      "examiner": "Patrick Aggrey",
+      "venue": "NAF1/EA/A110",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

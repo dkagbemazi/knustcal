@@ -1,0 +1,97 @@
+{
+  "program": "PETE",
+  "year": 3,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "PE 352",
+      "courseName": "PETROLEUM GEOLOGY",
+      "examiner": "Borkloe Julius Kwame",
+      "venue": "RMA/304/206/RMB",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "PE 366",
+      "courseName": "HEALTH SAFETY AND ENVIRONMENT",
+      "examiner": "Adjei Stephen",
+      "venue": "NEB-SF NEB-TF",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "PE 358",
+      "courseName": "PETROLEUM PRODUCTION ENGINEERING II",
+      "examiner": "Sarkodie Kwame",
+      "venue": "NEB-SF",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "PE 360",
+      "courseName": "WELL TESTING",
+      "examiner": "Adenutsi Caspar Daniel",
+      "venue": "NEB-FF2/NEB-FF1",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "PE 362",
+      "courseName": "GEOSTATISTICS",
+      "examiner": "Mustapha Hameed",
+      "venue": "NEB-SF",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "PE 364",
+      "courseName": "OIL & GAS GEOLPHYSICS",
+      "examiner": "Quaye Jonathan Atuquaye",
+      "venue": "NEB-SF",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "PE 354",
+      "courseName": "DRILLING ENGINEERING II",
+      "examiner": "Erzuah Samuel",
+      "venue": "NEB-SF",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "PE 350",
+      "courseName": "NUMERICAL METHODS FOR PETROLEUM ENGINEERS",
+      "examiner": "Sokama-Neuyam Yen Adams",
+      "venue": "NEB-FF1/NEB-FF2",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    }
+  ]
+}
