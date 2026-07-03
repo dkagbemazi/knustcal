@@ -1,4 +1,4 @@
-import { Course, SemesterConfig } from "./types";
+import { Course, Exam, SemesterConfig } from "./types";
 import { groupConsecutive } from "./format";
 
 const DAY_OFFSETS: Record<string, number> = {
@@ -132,6 +132,61 @@ export function generateIcal(
         ...eventLines(course, `${uidBase}-block2@knustcal`, block2Start, block2Until)
       );
     }
+  }
+
+  lines.push("END:VCALENDAR");
+  return lines.join("\r\n");
+}
+
+// Two reminders per exam: 1 day before and 30 minutes before.
+function examAlarmLines(exam: Exam, summary: string): string[] {
+  const mk = (trigger: string, label: string) => [
+    "BEGIN:VALARM",
+    "ACTION:DISPLAY",
+    `DESCRIPTION:${escapeIcal(`${label}: ${summary} @ ${exam.venue || "venue TBA"}`)}`,
+    `TRIGGER:${trigger}`,
+    "END:VALARM",
+  ];
+  return [...mk("-P1D", "Exam tomorrow"), ...mk("-PT30M", "Exam in 30 min")];
+}
+
+export function generateExamIcal(
+  exams: Exam[],
+  programCode: string,
+  year: number,
+  programName: string,
+  examType: string
+): string {
+  const lines: string[] = [
+    "BEGIN:VCALENDAR",
+    "VERSION:2.0",
+    "PRODID:-//KNUSTCal//Exam Schedule//EN",
+    "CALSCALE:GREGORIAN",
+    "METHOD:PUBLISH",
+    `X-WR-CALNAME:${escapeIcal(programName)} Year ${year} ${escapeIcal(examType)} Exams`,
+  ];
+
+  for (const exam of exams) {
+    if (!exam.date || !exam.startTime || !exam.endTime) continue;
+
+    const summary = `${exam.courseCode} Exam${exam.courseName ? " – " + exam.courseName : ""}`;
+    const uid = `exam-${programCode.toLowerCase()}-${year}-${exam.courseCode.replace(/\s+/g, "").toLowerCase()}-${exam.date.replace(/-/g, "")}@knustcal`;
+
+    lines.push("BEGIN:VEVENT");
+    lines.push(`UID:${uid}`);
+    lines.push(`SUMMARY:${escapeIcal(summary)}`);
+    lines.push(`DTSTART:${formatDateTimeLocal(exam.date, exam.startTime)}`);
+    lines.push(`DTEND:${formatDateTimeLocal(exam.date, exam.endTime)}`);
+    if (exam.venue) lines.push(`LOCATION:${escapeIcal(exam.venue)}`);
+    const descParts = [
+      `Course Code: ${exam.courseCode}`,
+      exam.examiner ? `Examiner: ${exam.examiner}` : "",
+      exam.session ? `Session ${exam.session}` : "",
+      `${examType} Exam`,
+    ].filter(Boolean);
+    lines.push(`DESCRIPTION:${escapeIcal(descParts.join("\n"))}`);
+    lines.push(...examAlarmLines(exam, summary));
+    lines.push("END:VEVENT");
   }
 
   lines.push("END:VCALENDAR");

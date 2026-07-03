@@ -1,0 +1,64 @@
+{
+  "program": "AE",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "AE 482",
+      "courseName": "FARM MACHINERY DESIGN",
+      "examiner": "Aveyire Joseph",
+      "venue": "LT/RMA/RMB/VSLA",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "AE 460",
+      "courseName": "MAINTENANCE AND REPAIRS OF AGRIC. MACHINERY",
+      "examiner": "Bobobee Emmanuel Yaovi Hunnuor",
+      "venue": "A110/EA/NAF1",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "AE 458",
+      "courseName": "CROP LOSSES AND THEIR CONTROL",
+      "examiner": "Darko Joseph Ofei",
+      "venue": "NAF1/EA/A110",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "AE 452",
+      "courseName": "SOIL AND WATER ENGINEERING II",
+      "examiner": "Agyare Wilson Agyei",
+      "venue": "VSLA/LT/RMA/RMB",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "AE 464",
+      "courseName": "CROP STORAGE AND STORAGE STRUCTURES",
+      "examiner": "Bart Plange Ato",
+      "venue": "VSLA/LT/RMA/RMB",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "program": "TEL",
+  "year": 2,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "TE 254",
+      "courseName": "ELECTROMAGNETIC FIELD THEORY",
+      "examiner": "Kwame Oteng Gyasi",
+      "venue": "VSLA/303/N1/N2/304/206/RMA",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "TE 258",
+      "courseName": "MICROPROCESSORS",
+      "examiner": "Agyemang Justice Owusu",
+      "venue": "NEB-TF",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "ECON 152",
+      "courseName": "INTRODUCTORY ECONOMICS II",
+      "examiner": "Takyi Paul Owusu",
+      "venue": "206",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "TE 256",
+      "courseName": "COMMUNICATION CIRCUITS",
+      "examiner": "Abdul-Rahman Ahmed",
+      "venue": "VSLA/LT/RMA/RMB/206/303/304/N1",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "ACF 256",
+      "courseName": "FINANCIAL ACCOUNTING II",
+      "examiner": "Yeboah Edward",
+      "venue": "NEB-FF1",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "MATH 252",
+      "courseName": "CALCULUS WITH SEVERAL VARIABLES",
+      "examiner": "Wireko Fredrick Asenso",
+      "venue": "",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "FC 182",
+      "courseName": "FRENCH FOR COMMUNICATION II",
+      "examiner": "Boakye-Agyeman Candy",
+      "venue": "",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    }
+  ]
+}

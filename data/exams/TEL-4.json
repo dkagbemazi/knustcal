@@ -1,0 +1,64 @@
+{
+  "program": "TEL",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "TE 452",
+      "courseName": "TELECOMMUNICATION POLICY AND REGULATION",
+      "examiner": "Kingsford Sarkodie Obeng Kwakye",
+      "venue": "VSLA/303/LT/N1/304",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "TE 468",
+      "courseName": "MILLIMETERWAVE TECHNOLOGY",
+      "examiner": "Abdul-Rahman Ahmed",
+      "venue": "NAF1",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "TE 458",
+      "courseName": "NETWORK PLANNING AND OPTIMIZATION",
+      "examiner": "Kwasi Adu-Boahen Opare",
+      "venue": "NAF1/EA/A110/303",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "TE 454",
+      "courseName": "DIGITAL SIGNAL PROCESSING",
+      "examiner": "Kponyo Jerry John",
+      "venue": "VSLA/LT/RMA/RMB/206",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "TE 456",
+      "courseName": "SATELLITE COMMUNICATION AND NAVIGATION SYSTEMS",
+      "examiner": "Gadze James Dzisi",
+      "venue": "NEB-TF",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    }
+  ]
+}

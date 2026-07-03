@@ -1,0 +1,53 @@
+{
+  "program": "GME",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "GE 472",
+      "courseName": "LAND LAW AND REGISTRATION",
+      "examiner": "Arko-Adjei Anthony",
+      "venue": "VSLA/303/LT",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "GE 464",
+      "courseName": "DATABASE SYSTEMS",
+      "examiner": "Ayer John Wise Divine",
+      "venue": "N1/303/VSLA",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "GE 476",
+      "courseName": "PROFESSIONAL STUDIES AND DEVELOPMENT",
+      "examiner": "Akrofi Emmanuel Offei",
+      "venue": "NAF1/EA/VCR",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "GE 474",
+      "courseName": "PRINCIPLES OF VALUATION OF LAND AND BUILDING",
+      "examiner": "Ayitey Jonathan",
+      "venue": "NAF1/EA/VCR",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    }
+  ]
+}

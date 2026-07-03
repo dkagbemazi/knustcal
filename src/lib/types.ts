@@ -18,6 +18,27 @@ export interface Schedule {
   courses: Course[];
 }
 
+export interface Exam {
+  courseCode: string;
+  courseName: string;
+  examiner: string;
+  venue: string;
+  date: string; // YYYY-MM-DD
+  day: string;
+  startTime: string;
+  endTime: string;
+  session: number | null;
+}
+
+export interface ExamSchedule {
+  program: string;
+  year: number;
+  examType: string;
+  semester: string;
+  lastUpdated: string;
+  exams: Exam[];
+}
+
 export interface Program {
   code: string;
   name: string;

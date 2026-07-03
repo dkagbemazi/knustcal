@@ -1,0 +1,75 @@
+{
+  "program": "MARI",
+  "year": 3,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "MME 356",
+      "courseName": "STRENGTH OF MARINE MATERIALS II",
+      "examiner": "Adam Faisal Wahib",
+      "venue": "PB020",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "ME 366",
+      "courseName": "HEAT TRANSFER",
+      "examiner": "Forson Francis Kofi",
+      "venue": "PB020",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "MME 392",
+      "courseName": "MARINE INDUSTRIAL ENGINEERING AND ERGONOMICS",
+      "examiner": "Mensah Lena Dzifa",
+      "venue": "N2/RMB",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "ME 362",
+      "courseName": "VIBRATIONS I",
+      "examiner": "Adam Faisal Wahib",
+      "venue": "PB001",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "ME 352",
+      "courseName": "FLUID DYNAMICS II",
+      "examiner": "Tay Godwin Fabiola Kwaku",
+      "venue": "PB208/PB212",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "MME 386",
+      "courseName": "MARINE ELECTRICAL TECHNOLOGY AND ELECTRICAL MEASUREMENTS",
+      "examiner": "Frimpong Emmanuel Asuming",
+      "venue": "PB001",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

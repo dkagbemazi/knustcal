@@ -7,14 +7,18 @@ export default function ExportSheet({
   program,
   year,
   onClose,
+  kind = "classes",
 }: {
   program: string;
   year: number;
   onClose: () => void;
+  kind?: "classes" | "exams";
 }) {
   const [toast, setToast] = useState<string | null>(null);
 
-  const path = `/api/calendar/${program.toLowerCase()}/${year}`;
+  const isExams = kind === "exams";
+  const apiBase = isExams ? "exams" : "calendar";
+  const path = `/api/${apiBase}/${program.toLowerCase()}/${year}`;
   const fullUrl =
     typeof window !== "undefined" ? `${window.location.origin}${path}` : path;
   const subscribeUrl = fullUrl.replace(/^https?:\/\//, "webcal://");
@@ -52,7 +56,7 @@ export default function ExportSheet({
   };
 
   const openOutlook = () => {
-    const url = `https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(fullUrl)}&name=${encodeURIComponent(`KNUSTCal ${program.toUpperCase()} Y${year}`)}`;
+    const url = `https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(fullUrl)}&name=${encodeURIComponent(`KNUSTCal ${program.toUpperCase()} Y${year}${isExams ? " Exams" : ""}`)}`;
     window.open(url, "_blank", "noopener,noreferrer");
     showToast("Opening Outlook");
   };
@@ -72,10 +76,13 @@ export default function ExportSheet({
             }}
           >
             <div>
-              <div className="sheet-title">Add to your calendar</div>
+              <div className="sheet-title">
+                {isExams ? "Add exams to your calendar" : "Add to your calendar"}
+              </div>
               <div className="sheet-sub">
-                Subscribe once — events update automatically when the timetable is
-                revised.
+                {isExams
+                  ? "Every paper as a timed event with 1-day and 30-minute reminders."
+                  : "Subscribe once — events update automatically when the timetable is revised."}
               </div>
             </div>
             <button className="icon-btn" onClick={onClose} aria-label="Close">
@@ -233,10 +240,22 @@ export default function ExportSheet({
                 lineHeight: 1.4,
               }}
             >
-              <strong style={{ color: "var(--fg)", fontWeight: 500 }}>
-                Coming soon:
-              </strong>{" "}
-              exam timetables in the same feed — no separate sign-up.
+              {isExams ? (
+                <>
+                  <strong style={{ color: "var(--fg)", fontWeight: 500 }}>
+                    Heads up:
+                  </strong>{" "}
+                  exam dates and venues can change — always confirm with your
+                  department before each paper.
+                </>
+              ) : (
+                <>
+                  <strong style={{ color: "var(--fg)", fontWeight: 500 }}>
+                    Tip:
+                  </strong>{" "}
+                  add your exams too — tap the Exams tab, then Add to calendar.
+                </>
+              )}
             </div>
           </div>
         </div>

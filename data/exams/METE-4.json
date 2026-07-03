@@ -1,0 +1,53 @@
+{
+  "program": "METE",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "MSE 458",
+      "courseName": "PROCESS DYNANICS AND CONTROL",
+      "examiner": "Adjaottor Albert Amatey",
+      "venue": "EA/A110",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "METE 452",
+      "courseName": "ELECTROMETALLURGY",
+      "examiner": "Agbe Henry",
+      "venue": "RMB/206/304",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "MSE 456",
+      "courseName": "MATERIALS QUALITY CONTROL, ASSURRANCE AND SELECTION",
+      "examiner": "Arthur Emmanuel Kwesi",
+      "venue": "A110/VCR",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "METE 454",
+      "courseName": "METALLURGICAL WASTE MANAGEMENT",
+      "examiner": "Koomson Bennetta",
+      "venue": "PB201/PB208",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

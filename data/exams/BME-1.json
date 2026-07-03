@@ -1,0 +1,75 @@
+{
+  "program": "BME",
+  "year": 1,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "COMMUNICATION SKILLS II",
+      "examiner": "Yeboah Philomena Ama Okyeso",
+      "venue": "",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "BME 166",
+      "courseName": "BIOCHEMISTRY",
+      "examiner": "Charles Apprey",
+      "venue": "PB214/PB201/PB208/NEB-FF2",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "MATH 152",
+      "courseName": "CALCULUS WITH ANALYSIS",
+      "examiner": "Asamoah Joshua Kiddy Kwasi",
+      "venue": "Computer Based",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "PHY 154",
+      "courseName": "PROPERTIES OF MATTER",
+      "examiner": "Reginald Mensah Noye",
+      "venue": "NAF1/EA/A110/VCR/303",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "COE 152",
+      "courseName": "BASIC ELECTRONICS",
+      "examiner": "Addo Daniel Akwei",
+      "venue": "NEB-SF/NEB-FF1",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "ME 166",
+      "courseName": "APPLIED THERMODYNAMICS",
+      "examiner": "Amoabeng Kofi Owura",
+      "venue": "VSLA/LT/RMA/RMB/206",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    }
+  ]
+}

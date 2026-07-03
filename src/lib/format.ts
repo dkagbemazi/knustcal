@@ -12,6 +12,34 @@ export function fmtTimeRange(start: string, end: string): string {
   return `${fmtTime(start)} – ${fmtTime(end)}`;
 }
 
+const MONTHS = [
+  "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+  "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+];
+const WEEKDAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+// "2026-07-06" -> { weekday: "Mon", day: 6, month: "Jul", label: "Mon, 6 Jul" }
+export function fmtExamDate(dateStr: string): {
+  weekday: string;
+  day: number;
+  month: string;
+  label: string;
+} {
+  const [y, m, d] = dateStr.split("-").map(Number);
+  const dt = new Date(y, m - 1, d);
+  const weekday = WEEKDAYS[dt.getDay()];
+  const month = MONTHS[m - 1];
+  return { weekday, day: d, month, label: `${weekday}, ${d} ${month}` };
+}
+
+// Days from today until an exam date (0 = today, 1 = tomorrow, negative = past).
+export function daysUntil(dateStr: string, now: Date = new Date()): number {
+  const [y, m, d] = dateStr.split("-").map(Number);
+  const target = new Date(y, m - 1, d).getTime();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+  return Math.round((target - today) / 86400000);
+}
+
 export function toMinutes(hhmm: string): number {
   const [h, m] = hhmm.split(":").map(Number);
   return h * 60 + m;

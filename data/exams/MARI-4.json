@@ -1,0 +1,53 @@
+{
+  "program": "MARI",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "MME 492",
+      "courseName": "SHIP OPERATION, REGULATION AND MANAGEMENT",
+      "examiner": "Sackey Michael Nii",
+      "venue": "VCR",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "MME 494",
+      "courseName": "MARINE MAINTENANCE ENGINEERING",
+      "examiner": "Peter Oppong Tawiah",
+      "venue": "VCR",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "MME 462",
+      "courseName": "MARINE CONTROL ENGINEERING AND AUTOMATION",
+      "examiner": "Adjei Eunice Akyereko",
+      "venue": "VCR",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "MME 486",
+      "courseName": "SHIP SAFETY, ENVIRONMENTAL PROTECTION AND SAFE WATCH KEEPING",
+      "examiner": "Larkai Francis Laako",
+      "venue": "EA",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    }
+  ]
+}

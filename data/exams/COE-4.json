@@ -1,0 +1,64 @@
+{
+  "program": "COE",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "COE 486",
+      "courseName": "VLSI CIRCUIT DESIGN",
+      "examiner": "Agbemenu Andrew Selasi",
+      "venue": "RMB",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "COE 458",
+      "courseName": "ROBOTICS AND COMPUTER VISION",
+      "examiner": "Klogo Griffith Selorm",
+      "venue": "NEB-FF1",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "COE 456",
+      "courseName": "SECURE NETWORK SYSTEMS",
+      "examiner": "Tchao Eric Tutu",
+      "venue": "N1/N2/RMA/206",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "COE 480",
+      "courseName": "FAULT DIAGNOSIS AND FAILURE TOLERANCE",
+      "examiner": "Agbemenu Andrew Selasi",
+      "venue": "RMA",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "COE 472",
+      "courseName": "DIGITAL SIGNAL PROCESSING",
+      "examiner": "Akowuah Emmanuel Kofi",
+      "venue": "Computer Based",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    }
+  ]
+}

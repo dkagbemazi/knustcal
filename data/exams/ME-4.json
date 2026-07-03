@@ -1,0 +1,86 @@
+{
+  "program": "ME",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "ME 478",
+      "courseName": "PRODUCTION ENGINEERING II",
+      "examiner": "Obeng George Yaw",
+      "venue": "NEB-FF1",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "ME 482",
+      "courseName": "MECHANICAL ENGINEERING MATERIALS III",
+      "examiner": "Sackey Samuel Mensah",
+      "venue": "PB208/PB008",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "ME 494",
+      "courseName": "MAINTENANCE ENGINEERING",
+      "examiner": "Peter Oppong Tawiah",
+      "venue": "VSLA/303/LT/N1/N2",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "ME 472",
+      "courseName": "MACHINE SHOP AND FACTORY DESIGN",
+      "examiner": "Obeng George Yaw",
+      "venue": "PB008/PB208",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "ME 452",
+      "courseName": "FLUID MACHINERY",
+      "examiner": "Opoku Richard",
+      "venue": "NEB-FF1/NEB-FF2",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "ME 468",
+      "courseName": "INTERNAL COMBUSTION ENGINES",
+      "examiner": "Forson Francis Kofi",
+      "venue": "NAF1",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "",
+      "courseName": "INSTRUMENTATION",
+      "examiner": "Adam Faisal Wahib",
+      "venue": "PB201/PB214/PB208/PB212",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    }
+  ]
+}

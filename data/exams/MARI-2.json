@@ -1,0 +1,86 @@
+{
+  "program": "MARI",
+  "year": 2,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "MME 292",
+      "courseName": "SEAMANSHIP",
+      "examiner": "Larkai Francis Laako",
+      "venue": "304/206",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "ME 252",
+      "courseName": "FLUID DYNAMICS I",
+      "examiner": "Fiagbe Yesuenyeagbe Atsu Kwabla",
+      "venue": "N1/206",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "MME 264",
+      "courseName": "MARINE MECHANISMS, SYSTHESIS AND ANALYSIS",
+      "examiner": "Ampofo Joshua",
+      "venue": "PB020",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "SES 172",
+      "courseName": "AQUATIC STROKES DEVELOPMENT AND REFINEMENT",
+      "examiner": "Afrifa Daniel",
+      "venue": "PB020",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "MME 274",
+      "courseName": "MARINE ENGINEERING DESIGN PROJECT II",
+      "examiner": "Andoh Prince Yaw",
+      "venue": "",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "ME 270",
+      "courseName": "MANUFACTURING TECHNOLOGY",
+      "examiner": "Boahen Samuel",
+      "venue": "PB020",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "MATH 252",
+      "courseName": "CALCULUS WITH SEVERAL VARIABLES",
+      "examiner": "Boateng Maxwell Akwasi",
+      "venue": "NAF1",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    }
+  ]
+}

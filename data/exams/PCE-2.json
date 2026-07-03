@@ -1,0 +1,64 @@
+{
+  "program": "PCE",
+  "year": 2,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "CHE 258",
+      "courseName": "DRAWING FOR ENGINEERS",
+      "examiner": "Darkwah Lawrence",
+      "venue": "NAF1/EA",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "CHE 252",
+      "courseName": "CHEMICAL PROCESS CALCULATIONS II",
+      "examiner": "Ohemeng-Boahen Godfred",
+      "venue": "NEB-FF2/NEB-FF1",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "CHE 256",
+      "courseName": "HEAT TRANSPORT PROCESSES",
+      "examiner": "Ohemeng-Boahen Godfred",
+      "venue": "VSLA/304",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "MATH 252",
+      "courseName": "CALCULUS OF SEVERAL VARIABLES",
+      "examiner": "Eghan Rhydal Esi",
+      "venue": "",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "CHE 254",
+      "courseName": "CHEMICAL ENGINEERING THERMODYNAMICS II",
+      "examiner": "Eunice Sefakor Aku Dogbe",
+      "venue": "304/N1/N2",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    }
+  ]
+}

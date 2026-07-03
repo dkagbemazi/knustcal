@@ -1,0 +1,86 @@
+{
+  "program": "EE",
+  "year": 2,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "TE 262",
+      "courseName": "ELECTROMAGNETIC FIELDS",
+      "examiner": "Kwame Oteng Gyasi",
+      "venue": "PB001/PB014/PB020/PB201/PB214/PB008/PB208/NEB-FF2/NEB-FF1",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "EE 258",
+      "courseName": "POWER SUPPLY ELECTRONICS",
+      "examiner": "Effah Francis Boafo",
+      "venue": "PB001/PB014/PB020/PB201/PB214/PB008/PB212/NEB-FF2/NEB-FF1",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "EE 272",
+      "courseName": "DIGITAL SYSTEMS",
+      "examiner": "Opoku Daniel",
+      "venue": "PB001/PB014/PB020/PB201/PB214/PB008/PB208/PB212/NEB-FF1",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "ECON 152",
+      "courseName": "INTRODUCTORY ECONOMICS II",
+      "examiner": "Takyi Paul Owusu",
+      "venue": "PB001/PB014/PB020/PB201",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "MATH 252",
+      "courseName": "CALCULUS WITH SEVERAL VARIABLES",
+      "examiner": "Emmanuel Mensah",
+      "venue": "PB001/PB020/PB014/PB201/PB214/PB008/PB208/PB212/NEB-FF1",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "EE 262",
+      "courseName": "AC MACHINES",
+      "examiner": "Asigri Peter",
+      "venue": "PB001/PB020/PB014/PB201/PB214/PB008/PB208/PB212/NEB-FF1",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "FC 182",
+      "courseName": "FRENCH FOR COMMUNICATION II",
+      "examiner": "Alexander Ocloo",
+      "venue": "PB001/PB020/PB014/PB008/PB212",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    }
+  ]
+}

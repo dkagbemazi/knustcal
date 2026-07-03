@@ -1,0 +1,75 @@
+{
+  "program": "EE",
+  "year": 1,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "COMMUNICATION SKILLS II",
+      "examiner": "Yeboah Philomena Ama Okyeso",
+      "venue": "Computer Based",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "BASIC ELECTRONICS",
+      "examiner": "Yaw Opoku Mensah Sekyere",
+      "venue": "PB001/PB014/PB020/PB201/PB214/PB208/PB008/NEB-FF2",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "EE 158",
+      "courseName": "INTRO TO PYTHON & COMPUTER NETWORKING",
+      "examiner": "Charles Mawutor Adrah",
+      "venue": "NEB-TF/NEB-SF",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "",
+      "courseName": "ELECTRICAL ENG. DRAWING",
+      "examiner": "Kwegyir Daniel",
+      "venue": "NEB-TF/NEB-SF",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "MATH 152",
+      "courseName": "CALCULUS WITH ANALYSIS",
+      "examiner": "Ayekple Yao Elikem",
+      "venue": "PB001/PB014/PB020/PB201/PB214/PB008/PB208/PB212/NEB-FF2",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "",
+      "courseName": "CIRCUIT THEORY",
+      "examiner": "Twumasi Elvis",
+      "venue": "PB001/PB020/PB014/PB201/PB214/PB008/PB208/PB212/NEB-FF2",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

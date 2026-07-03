@@ -1,0 +1,108 @@
+{
+  "program": "CHE",
+  "year": 3,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "CHE 350",
+      "courseName": "MATERIALS SCIENCE",
+      "examiner": "Patrick Boakye",
+      "venue": "PB020/PB008/PB208/PB212",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "CHE 362",
+      "courseName": "SILICATE TECHNOLOGY II",
+      "examiner": "Momade Zsuzsanna Gál",
+      "venue": "PB212",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "CHE 354",
+      "courseName": "SIMULTANEOUS HEAT/MASS TRANSFER",
+      "examiner": "Dogbe Eunice Sefakor Aku",
+      "venue": "EA/A110/VCR/NEB-FF2",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "CHE 352",
+      "courseName": "CHEMICAL REACTION ENGINEERING",
+      "examiner": "Bonsu Jude Kwaku",
+      "venue": "N1/303/304/VSLA",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "CHE 368",
+      "courseName": "FOOD PROCESSING TECHNOLOGY",
+      "examiner": "Anang Daniel Adjah",
+      "venue": "303/LT",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "ECON 152",
+      "courseName": "INTRODUCTORY ECONOMICS II",
+      "examiner": "Takyi Paul Owusu",
+      "venue": "NEB-FF2/NEB-FF1",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "CHE 358",
+      "courseName": "NUMERICAL METHODS FOR CHEMICAL ENGINEERS",
+      "examiner": "Mensah Mary",
+      "venue": "VCR/EA/A110/NAF1",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "CHE 364",
+      "courseName": "PACKAGING TECHNOLOGY",
+      "examiner": "Baah-Ennumh Emmanuel Kwaku",
+      "venue": "PB014/PB212",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "FC 182",
+      "courseName": "FRENCH FOR COMMUNICATION II",
+      "examiner": "Alexander Ocloo",
+      "venue": "303/N1",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    }
+  ]
+}

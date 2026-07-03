@@ -1,0 +1,42 @@
+{
+  "program": "BME",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "BME 462",
+      "courseName": "BIOMECHANICS II",
+      "examiner": "Odame Prince",
+      "venue": "NAF1/A110/VCR",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "BME 454",
+      "courseName": "MEDICAL DEVICE REGULATION",
+      "examiner": "Acquah Isaac",
+      "venue": "NEB-FF1/NEB-FF2",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "COE 472",
+      "courseName": "DIGITAL SIGNAL PROCESSING",
+      "examiner": "Adjei Prince Ebenezer",
+      "venue": "NAF1/EA/VCR",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    }
+  ]
+}

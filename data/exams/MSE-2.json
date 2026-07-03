@@ -1,0 +1,64 @@
+{
+  "program": "MSE",
+  "year": 2,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "MSE 262",
+      "courseName": "STRESS AND STRAIN ANALYSIS OF RIGID BODIES",
+      "examiner": "Mensah-Darkwa Kwadwo",
+      "venue": "N1/LT/RMB/N2",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "MSE 260",
+      "courseName": "PHASE TRANSFORMATIONS",
+      "examiner": "Gikunoo Emmanuel",
+      "venue": "NEB-SF",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "MSE 256",
+      "courseName": "INTRODUCTION TO POLYMERIC MATERIALS",
+      "examiner": "Asare Eric Kwame Anokye",
+      "venue": "PB008/PB212/PB208",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "MSE 252",
+      "courseName": "HEAT AND MASS TRANSPORT",
+      "examiner": "Agyemang Frank Ofori",
+      "venue": "NEB-FF1/NEB-FF2",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "MATH 252",
+      "courseName": "CALCULUS WITH SEVERAL VARIABLES",
+      "examiner": "Asamoah Joshua Kiddy Kwasi",
+      "venue": "",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    }
+  ]
+}

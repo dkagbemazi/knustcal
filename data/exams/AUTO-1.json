@@ -1,0 +1,75 @@
+{
+  "program": "AUTO",
+  "year": 1,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "COMMUNICATION SKILLS II",
+      "examiner": "Sarfo-Adu Kwasi",
+      "venue": "",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "BASIC ELECTRONICS",
+      "examiner": "Kwegyir Daniel",
+      "venue": "PB001/PB014/PB208",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "ME 164",
+      "courseName": "STATICS OF SOLID MECHANICS",
+      "examiner": "Oppong David Kofi",
+      "venue": "303/LT/VSLA",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "MATH 152",
+      "courseName": "CALCULUS WITH ANALYSIS",
+      "examiner": "Lawton Adu-Ansah",
+      "venue": "RMB/RMA/206/N2",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "ME 160",
+      "courseName": "ENGINEERING DRAWING",
+      "examiner": "Sekyere Charles Kofi Kafui",
+      "venue": "NEB-TF",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "AME 156",
+      "courseName": "BASIC THERMODYNAMICS",
+      "examiner": "Samuel Boahen",
+      "venue": "PB020/PB014/PB008",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

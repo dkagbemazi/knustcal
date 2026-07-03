@@ -1,0 +1,53 @@
+{
+  "program": "IND",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "IE 458",
+      "courseName": "HUMAN FACTORS AND ERGONOMICS",
+      "examiner": "Sackey Samuel Mensah",
+      "venue": "N1/N2/303",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "IE 452",
+      "courseName": "AUTOMATION AND PRODUCTION SYSTEM",
+      "examiner": "Sackey Samuel Mensah",
+      "venue": "RMB/206/304",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "ME 494",
+      "courseName": "MAINTENANCE ENGINEERING",
+      "examiner": "Peter Oppong Tawiah",
+      "venue": "PB201/PB214",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "IE 454",
+      "courseName": "PRODUCTION PLANNING AND CONTROL",
+      "examiner": "Dzebre Denis Edem Kwame",
+      "venue": "PB014/PB008",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    }
+  ]
+}

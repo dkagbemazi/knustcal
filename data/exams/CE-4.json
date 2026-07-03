@@ -1,0 +1,97 @@
+{
+  "program": "CE",
+  "year": 4,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "CE 462",
+      "courseName": "CONSTRUCTION MANAGEMENT",
+      "examiner": "Obeng Daniel Atuah",
+      "venue": "NEB-TF/NEB-SF/NEB-FF2/NEB-FF1",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "CE 452",
+      "courseName": "COMPUTER APPLICATIONS IN CIVIL ENGINEERING",
+      "examiner": "Ayeh Felix Jojo Fianko",
+      "venue": "PB001/PB014/PB020/PB201/PB214/PB212/PB208",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "CE 458",
+      "courseName": "WATER RESOURCES ENGINEERING II",
+      "examiner": "Anornu Geophrey Kwame",
+      "venue": "NAF1/EA/A110",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "CE 464",
+      "courseName": "ENVIRONMENTAL QUALITY ENGINEERING II",
+      "examiner": "Appiah-Effah Eugene",
+      "venue": "PB214/PB001/PB014",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    },
+    {
+      "courseCode": "CE 480",
+      "courseName": "FINITE ELEMENT ANALYSIS",
+      "examiner": "Jones Owusu Twumasi",
+      "venue": "RMA",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "CE 456",
+      "courseName": "STRUCTURAL DYNAMICS",
+      "examiner": "Mark Adom-Asamoah",
+      "venue": "PB201/PB214/PB212",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "CE 468",
+      "courseName": "TRANSPORTATION ENGINEERING",
+      "examiner": "Tuffour Yaw Adubofour",
+      "venue": "VSLA/LT/RMA/RMB/206/303",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "11:45",
+      "endTime": "12:45",
+      "session": 3
+    },
+    {
+      "courseCode": "CE 476",
+      "courseName": "SYSTEM ENGINEERING II",
+      "examiner": "Osei Jack Banahene",
+      "venue": "NAF1/EA/A110/VCR",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "program": "GEOL",
+  "year": 2,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "GED 252",
+      "courseName": "STRATIGRAPHY",
+      "examiner": "Amedjoe Godfrey Chiri",
+      "venue": "VSLA/303/LT/RMA/RMB/304",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "GED 262",
+      "courseName": "INTRODUCTION TO SOIL MECHANICS",
+      "examiner": "Amenuvor Andrew Cudzo",
+      "venue": "",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "CE 256",
+      "courseName": "FLUID MECHANICS",
+      "examiner": "Anornu Geophrey Kwame",
+      "venue": "VSLA/303/LT/N1/N2/RMB",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "GED 254",
+      "courseName": "ROCK ENGINEERING",
+      "examiner": "Gidigasu Solomon Senyo Robert",
+      "venue": "NEB-SF/NEB-FF1/NEB-FF2",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "13:30",
+      "endTime": "14:30",
+      "session": 4
+    },
+    {
+      "courseCode": "GED 258",
+      "courseName": "OPTICAL MINERALOGY",
+      "examiner": "Wilson Matthew Coffie",
+      "venue": "VSLA/LT/RMA/RMB/206/303",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "MATH 252",
+      "courseName": "ANALYSIS IV",
+      "examiner": "Wireko Fredrick Asenso",
+      "venue": "",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "GE 282",
+      "courseName": "LARGE SCALE SURVEYING",
+      "examiner": "Dadzie Isaac",
+      "venue": "VSLA/LT/RMA/RMB/206/303",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "17:00",
+      "endTime": "18:00",
+      "session": 6
+    }
+  ]
+}

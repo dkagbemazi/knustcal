@@ -1,0 +1,97 @@
+{
+  "program": "GEOL",
+  "year": 1,
+  "examType": "Mid-Semester",
+  "semester": "2025/2026 Semester 2",
+  "lastUpdated": "2026-07-03",
+  "exams": [
+    {
+      "courseCode": "ENGL 158",
+      "courseName": "COMMUNICATION SKILLS II",
+      "examiner": "Yeboah Philomena Ama Okyeso",
+      "venue": "",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "GED 164",
+      "courseName": "COMPUTER APPLICATIONS",
+      "examiner": "Albert Kwame Kwaw",
+      "venue": "VSLA/N2/304/RMA/N1",
+      "date": "2026-07-06",
+      "day": "Monday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "EE 152",
+      "courseName": "BASIC ELECTRONICS",
+      "examiner": "Kwegyir Daniel",
+      "venue": "NEB-TF",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "CE 156",
+      "courseName": "ELEMENTARY FLUIDS MECHANICS",
+      "examiner": "Gyamfi Charles",
+      "venue": "PB001/PB014/PB020/PB008",
+      "date": "2026-07-07",
+      "day": "Tuesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "ECON 152",
+      "courseName": "INTRODUCTORY ECONOMICS II",
+      "examiner": "Beatrice Sarpong-Danquah",
+      "venue": "PB208",
+      "date": "2026-07-08",
+      "day": "Wednesday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    },
+    {
+      "courseCode": "MATH 152",
+      "courseName": "CALCULUS WITH SEVERAL VARIABLES",
+      "examiner": "Kwabi Prince Amponsah",
+      "venue": "VCR/EA/A110/NAF1",
+      "date": "2026-07-09",
+      "day": "Thursday",
+      "startTime": "10:00",
+      "endTime": "11:00",
+      "session": 2
+    },
+    {
+      "courseCode": "CSM 158",
+      "courseName": "PRINCIPLES OF ACCOUNTING II",
+      "examiner": "John Bosco Dramani",
+      "venue": "PB212",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "08:15",
+      "endTime": "09:15",
+      "session": 1
+    },
+    {
+      "courseCode": "FC 182",
+      "courseName": "FRENCH FOR COMMUNICATION II",
+      "examiner": "Boakye-Agyeman Candy",
+      "venue": "NAF1/EA/VCR",
+      "date": "2026-07-10",
+      "day": "Friday",
+      "startTime": "15:15",
+      "endTime": "16:15",
+      "session": 5
+    }
+  ]
+}
