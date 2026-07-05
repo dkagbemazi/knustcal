@@ -61,6 +61,27 @@ def clean(text):
     return re.sub(r"\s+", " ", str(text)).strip()
 
 
+def clean_venue(text):
+    """Normalize a venue cell and drop duplicated room tokens.
+
+    PDF cells sometimes wrap and repeat rooms, e.g. 'NEB-SF/NEB-TF NEB-SF'.
+    Splits on '/', then drops any word that already appeared as a room
+    token — while preserving multi-word venues like 'Computer Based'.
+    """
+    text = clean(text)
+    if not text:
+        return ""
+    seen = set()
+    parts_out = []
+    for part in text.split("/"):
+        words = [w for w in part.split() if w.upper() not in seen]
+        for w in words:
+            seen.add(w.upper())
+        if words:
+            parts_out.append(" ".join(words))
+    return "/".join(parts_out)
+
+
 def parse_date(day_text):
     """'Monday, 6 July 2026' -> ('2026-07-06', 'Monday')."""
     day_text = clean(day_text)
@@ -148,7 +169,7 @@ def parse_table(table, data):
         course_code = clean(row[0])
         course_name = clean(row[1]) if len(row) > 1 else ""
         examiner = clean(row[2]) if len(row) > 2 else ""
-        venue = clean(row[5]) if len(row) > 5 else ""
+        venue = clean_venue(row[5]) if len(row) > 5 else ""
 
         data[(code, year)].append(
             {

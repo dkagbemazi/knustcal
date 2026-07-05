@@ -3,7 +3,7 @@
   "year": 1,
   "examType": "Mid-Semester",
   "semester": "2025/2026 Semester 2",
-  "lastUpdated": "2026-07-03",
+  "lastUpdated": "2026-07-05",
   "exams": [
     {
       "courseCode": "ENGL 158",
@@ -31,7 +31,7 @@
       "courseCode": "EE 156",
       "courseName": "ELECTRICAL ENG. DRAWING",
       "examiner": "Kwegyir Daniel",
-      "venue": "NEB-SF/NEB-TF NEB-SF",
+      "venue": "NEB-SF/NEB-TF",
       "date": "2026-07-08",
       "day": "Wednesday",
       "startTime": "17:00",
