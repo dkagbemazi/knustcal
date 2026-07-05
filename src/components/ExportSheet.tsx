@@ -200,9 +200,22 @@ export default function ExportSheet({
               <div className="step">
                 <div className="step-num mono">3</div>
                 <div className="step-body">
-                  Done. Reminders fire from your phone natively.
+                  Apple Calendar &amp; Outlook: reminders work out of the box.
                   <small>
-                    Each event carries the venue, lecturer and course code.
+                    Every event ships with 1-day and 30-minute alerts built in.
+                  </small>
+                </div>
+              </div>
+              <div className="step">
+                <div className="step-num mono">4</div>
+                <div className="step-body">
+                  Google Calendar: turn on notifications once.
+                  <small>
+                    Google ignores built-in reminders on subscribed calendars.
+                    On calendar.google.com open Settings → click this calendar
+                    under &quot;Settings for other calendars&quot; → Event
+                    notifications → add &quot;30 minutes&quot; and &quot;1
+                    day&quot;. Notifications then fire for every event.
                   </small>
                 </div>
               </div>
