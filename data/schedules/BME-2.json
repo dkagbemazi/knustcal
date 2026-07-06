@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "R.E. Eghan",
       "venue": "PB014",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "R.E. Eghan",
       "venue": "PB014",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "COE 272",
-      "courseName": "",
+      "courseName": "Digital Systems Design I",
       "lecturer": "H. Nunoo-Mensah",
       "venue": "N2",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "COE 272",
-      "courseName": "",
+      "courseName": "Digital Systems Design I",
       "lecturer": "H. Nunoo-Mensah",
       "venue": "N2",
       "day": "Monday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "COE 272",
-      "courseName": "",
+      "courseName": "Digital Systems Design I",
       "lecturer": "H. Nunoo-Mensah",
       "venue": "304",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "BME 286",
-      "courseName": "",
+      "courseName": "Anatomy and Physiology for Engineers II",
       "lecturer": "D. A. Y. Agyapong",
       "venue": "206",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "BME 286",
-      "courseName": "",
+      "courseName": "Anatomy and Physiology for Engineers II",
       "lecturer": "D. A. Y. Agyapong",
       "venue": "206",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "COE 288",
-      "courseName": "",
+      "courseName": "Circuit Theory",
       "lecturer": "B. Yeboah- Akowuah",
       "venue": "NEB-GF",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "COE 288",
-      "courseName": "",
+      "courseName": "Circuit Theory",
       "lecturer": "B. Yeboah- Akowuah",
       "venue": "NEB-GF",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "COE 254",
-      "courseName": "",
+      "courseName": "Object-oriented Programming",
       "lecturer": "T-S.M.A Adjaido",
       "venue": "N1",
       "day": "Tuesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "COE 254",
-      "courseName": "",
+      "courseName": "Object-oriented Programming",
       "lecturer": "T-S.M.A Adjaido",
       "venue": "N1",
       "day": "Tuesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "COE 254",
-      "courseName": "",
+      "courseName": "Object-oriented Programming",
       "lecturer": "T-S.M.A Adjaido",
       "venue": "LAB",
       "day": "Thursday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "BME 286",
-      "courseName": "",
+      "courseName": "Anatomy and Physiology for Engineers II",
       "lecturer": "D. A. Y. Agyapong",
       "venue": "304",
       "day": "Friday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "BME 286",
-      "courseName": "",
+      "courseName": "Anatomy and Physiology for Engineers II",
       "lecturer": "D. A. Y. Agyapong",
       "venue": "304",
       "day": "Friday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "A. Yegblemenawo",
       "venue": "ENG AUDIT",
       "day": "Friday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "A. Yegblemenawo",
       "venue": "ENG AUDIT",
       "day": "Friday",

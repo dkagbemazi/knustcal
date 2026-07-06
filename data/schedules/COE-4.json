@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "COE 486",
-      "courseName": "",
+      "courseName": "VLSI Circuit Design",
       "lecturer": "A. S. Agbemenu",
       "venue": "ECR",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "COE 486",
-      "courseName": "",
+      "courseName": "VLSI Circuit Design",
       "lecturer": "A. S. Agbemenu",
       "venue": "ECR",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "COE 486",
-      "courseName": "",
+      "courseName": "VLSI Circuit Design",
       "lecturer": "A. S. Agbemenu",
       "venue": "NEB-FF2",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "COE 456",
-      "courseName": "",
+      "courseName": "Secure Network Systems",
       "lecturer": "E.T. Tchao/N. K. Akrasi-Mensah",
       "venue": "PRACTICALS",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "COE 456",
-      "courseName": "",
+      "courseName": "Secure Network Systems",
       "lecturer": "E.T. Tchao/N. K. Akrasi-Mensah",
       "venue": "PRACTICALS",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "COE 472",
-      "courseName": "",
+      "courseName": "Digital Signal Processing",
       "lecturer": "E. K. Akowuah",
       "venue": "NEB-SF",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "COE 472",
-      "courseName": "",
+      "courseName": "Digital Signal Processing",
       "lecturer": "E. K. Akowuah",
       "venue": "NEB-SF",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "COE 458",
-      "courseName": "",
+      "courseName": "Robotics and Computer Vision",
       "lecturer": "G. S. Klogo",
       "venue": "PRACTICALS",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "COE 458",
-      "courseName": "",
+      "courseName": "Robotics and Computer Vision",
       "lecturer": "G. S. Klogo",
       "venue": "PRACTICALS",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "COE 458",
-      "courseName": "",
+      "courseName": "Robotics and Computer Vision",
       "lecturer": "G. S. Klogo",
       "venue": "PB020",
       "day": "Tuesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "COE 458",
-      "courseName": "",
+      "courseName": "Robotics and Computer Vision",
       "lecturer": "G. S. Klogo",
       "venue": "PB020",
       "day": "Tuesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "COE 456",
-      "courseName": "",
+      "courseName": "Secure Network Systems",
       "lecturer": "E.T. Tchao/N. K. Akrasi-Mensah",
       "venue": "PB012",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "COE 456",
-      "courseName": "",
+      "courseName": "Secure Network Systems",
       "lecturer": "E.T. Tchao/N. K. Akrasi-Mensah",
       "venue": "PB012",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "COE 480",
-      "courseName": "",
+      "courseName": "Fault Diagnosis and Failure Tolerance",
       "lecturer": "A. S. Agbemenu",
       "venue": "304",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "COE 480",
-      "courseName": "",
+      "courseName": "Fault Diagnosis and Failure Tolerance",
       "lecturer": "A. S. Agbemenu",
       "venue": "304",
       "day": "Wednesday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "COE 480",
-      "courseName": "",
+      "courseName": "Fault Diagnosis and Failure Tolerance",
       "lecturer": "A. S. Agbemenu",
       "venue": "304",
       "day": "Wednesday",
@@ -233,7 +233,7 @@
     },
     {
       "courseCode": "COE 472",
-      "courseName": "",
+      "courseName": "Digital Signal Processing",
       "lecturer": "E. K. Akowuah",
       "venue": "PB014",
       "day": "Thursday",
@@ -242,7 +242,7 @@
     },
     {
       "courseCode": "COE 486",
-      "courseName": "",
+      "courseName": "VLSI Circuit Design",
       "lecturer": "A. S. Agbemenu",
       "venue": "LAB",
       "day": "Thursday",
@@ -251,7 +251,7 @@
     },
     {
       "courseCode": "COE 486",
-      "courseName": "",
+      "courseName": "VLSI Circuit Design",
       "lecturer": "A. S. Agbemenu",
       "venue": "LAB",
       "day": "Thursday",
@@ -260,7 +260,7 @@
     },
     {
       "courseCode": "COE 472",
-      "courseName": "",
+      "courseName": "Digital Signal Processing",
       "lecturer": "E. K. Akowuah",
       "venue": "LAB",
       "day": "Friday",
@@ -269,7 +269,7 @@
     },
     {
       "courseCode": "COE 472",
-      "courseName": "",
+      "courseName": "Digital Signal Processing",
       "lecturer": "E. K. Akowuah",
       "venue": "LAB",
       "day": "Friday",

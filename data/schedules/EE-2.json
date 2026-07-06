@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "EE 262",
-      "courseName": "",
+      "courseName": "Ac Machines",
       "lecturer": "P. Asigri",
       "venue": "NEB-GF",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "TE 262",
-      "courseName": "",
+      "courseName": "Electromagnetic Fields",
       "lecturer": "K. Oteng Gyasi",
       "venue": "NEB-TF",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "TE 262",
-      "courseName": "",
+      "courseName": "Electromagnetic Fields",
       "lecturer": "K. Oteng Gyasi",
       "venue": "NEB-TF",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "MENSAH",
       "venue": "NEB-SF",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "MENSAH",
       "venue": "NEB-SF",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "EE 272",
-      "courseName": "",
+      "courseName": "Digital Systems",
       "lecturer": "D. Opoku",
       "venue": "NEB-GF",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "EE 272",
-      "courseName": "",
+      "courseName": "Digital Systems",
       "lecturer": "D. Opoku",
       "venue": "NEB-GF",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "EE 258",
-      "courseName": "",
+      "courseName": "Power Supply Electronics",
       "lecturer": "F.B. Effah",
       "venue": "NEB-SF",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "EE 258",
-      "courseName": "",
+      "courseName": "Power Supply Electronics",
       "lecturer": "F.B. Effah",
       "venue": "NEB-SF",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "EE 262",
-      "courseName": "",
+      "courseName": "Ac Machines",
       "lecturer": "P. Asigri",
       "venue": "NEB-SF",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "EE 262",
-      "courseName": "",
+      "courseName": "Ac Machines",
       "lecturer": "P. Asigri",
       "venue": "NEB-SF",
       "day": "Tuesday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "MENSAH",
       "venue": "FOSS B4",
       "day": "Thursday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "MENSAH",
       "venue": "FOSS B4",
       "day": "Thursday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "EE 272",
-      "courseName": "",
+      "courseName": "Digital Systems",
       "lecturer": "D. Opoku",
       "venue": "NEB-TF",
       "day": "Thursday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "C. Boakye Agyemang",
       "venue": "FOSS B6",
       "day": "Thursday",
@@ -224,7 +224,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "C. Boakye Agyemang",
       "venue": "FOSS B6",
       "day": "Thursday",
@@ -233,7 +233,7 @@
     },
     {
       "courseCode": "TE 262",
-      "courseName": "",
+      "courseName": "Electromagnetic Fields",
       "lecturer": "",
       "venue": "NEB-GF",
       "day": "Friday",

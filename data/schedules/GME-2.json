@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "GE 272",
-      "courseName": "",
+      "courseName": "Engineering Survey II",
       "lecturer": "A. Arko-Adjei/S. Osah",
       "venue": "PB020",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "GE 272",
-      "courseName": "",
+      "courseName": "Engineering Survey II",
       "lecturer": "A. Arko-Adjei/S. Osah",
       "venue": "PB020",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "GE 262",
-      "courseName": "",
+      "courseName": "Principles of Remote Sensing",
       "lecturer": "Y.M. Asare/A. A. Duker",
       "venue": "PB020",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "GE 262",
-      "courseName": "",
+      "courseName": "Principles of Remote Sensing",
       "lecturer": "Y.M. Asare/A. A. Duker",
       "venue": "PB020",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "J.K.K. Asamoah",
       "venue": "PB001",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "J.K.K. Asamoah",
       "venue": "PB001",
       "day": "Monday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "CE 260",
-      "courseName": "",
+      "courseName": "Soil and Rock Mechanics",
       "lecturer": "F.O.Nimo",
       "venue": "NEB-FF2",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "CE 260",
-      "courseName": "",
+      "courseName": "Soil and Rock Mechanics",
       "lecturer": "F.O.Nimo",
       "venue": "NEB-FF2",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "GE 284",
-      "courseName": "",
+      "courseName": "Hydrographic Surveying and Marine Science",
       "lecturer": "C. Y. Asante/ Y. M. Asare",
       "venue": "PB014",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "GE 284",
-      "courseName": "",
+      "courseName": "Hydrographic Surveying and Marine Science",
       "lecturer": "C. Y. Asante/ Y. M. Asare",
       "venue": "PB014",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "J.K.K. Asamoah",
       "venue": "PB208",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "J.K.K. Asamoah",
       "venue": "PB208",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "GE 262",
-      "courseName": "",
+      "courseName": "Principles of Remote Sensing",
       "lecturer": "Y.M. Asare/A. A. Duker",
       "venue": "GIS LAB",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "GE 262",
-      "courseName": "",
+      "courseName": "Principles of Remote Sensing",
       "lecturer": "Y.M. Asare/A. A. Duker",
       "venue": "GIS LAB",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "GE 262",
-      "courseName": "",
+      "courseName": "Principles of Remote Sensing",
       "lecturer": "Y.M. Asare/A. A. Duker",
       "venue": "GIS LAB",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "GE 262",
-      "courseName": "",
+      "courseName": "Principles of Remote Sensing",
       "lecturer": "Y.M. Asare/A. A. Duker",
       "venue": "GIS LAB",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "CE 260",
-      "courseName": "",
+      "courseName": "Soil and Rock Mechanics",
       "lecturer": "F.O.Nimo",
       "venue": "LAB",
       "day": "Thursday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "CE 260",
-      "courseName": "",
+      "courseName": "Soil and Rock Mechanics",
       "lecturer": "F.O.Nimo",
       "venue": "LAB",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "CE 260",
-      "courseName": "",
+      "courseName": "Soil and Rock Mechanics",
       "lecturer": "F.O.Nimo",
       "venue": "LAB",
       "day": "Thursday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "GE 272",
-      "courseName": "",
+      "courseName": "Engineering Survey II",
       "lecturer": "A. Arko-Adjei/S. Osah",
       "venue": "PRACTICALS",
       "day": "Thursday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "GE 272",
-      "courseName": "",
+      "courseName": "Engineering Survey II",
       "lecturer": "A. Arko-Adjei/S. Osah",
       "venue": "PRACTICALS",
       "day": "Thursday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "GE 272",
-      "courseName": "",
+      "courseName": "Engineering Survey II",
       "lecturer": "A. Arko-Adjei/S. Osah",
       "venue": "PRACTICALS",
       "day": "Thursday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "GE 272",
-      "courseName": "",
+      "courseName": "Engineering Survey II",
       "lecturer": "A. Arko-Adjei/S. Osah",
       "venue": "PRACTICALS",
       "day": "Thursday",
@@ -224,7 +224,7 @@
     },
     {
       "courseCode": "GE 272",
-      "courseName": "",
+      "courseName": "Engineering Survey II",
       "lecturer": "A. Arko-Adjei/S. Osah",
       "venue": "PRACTICALS",
       "day": "Thursday",
@@ -233,7 +233,7 @@
     },
     {
       "courseCode": "GE 272",
-      "courseName": "",
+      "courseName": "Engineering Survey II",
       "lecturer": "A. Arko-Adjei/S. Osah",
       "venue": "PRACTICALS",
       "day": "Thursday",

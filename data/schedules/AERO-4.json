@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "AERO 492",
-      "courseName": "",
+      "courseName": "Aerospace Safety and Air Security",
       "lecturer": "P.O. Tawiah",
       "venue": "ECR",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "AERO 492",
-      "courseName": "",
+      "courseName": "Aerospace Safety and Air Security",
       "lecturer": "P.O. Tawiah",
       "venue": "ECR",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "ME 472",
-      "courseName": "",
+      "courseName": "Machine Shop and Factory Design",
       "lecturer": "G.Y. Obeng",
       "venue": "PB212",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "ME 472",
-      "courseName": "",
+      "courseName": "Machine Shop and Factory Design",
       "lecturer": "G.Y. Obeng",
       "venue": "PB212",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "ME 472",
-      "courseName": "",
+      "courseName": "Machine Shop and Factory Design",
       "lecturer": "G.Y. Obeng",
       "venue": "PB212",
       "day": "Monday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "ME 468",
-      "courseName": "",
+      "courseName": "Internal Combustion Engines",
       "lecturer": "F. K. Forson",
       "venue": "PB020",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "ME 468",
-      "courseName": "",
+      "courseName": "Internal Combustion Engines",
       "lecturer": "F. K. Forson",
       "venue": "PB020",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "AERO 452",
-      "courseName": "",
+      "courseName": "Aerodynamics II",
       "lecturer": "K. K. Bofah",
       "venue": "ROOM B",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "AERO 452",
-      "courseName": "",
+      "courseName": "Aerodynamics II",
       "lecturer": "K. K. Bofah",
       "venue": "ROOM B",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "IE 458",
-      "courseName": "",
+      "courseName": "Human Factors and Ergonomics",
       "lecturer": "S.M. Sackey",
       "venue": "NEB-FF2",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "ME 468",
-      "courseName": "",
+      "courseName": "Internal Combustion Engines",
       "lecturer": "F. K. Forson",
       "venue": "PB014",
       "day": "Thursday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "IE 458",
-      "courseName": "",
+      "courseName": "Human Factors and Ergonomics",
       "lecturer": "S.M. Sackey",
       "venue": "NEB-FF2",
       "day": "Thursday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "IE 458",
-      "courseName": "",
+      "courseName": "Human Factors and Ergonomics",
       "lecturer": "S.M. Sackey",
       "venue": "NEB-FF2",
       "day": "Thursday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "AERO 456",
-      "courseName": "",
+      "courseName": "Applied Meteorology",
       "lecturer": "P. J. Asilevi",
       "venue": "N2",
       "day": "Friday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "AERO 456",
-      "courseName": "",
+      "courseName": "Applied Meteorology",
       "lecturer": "P. J. Asilevi",
       "venue": "N2",
       "day": "Friday",

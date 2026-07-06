@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "AME 376",
-      "courseName": "",
+      "courseName": "Automotive Chassis",
       "lecturer": "G. K. K. Ayetor",
       "venue": "N2",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "AME 376",
-      "courseName": "",
+      "courseName": "Automotive Chassis",
       "lecturer": "G. K. K. Ayetor",
       "venue": "N2",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "AME 376",
-      "courseName": "",
+      "courseName": "Automotive Chassis",
       "lecturer": "G. K. K. Ayetor",
       "venue": "N2",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "AME 386",
-      "courseName": "",
+      "courseName": "Manual Power Train",
       "lecturer": "S. Abu Frimpong",
       "venue": "VCR",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "AME 386",
-      "courseName": "",
+      "courseName": "Manual Power Train",
       "lecturer": "S. Abu Frimpong",
       "venue": "VCR",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "AME 356",
-      "courseName": "",
+      "courseName": "Land Vehicle Structures",
       "lecturer": "G. K. K. Ayetor",
       "venue": "PB008",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "AME 356",
-      "courseName": "",
+      "courseName": "Land Vehicle Structures",
       "lecturer": "G. K. K. Ayetor",
       "venue": "PB008",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "AME 392",
-      "courseName": "",
+      "courseName": "Industrial Engineering and Ergonomics",
       "lecturer": "L. D. Mensah",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "AME 392",
-      "courseName": "",
+      "courseName": "Industrial Engineering and Ergonomics",
       "lecturer": "L. D. Mensah",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "AME 368",
-      "courseName": "",
+      "courseName": "Automotive Spark-ignition Engines",
       "lecturer": "S. Abu Frimpong",
       "venue": "PB201",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "AME 368",
-      "courseName": "",
+      "courseName": "Automotive Spark-ignition Engines",
       "lecturer": "S. Abu Frimpong",
       "venue": "PB201",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "AME 356",
-      "courseName": "",
+      "courseName": "Land Vehicle Structures",
       "lecturer": "G. K. K. Ayetor",
       "venue": "PB012",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "ME 362",
-      "courseName": "",
+      "courseName": "Vibrations I",
       "lecturer": "F. W. Adam",
       "venue": "VSLA",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "AME 362",
-      "courseName": "",
+      "courseName": "Vibrations for Automobile Engineers",
       "lecturer": "F. W. Adam",
       "venue": "VSLA",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "AME 362",
-      "courseName": "",
+      "courseName": "Vibrations for Automobile Engineers",
       "lecturer": "F. W. Adam",
       "venue": "303",
       "day": "Thursday",

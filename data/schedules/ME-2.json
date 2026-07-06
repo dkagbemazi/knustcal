@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "M. A. Boateng",
       "venue": "NEB-TF",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "M. A. Boateng",
       "venue": "NEB-TF",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "ME 274",
-      "courseName": "",
+      "courseName": "Machine Design Project",
       "lecturer": "P. Y. Andoh",
       "venue": "VSLA",
       "day": "Wednesday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "ME 274",
-      "courseName": "",
+      "courseName": "Machine Design Project",
       "lecturer": "P. Y. Andoh",
       "venue": "VSLA",
       "day": "Wednesday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "ME 292",
-      "courseName": "",
+      "courseName": "Industrial Engineering and Ergonomics",
       "lecturer": "L. D. Mensah",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "ME 292",
-      "courseName": "",
+      "courseName": "Industrial Engineering and Ergonomics",
       "lecturer": "L. D. Mensah",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "ME 264",
-      "courseName": "",
+      "courseName": "Mechanisms Synthesis and Analysis I",
       "lecturer": "J. Ampofo",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "ME 264",
-      "courseName": "",
+      "courseName": "Mechanisms Synthesis and Analysis I",
       "lecturer": "J. Ampofo",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "M. A. Boateng",
       "venue": "NEB-TF",
       "day": "Thursday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "M. A. Boateng",
       "venue": "NEB-TF",
       "day": "Thursday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "ME 266",
-      "courseName": "",
+      "courseName": "Thermodynamics I",
       "lecturer": "K. O. Amoabeng",
       "venue": "NEB-GF",
       "day": "Thursday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "ME 266",
-      "courseName": "",
+      "courseName": "Thermodynamics I",
       "lecturer": "K. O. Amoabeng",
       "venue": "NEB-GF",
       "day": "Thursday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "ME 264",
-      "courseName": "",
+      "courseName": "Mechanisms Synthesis and Analysis I",
       "lecturer": "J. Ampofo",
       "venue": "NEB-GF",
       "day": "Thursday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "ME 252",
-      "courseName": "",
+      "courseName": "Fluid Dynamics I",
       "lecturer": "Y. A. K. Fiagbe",
       "venue": "NEB-GF",
       "day": "Thursday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "ME 252",
-      "courseName": "",
+      "courseName": "Fluid Dynamics I",
       "lecturer": "Y. A. K. Fiagbe",
       "venue": "NEB-GF",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "ME 274",
-      "courseName": "",
+      "courseName": "Machine Design Project",
       "lecturer": "P. Y. Andoh",
       "venue": "NEB-FF1",
       "day": "Friday",

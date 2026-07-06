@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "ME 356",
-      "courseName": "",
+      "courseName": "Strength of Materials II",
       "lecturer": "G. F. K. Tay",
       "venue": "VSLA",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "ME 356",
-      "courseName": "",
+      "courseName": "Strength of Materials II",
       "lecturer": "G. F. K. Tay",
       "venue": "VSLA",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "EE 252",
-      "courseName": "",
+      "courseName": "Electrical Engineering Machines",
       "lecturer": "Y. O. M. Sekyere",
       "venue": "NEB-GF",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "EE 252",
-      "courseName": "",
+      "courseName": "Electrical Engineering Machines",
       "lecturer": "Y. O. M. Sekyere",
       "venue": "NEB-GF",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "ME 352",
-      "courseName": "",
+      "courseName": "Fluid Dynamics II",
       "lecturer": "A.K. Sunnu/G. F. K. Tay",
       "venue": "ENG AUDIT",
       "day": "Tuesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "ME 352",
-      "courseName": "",
+      "courseName": "Fluid Dynamics II",
       "lecturer": "A.K. Sunnu/G. F. K. Tay",
       "venue": "ENG AUDIT",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "ME 362",
-      "courseName": "",
+      "courseName": "Vibrations I",
       "lecturer": "F. W. Adam",
       "venue": "PB014",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "ME 362",
-      "courseName": "",
+      "courseName": "Vibrations I",
       "lecturer": "F. W. Adam",
       "venue": "PB014",
       "day": "Tuesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "ME 366",
-      "courseName": "",
+      "courseName": "Heat Transfer",
       "lecturer": "F. K. Forson",
       "venue": "NEB-GF",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "ME 366",
-      "courseName": "",
+      "courseName": "Heat Transfer",
       "lecturer": "F. K. Forson",
       "venue": "NEB-GF",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "ME 374",
-      "courseName": "",
+      "courseName": "Machine Design II",
       "lecturer": "P. Y. Andoh",
       "venue": "PB214",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "ME 374",
-      "courseName": "",
+      "courseName": "Machine Design II",
       "lecturer": "P. Y. Andoh",
       "venue": "PB214",
       "day": "Wednesday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "ME 352",
-      "courseName": "",
+      "courseName": "Fluid Dynamics II",
       "lecturer": "A.K. Sunnu/G. F. K. Tay",
       "venue": "NEB-FF1",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "ME 362",
-      "courseName": "",
+      "courseName": "Vibrations I",
       "lecturer": "F. W. Adam",
       "venue": "VSLA",
       "day": "Thursday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "ME 356",
-      "courseName": "",
+      "courseName": "Strength of Materials II",
       "lecturer": "G. F. K. Tay",
       "venue": "VSLA",
       "day": "Thursday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "ME 374",
-      "courseName": "",
+      "courseName": "Machine Design II",
       "lecturer": "P. Y. Andoh",
       "venue": "NEB-GF",
       "day": "Thursday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "ME 366",
-      "courseName": "",
+      "courseName": "Heat Transfer",
       "lecturer": "F. K. Forson",
       "venue": "PB014",
       "day": "Friday",

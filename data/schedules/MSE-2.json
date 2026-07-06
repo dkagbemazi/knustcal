@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "J.K.K. Asamoah",
       "venue": "PB201",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "J.K.K. Asamoah",
       "venue": "PB201",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "MSE 260",
-      "courseName": "",
+      "courseName": "Phase Transformations",
       "lecturer": "E. Gikunoo",
       "venue": "PB201",
       "day": "Tuesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "MSE 260",
-      "courseName": "",
+      "courseName": "Phase Transformations",
       "lecturer": "E. Gikunoo",
       "venue": "PB201",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "MSE 252",
-      "courseName": "",
+      "courseName": "Heat and Mass Transport",
       "lecturer": "F.O. Agyemang",
       "venue": "A110",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "MSE 262",
-      "courseName": "",
+      "courseName": "Stress and Strain Analysis of Rigid Bodies",
       "lecturer": "K. Mensah- Darkwa",
       "venue": "PB201",
       "day": "Wednesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "MSE 262",
-      "courseName": "",
+      "courseName": "Stress and Strain Analysis of Rigid Bodies",
       "lecturer": "K. Mensah- Darkwa",
       "venue": "PB201",
       "day": "Wednesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "MSE 256",
-      "courseName": "",
+      "courseName": "Introduction to Polymeric Materials",
       "lecturer": "E. Asare",
       "venue": "VCR",
       "day": "Wednesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "MSE 256",
-      "courseName": "",
+      "courseName": "Introduction to Polymeric Materials",
       "lecturer": "E. Asare",
       "venue": "VCR",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "MSE 252",
-      "courseName": "",
+      "courseName": "Heat and Mass Transport",
       "lecturer": "F.O. Agyemang",
       "venue": "PB001",
       "day": "Thursday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "MSE 252",
-      "courseName": "",
+      "courseName": "Heat and Mass Transport",
       "lecturer": "F.O. Agyemang",
       "venue": "PB001",
       "day": "Thursday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "MSE 256",
-      "courseName": "",
+      "courseName": "Introduction to Polymeric Materials",
       "lecturer": "E. Asare",
       "venue": "PB208",
       "day": "Thursday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "J.K.K. Asamoah",
       "venue": "PB001",
       "day": "Friday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "J.K.K. Asamoah",
       "venue": "PB001",
       "day": "Friday",

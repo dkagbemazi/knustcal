@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "METE 354",
-      "courseName": "",
+      "courseName": "Physical Metallurgy of Non-ferrous Metals",
       "lecturer": "F.O. Agyemang",
       "venue": "NEB-FF2",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "METE 354",
-      "courseName": "",
+      "courseName": "Physical Metallurgy of Non-ferrous Metals",
       "lecturer": "F.O. Agyemang",
       "venue": "NEB-FF2",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "METE 352",
-      "courseName": "",
+      "courseName": "Hydrometallurgical Applications",
       "lecturer": "H. Agbe",
       "venue": "304",
       "day": "Tuesday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "METE 352",
-      "courseName": "",
+      "courseName": "Hydrometallurgical Applications",
       "lecturer": "H. Agbe",
       "venue": "304",
       "day": "Tuesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "METE 352",
-      "courseName": "",
+      "courseName": "Hydrometallurgical Applications",
       "lecturer": "H. Agbe",
       "venue": "ROOM A",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "MSE 358",
-      "courseName": "",
+      "courseName": "Numerical Methods for Engineers",
       "lecturer": "M. A. Nartey",
       "venue": "PB014",
       "day": "Wednesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "MSE 358",
-      "courseName": "",
+      "courseName": "Numerical Methods for Engineers",
       "lecturer": "M. A. Nartey",
       "venue": "PB014",
       "day": "Wednesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "MSE 362",
-      "courseName": "",
+      "courseName": "Materials Joining Processes",
       "lecturer": "S. Kwofie",
       "venue": "PB214",
       "day": "Wednesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "MSE 362",
-      "courseName": "",
+      "courseName": "Materials Joining Processes",
       "lecturer": "S. Kwofie",
       "venue": "PB214",
       "day": "Wednesday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "MSE 354",
-      "courseName": "",
+      "courseName": "Physical Metallurgy of Ferrous Metals",
       "lecturer": "S. Kwofie",
       "venue": "PB214",
       "day": "Friday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "MSE 354",
-      "courseName": "",
+      "courseName": "Physical Metallurgy of Ferrous Metals",
       "lecturer": "S. Kwofie",
       "venue": "PB214",
       "day": "Friday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "METE 356",
-      "courseName": "",
+      "courseName": "Third Year Design Project",
       "lecturer": "B. O. Sekyere",
       "venue": "PB014",
       "day": "Friday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "METE 356",
-      "courseName": "",
+      "courseName": "Third Year Design Project",
       "lecturer": "B. O. Sekyere",
       "venue": "PB014",
       "day": "Friday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "MSE 362",
-      "courseName": "",
+      "courseName": "Materials Joining Processes",
       "lecturer": "S. Kwofie",
       "venue": "PB014",
       "day": "Friday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "MSE 396",
-      "courseName": "",
+      "courseName": "Third Year Design Project",
       "lecturer": "B. O. Sekyere",
       "venue": "PRACTICALS",
       "day": "Friday",
@@ -224,7 +224,7 @@
     },
     {
       "courseCode": "MSE 396",
-      "courseName": "",
+      "courseName": "Third Year Design Project",
       "lecturer": "B. O. Sekyere",
       "venue": "PRACTICALS",
       "day": "Friday",
@@ -233,7 +233,7 @@
     },
     {
       "courseCode": "MSE 396",
-      "courseName": "",
+      "courseName": "Third Year Design Project",
       "lecturer": "B. O. Sekyere",
       "venue": "PRACTICALS",
       "day": "Friday",

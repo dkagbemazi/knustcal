@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "EE 288",
-      "courseName": "",
+      "courseName": "Electrical Measurement and Instrumentation",
       "lecturer": "G.S. Klogo",
       "venue": "NEB-FF1",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "EE 288",
-      "courseName": "",
+      "courseName": "Electrical Measurement and Instrumentation",
       "lecturer": "G.S. Klogo",
       "venue": "NEB-FF1",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "F.A. Wireko",
       "venue": "NEB-SF",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "F.A. Wireko",
       "venue": "NEB-SF",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "COE 254",
-      "courseName": "",
+      "courseName": "Object-oriented Programming",
       "lecturer": "P.E. Adjei",
       "venue": "FOSS B4",
       "day": "Tuesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "COE 254",
-      "courseName": "",
+      "courseName": "Object-oriented Programming",
       "lecturer": "P.E. Adjei",
       "venue": "FOSS B4",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "COE 288",
-      "courseName": "",
+      "courseName": "Circuit Theory",
       "lecturer": "B. Yeboah- Akowuah",
       "venue": "NEB-GF",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "COE 288",
-      "courseName": "",
+      "courseName": "Circuit Theory",
       "lecturer": "B. Yeboah- Akowuah",
       "venue": "NEB-GF",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "COE 254",
-      "courseName": "",
+      "courseName": "Object-oriented Programming",
       "lecturer": "P.E. Adjei",
       "venue": "LAB",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "COE 254",
-      "courseName": "",
+      "courseName": "Object-oriented Programming",
       "lecturer": "P.E. Adjei",
       "venue": "LAB",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "F.A. Wireko",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "F.A. Wireko",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "TE 262",
-      "courseName": "",
+      "courseName": "Electromagnetic Fields",
       "lecturer": "B. Yeboah- Akowuah",
       "venue": "NEB-FF1",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "TE 262",
-      "courseName": "",
+      "courseName": "Electromagnetic Fields",
       "lecturer": "B. Yeboah- Akowuah",
       "venue": "NEB-FF1",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "COE 272",
-      "courseName": "",
+      "courseName": "Digital Systems Design I",
       "lecturer": "H. Nunoo-Mensah",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "COE 272",
-      "courseName": "",
+      "courseName": "Digital Systems Design I",
       "lecturer": "H. Nunoo-Mensah",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "EE 288",
-      "courseName": "",
+      "courseName": "Electrical Measurement and Instrumentation",
       "lecturer": "G.S. Klogo",
       "venue": "PRACTICAL",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "EE 288",
-      "courseName": "",
+      "courseName": "Electrical Measurement and Instrumentation",
       "lecturer": "G.S. Klogo",
       "venue": "PRACTICAL",
       "day": "Wednesday",
@@ -242,7 +242,7 @@
     },
     {
       "courseCode": "TE 262",
-      "courseName": "",
+      "courseName": "Electromagnetic Fields",
       "lecturer": "B. Yeboah- Akowuah",
       "venue": "NEB-GF",
       "day": "Friday",
@@ -251,7 +251,7 @@
     },
     {
       "courseCode": "COE 272",
-      "courseName": "",
+      "courseName": "Digital Systems Design I",
       "lecturer": "H. Nunoo-Mensah",
       "venue": "FOSS B4",
       "day": "Friday",
@@ -260,7 +260,7 @@
     },
     {
       "courseCode": "EE 288",
-      "courseName": "",
+      "courseName": "Electrical Measurement and Instrumentation",
       "lecturer": "G.S. Klogo",
       "venue": "FOSS B4",
       "day": "Friday",
@@ -269,7 +269,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "H. Osei-Danso",
       "venue": "ENG AUDIT",
       "day": "Friday",
@@ -278,7 +278,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "H. Osei-Danso",
       "venue": "ENG AUDIT",
       "day": "Friday",
@@ -287,7 +287,7 @@
     },
     {
       "courseCode": "EE 288",
-      "courseName": "",
+      "courseName": "Electrical Measurement and Instrumentation",
       "lecturer": "G.S. Klogo",
       "venue": "PRACTICAL",
       "day": "Friday",
@@ -296,7 +296,7 @@
     },
     {
       "courseCode": "EE 288",
-      "courseName": "",
+      "courseName": "Electrical Measurement and Instrumentation",
       "lecturer": "G.S. Klogo",
       "venue": "PRACTICAL",
       "day": "Friday",

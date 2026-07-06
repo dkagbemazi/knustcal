@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "CE 352",
-      "courseName": "",
+      "courseName": "Steel and Timber Design",
       "lecturer": "M. Adom- Asamoah/R. O.",
       "venue": "PB014",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "CE 352",
-      "courseName": "",
+      "courseName": "Steel and Timber Design",
       "lecturer": "M. Adom- Asamoah/R. O.",
       "venue": "PB014",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "CE 360",
-      "courseName": "",
+      "courseName": "Foundation Engineering",
       "lecturer": "V. K. A. Acquaah/F.",
       "venue": "PB214",
       "day": "Tuesday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "CE 360",
-      "courseName": "",
+      "courseName": "Foundation Engineering",
       "lecturer": "V. K. A. Acquaah/F.",
       "venue": "PB214",
       "day": "Tuesday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "CE 356",
-      "courseName": "",
+      "courseName": "Hydraulic Engineering",
       "lecturer": "K. A. Adjei/S.N. Odai",
       "venue": "LAB",
       "day": "Wednesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "CE 356",
-      "courseName": "",
+      "courseName": "Hydraulic Engineering",
       "lecturer": "K. A. Adjei/S.N. Odai",
       "venue": "LAB",
       "day": "Wednesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "CE 376",
-      "courseName": "",
+      "courseName": "Quantities and Cost Estimation in Civil Engineering Osei Jack Banahene",
       "lecturer": "J. B. Osei/E.Amposah",
       "venue": "VSLA",
       "day": "Wednesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "CE 376",
-      "courseName": "",
+      "courseName": "Quantities and Cost Estimation in Civil Engineering Osei Jack Banahene",
       "lecturer": "J. B. Osei/E.Amposah",
       "venue": "VSLA",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "CE 360",
-      "courseName": "",
+      "courseName": "Foundation Engineering",
       "lecturer": "V. K. A. Acquaah/F.",
       "venue": "VSLA",
       "day": "Thursday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "CE 352",
-      "courseName": "",
+      "courseName": "Steel and Timber Design",
       "lecturer": "M. Adom- Asamoah/R. O.",
       "venue": "ENG AUDIT",
       "day": "Thursday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "CE 352",
-      "courseName": "",
+      "courseName": "Steel and Timber Design",
       "lecturer": "M. Adom- Asamoah/R. O.",
       "venue": "ENG AUDIT",
       "day": "Thursday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "CE 368",
-      "courseName": "",
+      "courseName": "Highway Engineering",
       "lecturer": "K. Tutu/M. Salifu",
       "venue": "FOSS GF9",
       "day": "Friday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "CE 368",
-      "courseName": "",
+      "courseName": "Highway Engineering",
       "lecturer": "K. Tutu/M. Salifu",
       "venue": "FOSS GF9",
       "day": "Friday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "CE 356",
-      "courseName": "",
+      "courseName": "Hydraulic Engineering",
       "lecturer": "K. A. Adjei/S.N. Odai",
       "venue": "NEB-FF1",
       "day": "Friday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "CE 356",
-      "courseName": "",
+      "courseName": "Hydraulic Engineering",
       "lecturer": "K. A. Adjei/S.N. Odai",
       "venue": "NEB-FF1",
       "day": "Friday",

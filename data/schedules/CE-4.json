@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "CE 456",
-      "courseName": "",
+      "courseName": "Structural Dynamics",
       "lecturer": "M. Adom- Asamoah/J.W.",
       "venue": "PB012",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "CE 456",
-      "courseName": "",
+      "courseName": "Structural Dynamics",
       "lecturer": "M. Adom- Asamoah/J.W.",
       "venue": "PB012",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "CE 476",
-      "courseName": "",
+      "courseName": "System Engineering II",
       "lecturer": "J.B. Osei/V.M.K. Ampadu",
       "venue": "FOSS B3",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "CE 476",
-      "courseName": "",
+      "courseName": "System Engineering II",
       "lecturer": "J.B. Osei/V.M.K. Ampadu",
       "venue": "FOSS B3",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "CE 464",
-      "courseName": "",
+      "courseName": "Environmental Quality Engineering II",
       "lecturer": "E. Appiah- Effah/K.B. Nyarko",
       "venue": "A110",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "CE 464",
-      "courseName": "",
+      "courseName": "Environmental Quality Engineering II",
       "lecturer": "E. Appiah- Effah/K.B. Nyarko",
       "venue": "A110",
       "day": "Monday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "CE 468",
-      "courseName": "",
+      "courseName": "Transportation Engineering",
       "lecturer": "Y. A. Tuffour",
       "venue": "LT",
       "day": "Monday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "CE 468",
-      "courseName": "",
+      "courseName": "Transportation Engineering",
       "lecturer": "Y. A. Tuffour",
       "venue": "LT",
       "day": "Monday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "CE 452",
-      "courseName": "",
+      "courseName": "Computer Applications in Civil Engineering",
       "lecturer": "F.J. Ayeh/E. Amponsah",
       "venue": "LT",
       "day": "Monday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "CE 452",
-      "courseName": "",
+      "courseName": "Computer Applications in Civil Engineering",
       "lecturer": "F.J. Ayeh/E. Amponsah",
       "venue": "LT",
       "day": "Monday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "CE 458",
-      "courseName": "",
+      "courseName": "Water Resources Engineering II",
       "lecturer": "K. A. Adjei/G. K. Anornu",
       "venue": "PB012",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "CE 458",
-      "courseName": "",
+      "courseName": "Water Resources Engineering II",
       "lecturer": "K. A. Adjei/G. K. Anornu",
       "venue": "PB012",
       "day": "Tuesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "CE 462",
-      "courseName": "",
+      "courseName": "Construction Management",
       "lecturer": "D.A. Obeng",
       "venue": "NEB-FF2",
       "day": "Tuesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "CE 468",
-      "courseName": "",
+      "courseName": "Transportation Engineering",
       "lecturer": "Y. A. Tuffour",
       "venue": "N2",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "CE 476",
-      "courseName": "",
+      "courseName": "System Engineering II",
       "lecturer": "J.B. Osei/V.M.K. Ampadu",
       "venue": "PB201",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "CE 458",
-      "courseName": "",
+      "courseName": "Water Resources Engineering II",
       "lecturer": "K. A. Adjei/G. K. Anornu",
       "venue": "PB001",
       "day": "Wednesday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "CE 480",
-      "courseName": "",
+      "courseName": "Finite Element Analysis",
       "lecturer": "J. O. Twumasi/E. Amponsah",
       "venue": "PB020",
       "day": "Wednesday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "CE 480",
-      "courseName": "",
+      "courseName": "Finite Element Analysis",
       "lecturer": "J. O. Twumasi/E. Amponsah",
       "venue": "PB020",
       "day": "Wednesday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "CE 462",
-      "courseName": "",
+      "courseName": "Construction Management",
       "lecturer": "D.A. Obeng",
       "venue": "FOSS B4",
       "day": "Thursday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "CE 462",
-      "courseName": "",
+      "courseName": "Construction Management",
       "lecturer": "D.A. Obeng",
       "venue": "FOSS B4",
       "day": "Thursday",
@@ -224,7 +224,7 @@
     },
     {
       "courseCode": "CE 464",
-      "courseName": "",
+      "courseName": "Environmental Quality Engineering II",
       "lecturer": "E. Appiah- Effah/K.B. Nyarko",
       "venue": "PB208",
       "day": "Friday",
@@ -233,7 +233,7 @@
     },
     {
       "courseCode": "CE 480",
-      "courseName": "",
+      "courseName": "Finite Element Analysis",
       "lecturer": "J. O. Twumasi/E. Amponsah",
       "venue": "PB208",
       "day": "Friday",
@@ -242,7 +242,7 @@
     },
     {
       "courseCode": "CE 456",
-      "courseName": "",
+      "courseName": "Structural Dynamics",
       "lecturer": "M. Adom- Asamoah/J.W.",
       "venue": "PB201",
       "day": "Friday",
@@ -251,7 +251,7 @@
     },
     {
       "courseCode": "CE 456",
-      "courseName": "",
+      "courseName": "Structural Dynamics",
       "lecturer": "M. Adom- Asamoah/J.W.",
       "venue": "PB201",
       "day": "Friday",
@@ -260,7 +260,7 @@
     },
     {
       "courseCode": "CE 452",
-      "courseName": "",
+      "courseName": "Computer Applications in Civil Engineering",
       "lecturer": "F.J. Ayeh/E. Amponsah",
       "venue": "PB201",
       "day": "Friday",

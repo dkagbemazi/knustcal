@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "ME 376",
-      "courseName": "",
+      "courseName": "Introduction to Cad/cam",
       "lecturer": "F. K. A. Nyarko",
       "venue": "D/E",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "ME 376",
-      "courseName": "",
+      "courseName": "Introduction to Cad/cam",
       "lecturer": "F. K. A. Nyarko",
       "venue": "D/E",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "AE 352",
-      "courseName": "",
+      "courseName": "Soil Mechanics Application to Mechanisation",
       "lecturer": "S. K. Agodzo",
       "venue": "206",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "AE 352",
-      "courseName": "",
+      "courseName": "Soil Mechanics Application to Mechanisation",
       "lecturer": "S. K. Agodzo",
       "venue": "206",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "AE 360",
-      "courseName": "",
+      "courseName": "Rural Engineering",
       "lecturer": "E. Mensah",
       "venue": "303",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "AE 358",
-      "courseName": "",
+      "courseName": "Renewable Energy Systems and Management",
       "lecturer": "F. Kemausuor",
       "venue": "303",
       "day": "Monday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "AE 358",
-      "courseName": "",
+      "courseName": "Renewable Energy Systems and Management",
       "lecturer": "F. Kemausuor",
       "venue": "303",
       "day": "Monday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "ME 376",
-      "courseName": "",
+      "courseName": "Introduction to Cad/cam",
       "lecturer": "F. K. A. Nyarko",
       "venue": "PB014",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "ME 376",
-      "courseName": "",
+      "courseName": "Introduction to Cad/cam",
       "lecturer": "F. K. A. Nyarko",
       "venue": "PB014",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "ME 366",
-      "courseName": "",
+      "courseName": "Heat Transfer",
       "lecturer": "F. K. Forson",
       "venue": "A110",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "AE 360",
-      "courseName": "",
+      "courseName": "Rural Engineering",
       "lecturer": "E. Mensah",
       "venue": "N2",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "AE 360",
-      "courseName": "",
+      "courseName": "Rural Engineering",
       "lecturer": "E. Mensah",
       "venue": "N2",
       "day": "Tuesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "AE 356",
-      "courseName": "",
+      "courseName": "Farm Power and Machinery",
       "lecturer": "S. H. M. Aikins",
       "venue": "206",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "AE 356",
-      "courseName": "",
+      "courseName": "Farm Power and Machinery",
       "lecturer": "S. H. M. Aikins",
       "venue": "206",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "ME 374",
-      "courseName": "",
+      "courseName": "Machine Design II",
       "lecturer": "F. K. A. Nyarko",
       "venue": "PB020",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "ME 374",
-      "courseName": "",
+      "courseName": "Machine Design II",
       "lecturer": "F. K. A. Nyarko",
       "venue": "PB020",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "AE 358",
-      "courseName": "",
+      "courseName": "Renewable Energy Systems and Management",
       "lecturer": "F. Kemausuor",
       "venue": "PRACTICALS",
       "day": "Thursday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "AE 358",
-      "courseName": "",
+      "courseName": "Renewable Energy Systems and Management",
       "lecturer": "F. Kemausuor",
       "venue": "PRACTICALS",
       "day": "Thursday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "AE 362",
-      "courseName": "",
+      "courseName": "Research Methods for Engineers",
       "lecturer": "W. Amponsah",
       "venue": "N1",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "AE 362",
-      "courseName": "",
+      "courseName": "Research Methods for Engineers",
       "lecturer": "W. Amponsah",
       "venue": "N1",
       "day": "Thursday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "ME 374",
-      "courseName": "",
+      "courseName": "Machine Design II",
       "lecturer": "F. K. A. Nyarko",
       "venue": "LT",
       "day": "Thursday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "ME 366",
-      "courseName": "",
+      "courseName": "Heat Transfer",
       "lecturer": "F. K. Forson",
       "venue": "PB020",
       "day": "Thursday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "ME 366",
-      "courseName": "",
+      "courseName": "Heat Transfer",
       "lecturer": "F. K. Forson",
       "venue": "PB020",
       "day": "Thursday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "AE 352",
-      "courseName": "",
+      "courseName": "Soil Mechanics Application to Mechanisation",
       "lecturer": "S. K. Agodzo",
       "venue": "PRACTICALS",
       "day": "Friday",
@@ -224,7 +224,7 @@
     },
     {
       "courseCode": "AE 352",
-      "courseName": "",
+      "courseName": "Soil Mechanics Application to Mechanisation",
       "lecturer": "S. K. Agodzo",
       "venue": "PRACTICALS",
       "day": "Friday",
@@ -233,7 +233,7 @@
     },
     {
       "courseCode": "AE 352",
-      "courseName": "",
+      "courseName": "Soil Mechanics Application to Mechanisation",
       "lecturer": "S. K. Agodzo",
       "venue": "PRACTICALS",
       "day": "Friday",
@@ -242,7 +242,7 @@
     },
     {
       "courseCode": "AE 352",
-      "courseName": "",
+      "courseName": "Soil Mechanics Application to Mechanisation",
       "lecturer": "S. K. Agodzo",
       "venue": "PRACTICALS",
       "day": "Friday",
@@ -251,7 +251,7 @@
     },
     {
       "courseCode": "AE 356",
-      "courseName": "",
+      "courseName": "Farm Power and Machinery",
       "lecturer": "S. H. M. Aikins",
       "venue": "206",
       "day": "Friday",
@@ -260,7 +260,7 @@
     },
     {
       "courseCode": "AE 356",
-      "courseName": "",
+      "courseName": "Farm Power and Machinery",
       "lecturer": "S. H. M. Aikins",
       "venue": "206",
       "day": "Friday",

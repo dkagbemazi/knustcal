@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "EE 152",
-      "courseName": "",
+      "courseName": "Basic Electronics",
       "lecturer": "Y. O. M. Sekyere",
       "venue": "LAB",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "PHY 170",
-      "courseName": "",
+      "courseName": "General Physics",
       "lecturer": "C. D. Boateng",
       "venue": "NEB-GF",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "EE 152",
-      "courseName": "",
+      "courseName": "Basic Electronics",
       "lecturer": "Y. O. M. Sekyere",
       "venue": "NEB-GF",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "EE 152",
-      "courseName": "",
+      "courseName": "Basic Electronics",
       "lecturer": "Y. O. M. Sekyere",
       "venue": "NEB-GF",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "CHE 156",
-      "courseName": "",
+      "courseName": "Physical Chemistry for Engineers",
       "lecturer": "D.A. Anang/B. Afotey",
       "venue": "A110",
       "day": "Tuesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "CHE 156",
-      "courseName": "",
+      "courseName": "Physical Chemistry for Engineers",
       "lecturer": "D.A. Anang/B. Afotey",
       "venue": "A110",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "PHY 170",
-      "courseName": "",
+      "courseName": "General Physics",
       "lecturer": "C. D. Boateng",
       "venue": "PB214",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "PHY 170",
-      "courseName": "",
+      "courseName": "General Physics",
       "lecturer": "C. D. Boateng",
       "venue": "PB214",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "MATH 152 A",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "I. Azure",
       "venue": "FOSS B4",
       "day": "Wednesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "MATH 152 A",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "I. Azure",
       "venue": "FOSS B4",
       "day": "Wednesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "CHE 158",
-      "courseName": "",
+      "courseName": "Introduction to Information Technology",
       "lecturer": "M.F. Baidoo/Kwao-",
       "venue": "ICT LAB",
       "day": "Thursday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "CHE 158",
-      "courseName": "",
+      "courseName": "Introduction to Information Technology",
       "lecturer": "M.F. Baidoo/Kwao-",
       "venue": "ICT LAB",
       "day": "Thursday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "ME 162",
-      "courseName": "",
+      "courseName": "Basic Mechanics",
       "lecturer": "D.K. Oppong",
       "venue": "A110",
       "day": "Thursday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "ENGL 158",
-      "courseName": "",
+      "courseName": "Communication Skills II",
       "lecturer": "K. Sarfo-Adu",
       "venue": "ENG AUDIT",
       "day": "Thursday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "ENGL 158",
-      "courseName": "",
+      "courseName": "Communication Skills II",
       "lecturer": "K. Sarfo-Adu",
       "venue": "ENG AUDIT",
       "day": "Thursday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "MATH 152 B",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "I. Azure",
       "venue": "NEB-SF",
       "day": "Friday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "MATH 152 B",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "I. Azure",
       "venue": "NEB-SF",
       "day": "Friday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "ME 162",
-      "courseName": "",
+      "courseName": "Basic Mechanics",
       "lecturer": "D.K. Oppong",
       "venue": "A110",
       "day": "Friday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "ME 162",
-      "courseName": "",
+      "courseName": "Basic Mechanics",
       "lecturer": "D.K. Oppong",
       "venue": "A110",
       "day": "Friday",

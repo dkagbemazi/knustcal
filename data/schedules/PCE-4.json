@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "CHE 464",
-      "courseName": "",
+      "courseName": "Adsorption Separation Process Technology",
       "lecturer": "G. OHEMENG- BOAHEN",
       "venue": "PB208",
       "day": "Tuesday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "CHE 464",
-      "courseName": "",
+      "courseName": "Adsorption Separation Process Technology",
       "lecturer": "G. OHEMENG- BOAHEN",
       "venue": "PB208",
       "day": "Tuesday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "CHE 456",
-      "courseName": "",
+      "courseName": "Process Control and Simulation",
       "lecturer": "M. F. Baidoo",
       "venue": "LT",
       "day": "Tuesday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "CHE 456",
-      "courseName": "",
+      "courseName": "Process Control and Simulation",
       "lecturer": "M. F. Baidoo",
       "venue": "LT",
       "day": "Tuesday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "CHE 456",
-      "courseName": "",
+      "courseName": "Process Control and Simulation",
       "lecturer": "M. F. Baidoo",
       "venue": "LT",
       "day": "Tuesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "MSE 356",
-      "courseName": "",
+      "courseName": "Engineering Properties of Polymers",
       "lecturer": "E. K. A. Asare",
       "venue": "PB214",
       "day": "Thursday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "MSE 356",
-      "courseName": "",
+      "courseName": "Engineering Properties of Polymers",
       "lecturer": "E. K. A. Asare",
       "venue": "PB214",
       "day": "Thursday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "PCE 450",
-      "courseName": "",
+      "courseName": "Petroleum Refining Engineering",
       "lecturer": "E. Kwao-Boateng",
       "venue": "ECR",
       "day": "Thursday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "PCE 450",
-      "courseName": "",
+      "courseName": "Petroleum Refining Engineering",
       "lecturer": "E. Kwao-Boateng",
       "venue": "ECR",
       "day": "Thursday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "CHE 458",
-      "courseName": "",
+      "courseName": "Entrepreneurship and Business Development",
       "lecturer": "K. Asamoah- Boateng",
       "venue": "303",
       "day": "Friday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "CHE 458",
-      "courseName": "",
+      "courseName": "Entrepreneurship and Business Development",
       "lecturer": "K. Asamoah- Boateng",
       "venue": "303",
       "day": "Friday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "CHE 458",
-      "courseName": "",
+      "courseName": "Entrepreneurship and Business Development",
       "lecturer": "K. Asamoah- Boateng",
       "venue": "303",
       "day": "Friday",

@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "CHE 456",
-      "courseName": "",
+      "courseName": "Process Control and Simulation",
       "lecturer": "E. K. Baah- Ennumh",
       "venue": "PB001",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "PE 464",
-      "courseName": "",
+      "courseName": "Refining Process Technology",
       "lecturer": "E. Kwao-Boateng",
       "venue": "PB020",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "PE 464",
-      "courseName": "",
+      "courseName": "Refining Process Technology",
       "lecturer": "E. Kwao-Boateng",
       "venue": "PB020",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "CHE 456",
-      "courseName": "",
+      "courseName": "Process Control and Simulation",
       "lecturer": "E. K. Baah- Ennumh",
       "venue": "A110",
       "day": "Tuesday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "CHE 456",
-      "courseName": "",
+      "courseName": "Process Control and Simulation",
       "lecturer": "E. K. Baah- Ennumh",
       "venue": "A110",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "CHE 470",
-      "courseName": "",
+      "courseName": "Pharmaceutical Technology",
       "lecturer": "R. Johnson",
       "venue": "PB212",
       "day": "Wednesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "CHE 470",
-      "courseName": "",
+      "courseName": "Pharmaceutical Technology",
       "lecturer": "R. Johnson",
       "venue": "PB212",
       "day": "Wednesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "CHE 466",
-      "courseName": "",
+      "courseName": "Pulp and Paper Technology",
       "lecturer": "M. A. Rockson",
       "venue": "N1",
       "day": "Wednesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "CHE 466",
-      "courseName": "",
+      "courseName": "Pulp and Paper Technology",
       "lecturer": "M. A. Rockson",
       "venue": "N1",
       "day": "Wednesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "CHE 468",
-      "courseName": "",
+      "courseName": "Environmental Eng. Technology",
       "lecturer": "B. Afotey",
       "venue": "NEB-FF2",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "CHE 468",
-      "courseName": "",
+      "courseName": "Environmental Eng. Technology",
       "lecturer": "B. Afotey",
       "venue": "NEB-FF2",
       "day": "Wednesday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "CHE 458",
-      "courseName": "",
+      "courseName": "Entrepreneurship and Business Development",
       "lecturer": "K. Asamoah- Boateng",
       "venue": "303",
       "day": "Friday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "CHE 458",
-      "courseName": "",
+      "courseName": "Entrepreneurship and Business Development",
       "lecturer": "K. Asamoah- Boateng",
       "venue": "303",
       "day": "Friday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "CHE 458",
-      "courseName": "",
+      "courseName": "Entrepreneurship and Business Development",
       "lecturer": "K. Asamoah- Boateng",
       "venue": "303",
       "day": "Friday",

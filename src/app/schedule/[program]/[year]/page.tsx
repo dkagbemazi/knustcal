@@ -50,6 +50,7 @@ export default function SchedulePage({
       semesterLabel={config.semester}
       exams={examSchedule?.exams ?? []}
       examType={examSchedule?.examType ?? null}
+      lastUpdated={schedule.lastUpdated}
     />
   );
 }

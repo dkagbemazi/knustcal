@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "ME 160",
-      "courseName": "",
+      "courseName": "Engineering Drawing",
       "lecturer": "C. K. K. Sekyere",
       "venue": "ENG AUDIT",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "ME 160",
-      "courseName": "",
+      "courseName": "Engineering Drawing",
       "lecturer": "C. K. K. Sekyere",
       "venue": "ENG AUDIT",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "ME 164",
-      "courseName": "",
+      "courseName": "Statics of Solid Mechanics",
       "lecturer": "D. K. Oppong",
       "venue": "N2",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "MATH 152 A",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "J. Ezearn",
       "venue": "PB014",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "MATH 152 A",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "J. Ezearn",
       "venue": "PB014",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "EE 152",
-      "courseName": "",
+      "courseName": "Basic Electronics",
       "lecturer": "D. Kwegyir",
       "venue": "LAB",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "ME 160",
-      "courseName": "",
+      "courseName": "Engineering Drawing",
       "lecturer": "C. K. K. Sekyere",
       "venue": "FOSS B4",
       "day": "Wednesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "ME 160",
-      "courseName": "",
+      "courseName": "Engineering Drawing",
       "lecturer": "C. K. K. Sekyere",
       "venue": "FOSS B4",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "MATH 152 B",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "J. Ezearn",
       "venue": "PB014",
       "day": "Thursday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "MATH 152 B",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "J. Ezearn",
       "venue": "PB014",
       "day": "Thursday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "ME 164",
-      "courseName": "",
+      "courseName": "Statics of Solid Mechanics",
       "lecturer": "D. K. Oppong",
       "venue": "VCR",
       "day": "Thursday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "ME 164",
-      "courseName": "",
+      "courseName": "Statics of Solid Mechanics",
       "lecturer": "D. K. Oppong",
       "venue": "VCR",
       "day": "Thursday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "EE 152",
-      "courseName": "",
+      "courseName": "Basic Electronics",
       "lecturer": "D. Kwegyir",
       "venue": "PB008",
       "day": "Thursday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "EE 152",
-      "courseName": "",
+      "courseName": "Basic Electronics",
       "lecturer": "D. Kwegyir",
       "venue": "PB008",
       "day": "Thursday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "ENGL 158",
-      "courseName": "",
+      "courseName": "Communication Skills II",
       "lecturer": "K. Sarfo-Adu",
       "venue": "ENG AUDIT",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "ENGL 158",
-      "courseName": "",
+      "courseName": "Communication Skills II",
       "lecturer": "K. Sarfo-Adu",
       "venue": "ENG AUDIT",
       "day": "Thursday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "AME 156",
-      "courseName": "",
+      "courseName": "Basic Thermodynamics",
       "lecturer": "S. Boahen",
       "venue": "PB212",
       "day": "Friday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "AME 156",
-      "courseName": "",
+      "courseName": "Basic Thermodynamics",
       "lecturer": "S. Boahen",
       "venue": "PB212",
       "day": "Friday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "ME 160",
-      "courseName": "",
+      "courseName": "Engineering Drawing",
       "lecturer": "C. K. K. Sekyere",
       "venue": "PB014",
       "day": "Friday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "ME 160",
-      "courseName": "",
+      "courseName": "Engineering Drawing",
       "lecturer": "C. K. K. Sekyere",
       "venue": "PB014",
       "day": "Friday",

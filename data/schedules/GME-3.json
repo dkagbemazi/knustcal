@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "GE 362",
-      "courseName": "",
+      "courseName": "Principles of GIS",
       "lecturer": "E. K. Forkuo/ E.V.S. Kwarteng",
       "venue": "303",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "GE 362",
-      "courseName": "",
+      "courseName": "Principles of GIS",
       "lecturer": "E. K. Forkuo/ E.V.S. Kwarteng",
       "venue": "303",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "GE 354",
-      "courseName": "",
+      "courseName": "Satellite Surveying",
       "lecturer": "SA Andam- Akorful",
       "venue": "303",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "GE 354",
-      "courseName": "",
+      "courseName": "Satellite Surveying",
       "lecturer": "SA Andam- Akorful",
       "venue": "303",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "GE 354",
-      "courseName": "",
+      "courseName": "Satellite Surveying",
       "lecturer": "SA Andam- Akorful",
       "venue": "LT",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "GE 354",
-      "courseName": "",
+      "courseName": "Satellite Surveying",
       "lecturer": "SA Andam- Akorful",
       "venue": "LT",
       "day": "Monday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "GE 362",
-      "courseName": "",
+      "courseName": "Principles of GIS",
       "lecturer": "E. K. Forkuo/ E.V.S. Kwarteng",
       "venue": "GIS LAB",
       "day": "Monday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "GE 362",
-      "courseName": "",
+      "courseName": "Principles of GIS",
       "lecturer": "E. K. Forkuo/ E.V.S. Kwarteng",
       "venue": "GIS LAB",
       "day": "Monday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "GE 362",
-      "courseName": "",
+      "courseName": "Principles of GIS",
       "lecturer": "E. K. Forkuo/ E.V.S. Kwarteng",
       "venue": "GIS LAB",
       "day": "Monday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "GE 362",
-      "courseName": "",
+      "courseName": "Principles of GIS",
       "lecturer": "E. K. Forkuo/ E.V.S. Kwarteng",
       "venue": "GIS LAB",
       "day": "Monday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "CE 368",
-      "courseName": "",
+      "courseName": "Highway Engineering",
       "lecturer": "D. A. Obeng/A. Ababio-Donkor",
       "venue": "A110",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "CE 368",
-      "courseName": "",
+      "courseName": "Highway Engineering",
       "lecturer": "D. A. Obeng/A. Ababio-Donkor",
       "venue": "A110",
       "day": "Tuesday",
@@ -233,7 +233,7 @@
     },
     {
       "courseCode": "GE 372",
-      "courseName": "",
+      "courseName": "Analysis of Errors",
       "lecturer": "C. Fosu/S. Osah",
       "venue": "PB020",
       "day": "Thursday",
@@ -242,7 +242,7 @@
     },
     {
       "courseCode": "GE 372",
-      "courseName": "",
+      "courseName": "Analysis of Errors",
       "lecturer": "C. Fosu/S. Osah",
       "venue": "PB020",
       "day": "Thursday",
@@ -251,7 +251,7 @@
     },
     {
       "courseCode": "GE 354",
-      "courseName": "",
+      "courseName": "Satellite Surveying",
       "lecturer": "SA Andam- Akorful",
       "venue": "PB020",
       "day": "Thursday",
@@ -260,7 +260,7 @@
     },
     {
       "courseCode": "GE 354",
-      "courseName": "",
+      "courseName": "Satellite Surveying",
       "lecturer": "SA Andam- Akorful",
       "venue": "PB020",
       "day": "Thursday",
@@ -269,7 +269,7 @@
     },
     {
       "courseCode": "CE 368",
-      "courseName": "",
+      "courseName": "Highway Engineering",
       "lecturer": "D. A. Obeng/A. Ababio-Donkor",
       "venue": "VCR",
       "day": "Friday",
@@ -278,7 +278,7 @@
     },
     {
       "courseCode": "GE 372",
-      "courseName": "",
+      "courseName": "Analysis of Errors",
       "lecturer": "C. Fosu/S. Osah",
       "venue": "VCR",
       "day": "Friday",
@@ -287,7 +287,7 @@
     },
     {
       "courseCode": "GE 372",
-      "courseName": "",
+      "courseName": "Analysis of Errors",
       "lecturer": "C. Fosu/S. Osah",
       "venue": "PB020",
       "day": "Friday",
@@ -296,7 +296,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "H.Osei-Danso",
       "venue": "ENG AUDIT",
       "day": "Friday",
@@ -305,7 +305,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "H.Osei-Danso",
       "venue": "ENG AUDIT",
       "day": "Friday",
@@ -314,7 +314,7 @@
     },
     {
       "courseCode": "PL 252",
-      "courseName": "",
+      "courseName": "Planning the Physical Environment",
       "lecturer": "P. A. Anokye",
       "venue": "PB201",
       "day": "Friday",
@@ -323,7 +323,7 @@
     },
     {
       "courseCode": "PL 252",
-      "courseName": "",
+      "courseName": "Planning the Physical Environment",
       "lecturer": "P. A. Anokye",
       "venue": "PB201",
       "day": "Friday",
