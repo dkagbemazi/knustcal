@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "AME 496",
-      "courseName": "",
+      "courseName": "Vehicle Maintenance and Regulation",
       "lecturer": "S. A. Frimpong",
       "venue": "ROOM B",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "AME 496",
-      "courseName": "",
+      "courseName": "Vehicle Maintenance and Regulation",
       "lecturer": "S. A. Frimpong",
       "venue": "ROOM B",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "AME 476",
-      "courseName": "",
+      "courseName": "Modern Automobile Technology",
       "lecturer": "G. K. K. Ayetor",
       "venue": "ROOM B",
       "day": "Tuesday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "AME 476",
-      "courseName": "",
+      "courseName": "Modern Automobile Technology",
       "lecturer": "G. K. K. Ayetor",
       "venue": "ROOM B",
       "day": "Tuesday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "AME 476",
-      "courseName": "",
+      "courseName": "Modern Automobile Technology",
       "lecturer": "G. K. K. Ayetor",
       "venue": "ROOM B",
       "day": "Tuesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "AME 496",
-      "courseName": "",
+      "courseName": "Vehicle Maintenance and Regulation",
       "lecturer": "S. A. Frimpong",
       "venue": "ROOM A",
       "day": "Wednesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "ME 456",
-      "courseName": "",
+      "courseName": "Introduction to Finite Element",
       "lecturer": "P. Y. Andoh",
       "venue": "NEB-FF2",
       "day": "Thursday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "ME 456",
-      "courseName": "",
+      "courseName": "Introduction to Finite Element",
       "lecturer": "P. Y. Andoh",
       "venue": "NEB-FF2",
       "day": "Thursday",

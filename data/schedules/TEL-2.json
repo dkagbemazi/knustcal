@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "TE 258",
-      "courseName": "",
+      "courseName": "Microprocessors",
       "lecturer": "J. O. Agyemang",
       "venue": "VSLA",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "TE 258",
-      "courseName": "",
+      "courseName": "Microprocessors",
       "lecturer": "J. O. Agyemang",
       "venue": "VSLA",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "TE 254",
-      "courseName": "",
+      "courseName": "Electromagnetic Field Theory",
       "lecturer": "K. Oteng Gyasi",
       "venue": "VSLA",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "TE 254",
-      "courseName": "",
+      "courseName": "Electromagnetic Field Theory",
       "lecturer": "K. Oteng Gyasi",
       "venue": "VSLA",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "F. A. Wireko",
       "venue": "FOSS B4",
       "day": "Tuesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "F. A. Wireko",
       "venue": "FOSS B4",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "TE 254",
-      "courseName": "",
+      "courseName": "Electromagnetic Field Theory",
       "lecturer": "K. Oteng Gyasi",
       "venue": "PB014",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "R. E. Eghan",
       "venue": "NEB-GF",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "R. E. Eghan",
       "venue": "NEB-GF",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "F. A. Wireko",
       "venue": "NEB-SF",
       "day": "Thursday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "F. A. Wireko",
       "venue": "NEB-SF",
       "day": "Thursday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "C. Boakye Agyemang",
       "venue": "FOSS B6",
       "day": "Thursday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "C. Boakye Agyemang",
       "venue": "FOSS B6",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "TE 256",
-      "courseName": "",
+      "courseName": "Communication Circuits",
       "lecturer": "A.-R Ahmed",
       "venue": "PB020",
       "day": "Friday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "TE 256",
-      "courseName": "",
+      "courseName": "Communication Circuits",
       "lecturer": "A.-R Ahmed",
       "venue": "PB020",
       "day": "Friday",

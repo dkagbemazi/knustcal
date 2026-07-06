@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "J.K.K. Asamoah",
       "venue": "PB201",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "J.K.K. Asamoah",
       "venue": "PB201",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "METE 254",
-      "courseName": "",
+      "courseName": "Ore Beneficiation",
       "lecturer": "B. Koomson",
       "venue": "304",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "METE 254",
-      "courseName": "",
+      "courseName": "Ore Beneficiation",
       "lecturer": "B. Koomson",
       "venue": "304",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "MSE 260",
-      "courseName": "",
+      "courseName": "Phase Transformations",
       "lecturer": "E. Gikunoo",
       "venue": "PB201",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "MSE 260",
-      "courseName": "",
+      "courseName": "Phase Transformations",
       "lecturer": "E. Gikunoo",
       "venue": "PB201",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "METE 252",
-      "courseName": "",
+      "courseName": "Metallurgical Rate Processes/surface Phenomena",
       "lecturer": "P. Aggrey",
       "venue": "ROOM A",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "METE 252",
-      "courseName": "",
+      "courseName": "Metallurgical Rate Processes/surface Phenomena",
       "lecturer": "P. Aggrey",
       "venue": "ROOM A",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "MSE 252",
-      "courseName": "",
+      "courseName": "Heat and Mass Transport",
       "lecturer": "F.O Agyemang",
       "venue": "A110",
       "day": "Tuesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "METE 254",
-      "courseName": "",
+      "courseName": "Ore Beneficiation",
       "lecturer": "B. Koomson",
       "venue": "PB012",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "METE 254",
-      "courseName": "",
+      "courseName": "Ore Beneficiation",
       "lecturer": "B. Koomson",
       "venue": "PB012",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "METE 256",
-      "courseName": "",
+      "courseName": "Assaying",
       "lecturer": "B. Koomson",
       "venue": "PB012",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "METE 256",
-      "courseName": "",
+      "courseName": "Assaying",
       "lecturer": "B. Koomson",
       "venue": "PB012",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "METE 252",
-      "courseName": "",
+      "courseName": "Metallurgical Rate Processes/surface Phenomena",
       "lecturer": "P. Aggrey",
       "venue": "VCR",
       "day": "Thursday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "MSE 252",
-      "courseName": "",
+      "courseName": "Heat and Mass Transport",
       "lecturer": "F.O Agyemang",
       "venue": "PB001",
       "day": "Thursday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "MSE 252",
-      "courseName": "",
+      "courseName": "Heat and Mass Transport",
       "lecturer": "F.O Agyemang",
       "venue": "PB001",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "J.K.K. Asamoah",
       "venue": "PB001",
       "day": "Friday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "J.K.K. Asamoah",
       "venue": "PB001",
       "day": "Friday",

@@ -3,6 +3,7 @@
 import { useMemo } from "react";
 import { Course } from "@/lib/types";
 import {
+  clashKey,
   fmtDuration,
   fmtTime,
   groupConsecutive,
@@ -14,9 +15,11 @@ import { Icon } from "./Icon";
 export default function Agenda({
   courses,
   onCourseClick,
+  clashKeys,
 }: {
   courses: Course[];
   onCourseClick?: (c: Course) => void;
+  clashKeys?: Set<string>;
 }) {
   const sorted = useMemo(() => groupConsecutive(courses), [courses]);
 
@@ -41,7 +44,11 @@ export default function Agenda({
           <div>{fmtTime(c.startTime)}</div>
           <div className="end">{fmtTime(c.endTime)}</div>
         </div>
-        <CourseChip course={c} onClick={() => onCourseClick?.(c)} />
+        <CourseChip
+          course={c}
+          onClick={() => onCourseClick?.(c)}
+          clash={clashKeys?.has(clashKey(c)) ?? false}
+        />
       </div>
     );
     const next = sorted[i + 1];

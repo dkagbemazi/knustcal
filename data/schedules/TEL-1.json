@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "EE 152",
-      "courseName": "",
+      "courseName": "Basic Electronics",
       "lecturer": "E.A. Affum",
       "venue": "PB201",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "EE 152",
-      "courseName": "",
+      "courseName": "Basic Electronics",
       "lecturer": "E.A. Affum",
       "venue": "PB201",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "ENGL 158",
-      "courseName": "",
+      "courseName": "Communication Skills II",
       "lecturer": "Alhassan",
       "venue": "ENG AUDIT",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "ENGL 158",
-      "courseName": "",
+      "courseName": "Communication Skills II",
       "lecturer": "Alhassan",
       "venue": "ENG AUDIT",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "EE 152",
-      "courseName": "",
+      "courseName": "Basic Electronics",
       "lecturer": "E.A. Affum",
       "venue": "LAB",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "EE 188",
-      "courseName": "",
+      "courseName": "Electrical Measurement and Instrumentation",
       "lecturer": "K.S.O Kwakye",
       "venue": "PB008",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "EE 188",
-      "courseName": "",
+      "courseName": "Electrical Measurement and Instrumentation",
       "lecturer": "K.S.O Kwakye",
       "venue": "PB008",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "TE 156",
-      "courseName": "",
+      "courseName": "Introduction to Communication Networks",
       "lecturer": "J.O. Agyemang",
       "venue": "PB201",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "TE 156",
-      "courseName": "",
+      "courseName": "Introduction to Communication Networks",
       "lecturer": "J.O. Agyemang",
       "venue": "PB201",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "MATH 152 A",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "E. ABEKAH",
       "venue": "PB201",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "MATH 152 A",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "E. ABEKAH",
       "venue": "PB201",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "EE 188",
-      "courseName": "",
+      "courseName": "Electrical Measurement and Instrumentation",
       "lecturer": "K.S.O Kwakye",
       "venue": "NEB-FF2",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "PSYC 154",
-      "courseName": "",
+      "courseName": "Introduction to Psychology",
       "lecturer": "E.A.S Fordjour",
       "venue": "LT",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "PSYC 154",
-      "courseName": "",
+      "courseName": "Introduction to Psychology",
       "lecturer": "E.A.S Fordjour",
       "venue": "LT",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "MATH 152 B",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "E. ABEKAH",
       "venue": "PB001",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "MATH 152 B",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "E. ABEKAH",
       "venue": "PB001",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "TE 152",
-      "courseName": "",
+      "courseName": "Engineering Research and Technical Report Writing",
       "lecturer": "K.S.O.Kwakye",
       "venue": "LT",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "TE 152",
-      "courseName": "",
+      "courseName": "Engineering Research and Technical Report Writing",
       "lecturer": "K.S.O.Kwakye",
       "venue": "LT",
       "day": "Wednesday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "TE 158",
-      "courseName": "",
+      "courseName": "Introduction to Programming - I",
       "lecturer": "J.O. Agyemang",
       "venue": "PB001",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "TE 158",
-      "courseName": "",
+      "courseName": "Introduction to Programming - I",
       "lecturer": "J.O. Agyemang",
       "venue": "PB001",
       "day": "Thursday",

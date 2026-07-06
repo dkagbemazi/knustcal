@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "GE 282",
-      "courseName": "",
+      "courseName": "Large Scale Surveying",
       "lecturer": "I. Dadzie",
       "venue": "PRACTICALS",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "GE 282",
-      "courseName": "",
+      "courseName": "Large Scale Surveying",
       "lecturer": "I. Dadzie",
       "venue": "PRACTICALS",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "GE 282",
-      "courseName": "",
+      "courseName": "Large Scale Surveying",
       "lecturer": "I. Dadzie",
       "venue": "PRACTICALS",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "GE 282",
-      "courseName": "",
+      "courseName": "Large Scale Surveying",
       "lecturer": "I. Dadzie",
       "venue": "PRACTICALS",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "F. A. Wireko",
       "venue": "NEB-SF",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "F. A. Wireko",
       "venue": "NEB-SF",
       "day": "Monday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "GED 262",
-      "courseName": "",
+      "courseName": "Introduction to Soil Mechanics",
       "lecturer": "A. C. Amenuvor",
       "venue": "PB214",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "GED 262",
-      "courseName": "",
+      "courseName": "Introduction to Soil Mechanics",
       "lecturer": "A. C. Amenuvor",
       "venue": "PB214",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "GED 258",
-      "courseName": "",
+      "courseName": "Optical Mineralogy",
       "lecturer": "M. C. Wilson",
       "venue": "303",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "GED 258",
-      "courseName": "",
+      "courseName": "Optical Mineralogy",
       "lecturer": "M. C. Wilson",
       "venue": "303",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "GED 254",
-      "courseName": "",
+      "courseName": "Rock Engineering",
       "lecturer": "S. S. R. Gidigasu",
       "venue": "303",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "GED 254",
-      "courseName": "",
+      "courseName": "Rock Engineering",
       "lecturer": "S. S. R. Gidigasu",
       "venue": "303",
       "day": "Tuesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "GE 282",
-      "courseName": "",
+      "courseName": "Large Scale Surveying",
       "lecturer": "I. Dadzie",
       "venue": "303",
       "day": "Tuesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "GE 282",
-      "courseName": "",
+      "courseName": "Large Scale Surveying",
       "lecturer": "I. Dadzie",
       "venue": "303",
       "day": "Tuesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "F. A. Wireko",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "F. A. Wireko",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "GED 252",
-      "courseName": "",
+      "courseName": "Stratigraphy",
       "lecturer": "G. C. Amedjoe/P.",
       "venue": "PB001",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "GED 252",
-      "courseName": "",
+      "courseName": "Stratigraphy",
       "lecturer": "G. C. Amedjoe/P.",
       "venue": "PB001",
       "day": "Wednesday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "GED 254",
-      "courseName": "",
+      "courseName": "Rock Engineering",
       "lecturer": "S. S. R. Gidigasu",
       "venue": "LAB",
       "day": "Wednesday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "GED 254",
-      "courseName": "",
+      "courseName": "Rock Engineering",
       "lecturer": "S. S. R. Gidigasu",
       "venue": "LAB",
       "day": "Wednesday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "CE 256",
-      "courseName": "",
+      "courseName": "Fluid Mechanics",
       "lecturer": "G. K. Anornu",
       "venue": "FOSS B3",
       "day": "Wednesday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "CE 256",
-      "courseName": "",
+      "courseName": "Fluid Mechanics",
       "lecturer": "G. K. Anornu",
       "venue": "FOSS B3",
       "day": "Wednesday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "GED 258",
-      "courseName": "",
+      "courseName": "Optical Mineralogy",
       "lecturer": "M. C. Wilson",
       "venue": "PRACTICALS",
       "day": "Thursday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "GED 258",
-      "courseName": "",
+      "courseName": "Optical Mineralogy",
       "lecturer": "M. C. Wilson",
       "venue": "PRACTICALS",
       "day": "Thursday",
@@ -224,7 +224,7 @@
     },
     {
       "courseCode": "GED 252",
-      "courseName": "",
+      "courseName": "Stratigraphy",
       "lecturer": "G. C. Amedjoe/P.",
       "venue": "PB214",
       "day": "Thursday",
@@ -233,7 +233,7 @@
     },
     {
       "courseCode": "GED 252",
-      "courseName": "",
+      "courseName": "Stratigraphy",
       "lecturer": "G. C. Amedjoe/P.",
       "venue": "PB214",
       "day": "Thursday",
@@ -242,7 +242,7 @@
     },
     {
       "courseCode": "GED 262",
-      "courseName": "",
+      "courseName": "Introduction to Soil Mechanics",
       "lecturer": "A. C. Amenuvor",
       "venue": "LAB",
       "day": "Friday",
@@ -251,7 +251,7 @@
     },
     {
       "courseCode": "GED 262",
-      "courseName": "",
+      "courseName": "Introduction to Soil Mechanics",
       "lecturer": "A. C. Amenuvor",
       "venue": "LAB",
       "day": "Friday",
@@ -260,7 +260,7 @@
     },
     {
       "courseCode": "GED 262",
-      "courseName": "",
+      "courseName": "Introduction to Soil Mechanics",
       "lecturer": "A. C. Amenuvor",
       "venue": "LAB",
       "day": "Friday",
@@ -269,7 +269,7 @@
     },
     {
       "courseCode": "GED 258",
-      "courseName": "",
+      "courseName": "Optical Mineralogy",
       "lecturer": "M. C. Wilson",
       "venue": "PRACTICALS",
       "day": "Friday",
@@ -278,7 +278,7 @@
     },
     {
       "courseCode": "GED 258",
-      "courseName": "",
+      "courseName": "Optical Mineralogy",
       "lecturer": "M. C. Wilson",
       "venue": "PRACTICALS",
       "day": "Friday",
@@ -287,7 +287,7 @@
     },
     {
       "courseCode": "GED 258",
-      "courseName": "",
+      "courseName": "Optical Mineralogy",
       "lecturer": "M. C. Wilson",
       "venue": "PRACTICALS",
       "day": "Friday",
@@ -296,7 +296,7 @@
     },
     {
       "courseCode": "CE 256",
-      "courseName": "",
+      "courseName": "Fluid Mechanics",
       "lecturer": "G. K. Anornu",
       "venue": "LAB",
       "day": "Friday",
@@ -305,7 +305,7 @@
     },
     {
       "courseCode": "CE 256",
-      "courseName": "",
+      "courseName": "Fluid Mechanics",
       "lecturer": "G. K. Anornu",
       "venue": "LAB",
       "day": "Friday",

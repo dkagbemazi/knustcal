@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "ME 494",
-      "courseName": "",
+      "courseName": "Maintenance Engineering",
       "lecturer": "P.O. Tawiah",
       "venue": "ENG AUDIT",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "ME 494",
-      "courseName": "",
+      "courseName": "Maintenance Engineering",
       "lecturer": "P.O. Tawiah",
       "venue": "ENG AUDIT",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "ME 472",
-      "courseName": "",
+      "courseName": "Machine Shop and Factory Design",
       "lecturer": "G.Y Obeng",
       "venue": "VCR",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "ME 472",
-      "courseName": "",
+      "courseName": "Machine Shop and Factory Design",
       "lecturer": "G.Y Obeng",
       "venue": "VCR",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "ME 472",
-      "courseName": "",
+      "courseName": "Machine Shop and Factory Design",
       "lecturer": "G.Y Obeng",
       "venue": "VCR",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "ME 452",
-      "courseName": "",
+      "courseName": "Fluid Machinery",
       "lecturer": "R. Opoku",
       "venue": "NEB-FF1",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "ME 478",
-      "courseName": "",
+      "courseName": "Production Engineering II",
       "lecturer": "G.Y Obeng",
       "venue": "PB212",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "ME 482",
-      "courseName": "",
+      "courseName": "Mechanical Engineering Materials III",
       "lecturer": "S.M. Sackey",
       "venue": "ECR",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "ME 482",
-      "courseName": "",
+      "courseName": "Mechanical Engineering Materials III",
       "lecturer": "S.M. Sackey",
       "venue": "ECR",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "ME 468",
-      "courseName": "",
+      "courseName": "Internal Combustion Engines",
       "lecturer": "F. K. Forson",
       "venue": "PB020",
       "day": "Tuesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "ME 468",
-      "courseName": "",
+      "courseName": "Internal Combustion Engines",
       "lecturer": "F. K. Forson",
       "venue": "PB020",
       "day": "Tuesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "ME 494",
-      "courseName": "",
+      "courseName": "Maintenance Engineering",
       "lecturer": "P.O. Tawiah",
       "venue": "A110",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "ME 478",
-      "courseName": "",
+      "courseName": "Production Engineering II",
       "lecturer": "G.Y Obeng",
       "venue": "NEB-FF1",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "ME 478",
-      "courseName": "",
+      "courseName": "Production Engineering II",
       "lecturer": "G.Y Obeng",
       "venue": "NEB-FF1",
       "day": "Wednesday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "ME 452",
-      "courseName": "",
+      "courseName": "Fluid Machinery",
       "lecturer": "R. Opoku",
       "venue": "PB008",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "ME 452",
-      "courseName": "",
+      "courseName": "Fluid Machinery",
       "lecturer": "R. Opoku",
       "venue": "PB008",
       "day": "Thursday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "ME 468",
-      "courseName": "",
+      "courseName": "Internal Combustion Engines",
       "lecturer": "F. K. Forson",
       "venue": "PB014",
       "day": "Thursday",

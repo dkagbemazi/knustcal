@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "EE 368",
-      "courseName": "",
+      "courseName": "Power Systems Analysis",
       "lecturer": "E. Twumasi",
       "venue": "ENG AUDIT",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "EE 368",
-      "courseName": "",
+      "courseName": "Power Systems Analysis",
       "lecturer": "E. Twumasi",
       "venue": "ENG AUDIT",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "TE 384",
-      "courseName": "",
+      "courseName": "Switching Engineering in Communication",
       "lecturer": "K.O.-B. Obour Agyekum",
       "venue": "ECR",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "TE 384",
-      "courseName": "",
+      "courseName": "Switching Engineering in Communication",
       "lecturer": "K.O.-B. Obour Agyekum",
       "venue": "ECR",
       "day": "Monday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "EE 360",
-      "courseName": "",
+      "courseName": "High Voltage Engineering",
       "lecturer": "P. Asigri",
       "venue": "NEB-FF1",
       "day": "Monday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "EE 360",
-      "courseName": "",
+      "courseName": "High Voltage Engineering",
       "lecturer": "P. Asigri",
       "venue": "NEB-FF1",
       "day": "Monday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "EE 366",
-      "courseName": "",
+      "courseName": "Power Electronics",
       "lecturer": "F.B. Effah",
       "venue": "FOSS B4",
       "day": "Tuesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "EE 368",
-      "courseName": "",
+      "courseName": "Power Systems Analysis",
       "lecturer": "E. Twumasi",
       "venue": "NEB-TF",
       "day": "Tuesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "TE 384",
-      "courseName": "",
+      "courseName": "Switching Engineering in Communication",
       "lecturer": "K.O.-B. Obour Agyekum",
       "venue": "NEB-GF",
       "day": "Tuesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "EE 366",
-      "courseName": "",
+      "courseName": "Power Electronics",
       "lecturer": "F.B. Effah",
       "venue": "PB214",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "EE 366",
-      "courseName": "",
+      "courseName": "Power Electronics",
       "lecturer": "F.B. Effah",
       "venue": "PB214",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "TE 372",
-      "courseName": "",
+      "courseName": "Engineering Project Design and Management",
       "lecturer": "S.M. Ellis",
       "venue": "NEB-TF",
       "day": "Wednesday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "COE 372",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K.O. Boateng",
       "venue": "NEB-TF",
       "day": "Wednesday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "COE 372",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K.O. Boateng",
       "venue": "NEB-TF",
       "day": "Wednesday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "COE 372(P)",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K. O. Boateng",
       "venue": "N1",
       "day": "Thursday",
@@ -224,7 +224,7 @@
     },
     {
       "courseCode": "COE 372(P)",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K. O. Boateng",
       "venue": "N1",
       "day": "Thursday",
@@ -233,7 +233,7 @@
     },
     {
       "courseCode": "COE 372(P)",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K. O. Boateng",
       "venue": "N1",
       "day": "Thursday",
@@ -242,7 +242,7 @@
     },
     {
       "courseCode": "EE 360",
-      "courseName": "",
+      "courseName": "High Voltage Engineering",
       "lecturer": "P. Asigri",
       "venue": "PB014",
       "day": "Thursday",
@@ -251,7 +251,7 @@
     },
     {
       "courseCode": "EE 362",
-      "courseName": "",
+      "courseName": "Substations and Transmission Line Design",
       "lecturer": "E. K. Anto",
       "venue": "NEB-FF1",
       "day": "Thursday",
@@ -260,7 +260,7 @@
     },
     {
       "courseCode": "EE 362",
-      "courseName": "",
+      "courseName": "Substations and Transmission Line Design",
       "lecturer": "E. K. Anto",
       "venue": "NEB-FF1",
       "day": "Thursday",
@@ -269,7 +269,7 @@
     },
     {
       "courseCode": "EE 360",
-      "courseName": "",
+      "courseName": "High Voltage Engineering",
       "lecturer": "P. Asigri",
       "venue": "NEB-FF1",
       "day": "Friday",
@@ -278,7 +278,7 @@
     },
     {
       "courseCode": "TE 372",
-      "courseName": "",
+      "courseName": "Engineering Project Design and Management",
       "lecturer": "S.M. Ellis",
       "venue": "NEB-SF",
       "day": "Friday",
@@ -287,7 +287,7 @@
     },
     {
       "courseCode": "TE 372",
-      "courseName": "",
+      "courseName": "Engineering Project Design and Management",
       "lecturer": "S.M. Ellis",
       "venue": "NEB-SF",
       "day": "Friday",
@@ -296,7 +296,7 @@
     },
     {
       "courseCode": "EE 362",
-      "courseName": "",
+      "courseName": "Substations and Transmission Line Design",
       "lecturer": "E. K. Anto",
       "venue": "NEB-GF",
       "day": "Friday",
@@ -305,7 +305,7 @@
     },
     {
       "courseCode": "COE 372",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K.O. Boateng",
       "venue": "NEB-TF",
       "day": "Friday",
@@ -314,7 +314,7 @@
     },
     {
       "courseCode": "COE 372",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K.O. Boateng",
       "venue": "NEB-TF",
       "day": "Friday",

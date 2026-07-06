@@ -132,6 +132,34 @@ export function totalClasses(courses: Course[]): number {
   return Object.values(counts).reduce((a, b) => a + b, 0);
 }
 
+export function clashKey(c: Course): string {
+  return `${c.day}|${c.courseCode}|${c.startTime}`;
+}
+
+// Find overlapping class blocks (same day, time ranges intersect), computed
+// on grouped blocks so back-to-back periods of one course never self-clash.
+// Returns the clashKey of every block involved in at least one overlap.
+export function findClashKeys(courses: Course[]): Set<string> {
+  const keys = new Set<string>();
+  for (const day of DAYS) {
+    const blocks = groupConsecutive(courses.filter((c) => c.day === day));
+    for (let i = 0; i < blocks.length; i++) {
+      for (let j = i + 1; j < blocks.length; j++) {
+        const a = blocks[i];
+        const b = blocks[j];
+        if (
+          toMinutes(a.startTime) < toMinutes(b.endTime) &&
+          toMinutes(b.startTime) < toMinutes(a.endTime)
+        ) {
+          keys.add(clashKey(a));
+          keys.add(clashKey(b));
+        }
+      }
+    }
+  }
+  return keys;
+}
+
 export type EnrichedCourse = Course & { _when?: string };
 
 export function findCurrentClass(courses: Course[], now: Date = new Date()): Course | null {

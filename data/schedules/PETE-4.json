@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "PE 458",
-      "courseName": "",
+      "courseName": "Oilfield Geolchemistry",
       "lecturer": "C.D. Adenutsi",
       "venue": "NEB-FF2",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "PE 458",
-      "courseName": "",
+      "courseName": "Oilfield Geolchemistry",
       "lecturer": "C.D. Adenutsi",
       "venue": "NEB-FF2",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "PE 464",
-      "courseName": "",
+      "courseName": "Refining Process Technology",
       "lecturer": "E. Kwao-Boateng",
       "venue": "PB020",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "PE 464",
-      "courseName": "",
+      "courseName": "Refining Process Technology",
       "lecturer": "E. Kwao-Boateng",
       "venue": "PB020",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "PE 472",
-      "courseName": "",
+      "courseName": "Natural Gas Engineering II",
       "lecturer": "K. Sarkodie",
       "venue": "PB008",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "PE 472",
-      "courseName": "",
+      "courseName": "Natural Gas Engineering II",
       "lecturer": "K. Sarkodie",
       "venue": "PB008",
       "day": "Monday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "PE 474",
-      "courseName": "",
+      "courseName": "Pipeline Engineering",
       "lecturer": "S. Adjei",
       "venue": "304",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "PE 474",
-      "courseName": "",
+      "courseName": "Pipeline Engineering",
       "lecturer": "S. Adjei",
       "venue": "304",
       "day": "Tuesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "PE 466",
-      "courseName": "",
+      "courseName": "Fundamentals of Petroleum Law",
       "lecturer": "E. K. Amoah",
       "venue": "PB001",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "PE 466",
-      "courseName": "",
+      "courseName": "Fundamentals of Petroleum Law",
       "lecturer": "E. K. Amoah",
       "venue": "PB001",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "PE 456",
-      "courseName": "",
+      "courseName": "Well Completion and Stimulation",
       "lecturer": "S. Erzuah",
       "venue": "PB208",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "PE 456",
-      "courseName": "",
+      "courseName": "Well Completion and Stimulation",
       "lecturer": "S. Erzuah",
       "venue": "PB208",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "PE 452",
-      "courseName": "",
+      "courseName": "Petroleum Project Evaluation",
       "lecturer": "K. Sarkodie",
       "venue": "A110",
       "day": "Thursday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "PE 452",
-      "courseName": "",
+      "courseName": "Petroleum Project Evaluation",
       "lecturer": "K. Sarkodie",
       "venue": "A110",
       "day": "Thursday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "PE 468",
-      "courseName": "",
+      "courseName": "Petroleum Business: Structures, Logistics",
       "lecturer": "J. A. Quaye",
       "venue": "PB212",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "PE 468",
-      "courseName": "",
+      "courseName": "Petroleum Business: Structures, Logistics",
       "lecturer": "J. A. Quaye",
       "venue": "PB212",
       "day": "Thursday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "PE 476",
-      "courseName": "",
+      "courseName": "Energy and Climate Change",
       "lecturer": "Y. A. Sokama- Neuyam",
       "venue": "A110",
       "day": "Friday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "PE 476",
-      "courseName": "",
+      "courseName": "Energy and Climate Change",
       "lecturer": "Y. A. Sokama- Neuyam",
       "venue": "A110",
       "day": "Friday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "PE 452",
-      "courseName": "",
+      "courseName": "Petroleum Project Evaluation",
       "lecturer": "K. Sarkodie",
       "venue": "PB012",
       "day": "Friday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "PE 450",
-      "courseName": "",
+      "courseName": "Reservoir Recovery Techniques",
       "lecturer": "C .D. Adenutsi",
       "venue": "PB020",
       "day": "Friday",
@@ -224,7 +224,7 @@
     },
     {
       "courseCode": "PE 450",
-      "courseName": "",
+      "courseName": "Reservoir Recovery Techniques",
       "lecturer": "C .D. Adenutsi",
       "venue": "PB020",
       "day": "Friday",

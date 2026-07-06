@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "COE 486",
-      "courseName": "",
+      "courseName": "VLSI Circuit Design",
       "lecturer": "A.S. Agbemenu",
       "venue": "ECR",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "COE 486",
-      "courseName": "",
+      "courseName": "VLSI Circuit Design",
       "lecturer": "A.S. Agbemenu",
       "venue": "ECR",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "COE 486",
-      "courseName": "",
+      "courseName": "VLSI Circuit Design",
       "lecturer": "A.S. Agbemenu",
       "venue": "NEB-FF2",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "TE 472",
-      "courseName": "",
+      "courseName": "Mobile and Satellite Communication System",
       "lecturer": "J. D. Gadze",
       "venue": "NEB-FF2",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "TE 472",
-      "courseName": "",
+      "courseName": "Mobile and Satellite Communication System",
       "lecturer": "J. D. Gadze",
       "venue": "NEB-FF2",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "EE 466",
-      "courseName": "",
+      "courseName": "Power Systems Planning and Optimization",
       "lecturer": "E. K. Anto",
       "venue": "206",
       "day": "Monday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "EE 466",
-      "courseName": "",
+      "courseName": "Power Systems Planning and Optimization",
       "lecturer": "E. K. Anto",
       "venue": "206",
       "day": "Monday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "TE 472",
-      "courseName": "",
+      "courseName": "Mobile and Satellite Communication System",
       "lecturer": "J. D. Gadze",
       "venue": "PB212",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "EE 466",
-      "courseName": "",
+      "courseName": "Power Systems Planning and Optimization",
       "lecturer": "E. K. Anto",
       "venue": "PB212",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "EE 472",
-      "courseName": "",
+      "courseName": "Digital Signal Processing",
       "lecturer": "J. J. Kponyo",
       "venue": "PB020",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "EE 472",
-      "courseName": "",
+      "courseName": "Digital Signal Processing",
       "lecturer": "J. J. Kponyo",
       "venue": "PB020",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "EE 472",
-      "courseName": "",
+      "courseName": "Digital Signal Processing",
       "lecturer": "J. J. Kponyo",
       "venue": "VSLA",
       "day": "Thursday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "EE 462",
-      "courseName": "",
+      "courseName": "Electric Drives",
       "lecturer": "F.B. Effah",
       "venue": "PB014",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "EE 462",
-      "courseName": "",
+      "courseName": "Electric Drives",
       "lecturer": "F.B. Effah",
       "venue": "PB014",
       "day": "Thursday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "COE 486",
-      "courseName": "",
+      "courseName": "VLSI Circuit Design",
       "lecturer": "A.S. Agbemenu",
       "venue": "LAB",
       "day": "Thursday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "COE 486",
-      "courseName": "",
+      "courseName": "VLSI Circuit Design",
       "lecturer": "A.S. Agbemenu",
       "venue": "LAB",
       "day": "Thursday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "EE 462",
-      "courseName": "",
+      "courseName": "Electric Drives",
       "lecturer": "F.B. Effah",
       "venue": "PB014",
       "day": "Friday",

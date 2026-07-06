@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "EE 152",
-      "courseName": "",
+      "courseName": "Basic Electronics",
       "lecturer": "D. Kwegyir",
       "venue": "LAB",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "CE 156",
-      "courseName": "",
+      "courseName": "Elementary Fluids Mechanics",
       "lecturer": "C. Gyamfi/S.N. Odai",
       "venue": "NEB-FF1",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "CE 156",
-      "courseName": "",
+      "courseName": "Elementary Fluids Mechanics",
       "lecturer": "C. Gyamfi/S.N. Odai",
       "venue": "NEB-FF1",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "MATH 152 A",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "J. Ezearn",
       "venue": "NEB-FF1",
       "day": "Tuesday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "MATH 152 A",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "J. Ezearn",
       "venue": "NEB-FF1",
       "day": "Tuesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "ARC 156",
-      "courseName": "",
+      "courseName": "Introduction to Lighting and Acoustics",
       "lecturer": "S. A. Abanyie",
       "venue": "ROOM A",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "ARC 156",
-      "courseName": "",
+      "courseName": "Introduction to Lighting and Acoustics",
       "lecturer": "S. A. Abanyie",
       "venue": "ROOM A",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "ENGL 158",
-      "courseName": "",
+      "courseName": "Communication Skills II",
       "lecturer": "P. G. Asamoah",
       "venue": "ENG AUDIT",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "ENGL 158",
-      "courseName": "",
+      "courseName": "Communication Skills II",
       "lecturer": "P. G. Asamoah",
       "venue": "ENG AUDIT",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "CE 154",
-      "courseName": "",
+      "courseName": "Properties of Civil Engineering Material",
       "lecturer": "C.K. Kankam/E. Amponsah",
       "venue": "NEB-FF1",
       "day": "Wednesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "CE 154",
-      "courseName": "",
+      "courseName": "Properties of Civil Engineering Material",
       "lecturer": "C.K. Kankam/E. Amponsah",
       "venue": "NEB-FF1",
       "day": "Wednesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "CE 154",
-      "courseName": "",
+      "courseName": "Properties of Civil Engineering Material",
       "lecturer": "C.K. Kankam/E. Amponsah",
       "venue": "LAB",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "CE 154",
-      "courseName": "",
+      "courseName": "Properties of Civil Engineering Material",
       "lecturer": "C.K. Kankam/E. Amponsah",
       "venue": "LAB",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "CE 156",
-      "courseName": "",
+      "courseName": "Elementary Fluids Mechanics",
       "lecturer": "C. Gyamfi/S.N. Odai",
       "venue": "LAB",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "CE 156",
-      "courseName": "",
+      "courseName": "Elementary Fluids Mechanics",
       "lecturer": "C. Gyamfi/S.N. Odai",
       "venue": "LAB",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "C. Boakye- Agyemang",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "C. Boakye- Agyemang",
       "venue": "ENG AUDIT",
       "day": "Wednesday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "EE 152",
-      "courseName": "",
+      "courseName": "Basic Electronics",
       "lecturer": "D. Kwegyir",
       "venue": "NEB-TF",
       "day": "Thursday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "EE 152",
-      "courseName": "",
+      "courseName": "Basic Electronics",
       "lecturer": "D. Kwegyir",
       "venue": "NEB-TF",
       "day": "Thursday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "MATH 152 B",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "J. Ezearn",
       "venue": "NEB-TF",
       "day": "Friday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "MATH 152 B",
-      "courseName": "",
+      "courseName": "Calculus with Analysis",
       "lecturer": "J. Ezearn",
       "venue": "NEB-TF",
       "day": "Friday",

@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "CHE 352",
-      "courseName": "",
+      "courseName": "Chemical Reaction Engineering",
       "lecturer": "J. Bonsu",
       "venue": "A110",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "CHE 352",
-      "courseName": "",
+      "courseName": "Chemical Reaction Engineering",
       "lecturer": "J. Bonsu",
       "venue": "A110",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "CHE 354",
-      "courseName": "",
+      "courseName": "Simultaneous Heat/mass Transfer",
       "lecturer": "E. S. Dogbe",
       "venue": "PB212",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "CHE 354",
-      "courseName": "",
+      "courseName": "Simultaneous Heat/mass Transfer",
       "lecturer": "E. S. Dogbe",
       "venue": "PB212",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "CHE 364",
-      "courseName": "",
+      "courseName": "Packaging Technology",
       "lecturer": "E. K. Baah- Ennumh",
       "venue": "PB208",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "CHE 364",
-      "courseName": "",
+      "courseName": "Packaging Technology",
       "lecturer": "E. K. Baah- Ennumh",
       "venue": "PB208",
       "day": "Monday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "CHE 358",
-      "courseName": "",
+      "courseName": "Numerical Methods for Chemical Engineers",
       "lecturer": "M. Mensah",
       "venue": "PB208",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "CHE 358",
-      "courseName": "",
+      "courseName": "Numerical Methods for Chemical Engineers",
       "lecturer": "M. Mensah",
       "venue": "PB208",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "CHE 354",
-      "courseName": "",
+      "courseName": "Simultaneous Heat/mass Transfer",
       "lecturer": "E. S. Dogbe",
       "venue": "PB208",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "CHE 362",
-      "courseName": "",
+      "courseName": "Silicate Technology II",
       "lecturer": "Zs. Momade",
       "venue": "PB008",
       "day": "Wednesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "CHE 362",
-      "courseName": "",
+      "courseName": "Silicate Technology II",
       "lecturer": "Zs. Momade",
       "venue": "PB008",
       "day": "Wednesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "CHE 352",
-      "courseName": "",
+      "courseName": "Chemical Reaction Engineering",
       "lecturer": "J. Bonsu",
       "venue": "PB008",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "CHE 352",
-      "courseName": "",
+      "courseName": "Chemical Reaction Engineering",
       "lecturer": "J. Bonsu",
       "venue": "PB008",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "ECON 152",
-      "courseName": "",
+      "courseName": "Elements of Economics II",
       "lecturer": "P. O. Takyi",
       "venue": "ENG AUDIT",
       "day": "Thursday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "ECON 152",
-      "courseName": "",
+      "courseName": "Elements of Economics II",
       "lecturer": "P. O. Takyi",
       "venue": "ENG AUDIT",
       "day": "Thursday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "CHE 350",
-      "courseName": "",
+      "courseName": "Materials Science",
       "lecturer": "P. Baokye",
       "venue": "PB212",
       "day": "Thursday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "CHE 350",
-      "courseName": "",
+      "courseName": "Materials Science",
       "lecturer": "P. Baokye",
       "venue": "PB212",
       "day": "Thursday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "C. Boakye Agyemang",
       "venue": "FOSS B6",
       "day": "Thursday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "FC 182",
-      "courseName": "",
+      "courseName": "French for Communication II",
       "lecturer": "C. Boakye Agyemang",
       "venue": "FOSS B6",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "CHE 368",
-      "courseName": "",
+      "courseName": "Food Processing Technology",
       "lecturer": "D. A. Anang",
       "venue": "ROOM A",
       "day": "Friday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "CHE 368",
-      "courseName": "",
+      "courseName": "Food Processing Technology",
       "lecturer": "D. A. Anang",
       "venue": "ROOM A",
       "day": "Friday",

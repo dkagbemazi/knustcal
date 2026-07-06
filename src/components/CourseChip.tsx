@@ -9,10 +9,12 @@ export default function CourseChip({
   course,
   onClick,
   compact = false,
+  clash = false,
 }: {
   course: Course;
   onClick?: () => void;
   compact?: boolean;
+  clash?: boolean;
 }) {
   const hue = courseHue(course.courseCode);
   const type = courseType(course);
@@ -25,8 +27,11 @@ export default function CourseChip({
     >
       <div className="chip-row">
         <span className="chip-code mono">{course.courseCode}</span>
-        <span className="type-pill" style={{ "--hue": hue } as CSSProperties}>
-          {type}
+        <span style={{ display: "inline-flex", gap: 6, alignItems: "center" }}>
+          {clash && <span className="clash-pill">clash</span>}
+          <span className="type-pill" style={{ "--hue": hue } as CSSProperties}>
+            {type}
+          </span>
         </span>
       </div>
       {course.courseName && <div className="chip-name">{course.courseName}</div>}

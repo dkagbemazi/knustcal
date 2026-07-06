@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "COE 354",
-      "courseName": "",
+      "courseName": "Operating Systems",
       "lecturer": "B. Kommey",
       "venue": "NEB-GF",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "COE 354",
-      "courseName": "",
+      "courseName": "Operating Systems",
       "lecturer": "B. Kommey",
       "venue": "NEB-GF",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "COE 368",
-      "courseName": "",
+      "courseName": "Database and Information Retrieval",
       "lecturer": "E. Keelson",
       "venue": "ENG AUDIT",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "COE 368",
-      "courseName": "",
+      "courseName": "Database and Information Retrieval",
       "lecturer": "E. Keelson",
       "venue": "LAB",
       "day": "Tuesday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "COE 368",
-      "courseName": "",
+      "courseName": "Database and Information Retrieval",
       "lecturer": "E. Keelson",
       "venue": "LAB",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "COE 354",
-      "courseName": "",
+      "courseName": "Operating Systems",
       "lecturer": "B. Kommey",
       "venue": "NEB-TF",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "COE 354",
-      "courseName": "",
+      "courseName": "Operating Systems",
       "lecturer": "B. Kommey",
       "venue": "LAB",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "COE 354",
-      "courseName": "",
+      "courseName": "Operating Systems",
       "lecturer": "B. Kommey",
       "venue": "LAB",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "COE 368",
-      "courseName": "",
+      "courseName": "Database and Information Retrieval",
       "lecturer": "E. Keelson",
       "venue": "NEB-SF",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "COE 368",
-      "courseName": "",
+      "courseName": "Database and Information Retrieval",
       "lecturer": "E. Keelson",
       "venue": "NEB-SF",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "COE 356",
-      "courseName": "",
+      "courseName": "Introduction to Software Eng.",
       "lecturer": "T-S M.A. Adjaidoo",
       "venue": "NEB-SF",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "COE 356",
-      "courseName": "",
+      "courseName": "Introduction to Software Eng.",
       "lecturer": "T-S M.A. Adjaidoo",
       "venue": "NEB-SF",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "COE 372",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K.O. Boateng",
       "venue": "NEB-TF",
       "day": "Wednesday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "COE 372",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K.O. Boateng",
       "venue": "NEB-TF",
       "day": "Wednesday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "COE 358",
-      "courseName": "",
+      "courseName": "Embedded Systems",
       "lecturer": "B. Kommey",
       "venue": "NEB-GF",
       "day": "Thursday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "COE 358",
-      "courseName": "",
+      "courseName": "Embedded Systems",
       "lecturer": "B. Kommey",
       "venue": "NEB-GF",
       "day": "Thursday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "COE 372(P)",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K. O. Boateng",
       "venue": "N1",
       "day": "Thursday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "COE 372(P)",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K. O. Boateng",
       "venue": "N1",
       "day": "Thursday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "COE 372(P)",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K. O. Boateng",
       "venue": "N1",
       "day": "Thursday",
@@ -224,7 +224,7 @@
     },
     {
       "courseCode": "COE 372(P)",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K. O. Boateng",
       "venue": "N1",
       "day": "Thursday",
@@ -233,7 +233,7 @@
     },
     {
       "courseCode": "COE 358",
-      "courseName": "",
+      "courseName": "Embedded Systems",
       "lecturer": "B. Kommey",
       "venue": "NEB-FF1",
       "day": "Friday",
@@ -242,7 +242,7 @@
     },
     {
       "courseCode": "COE 356",
-      "courseName": "",
+      "courseName": "Introduction to Software Eng.",
       "lecturer": "T-S M.A. Adjaidoo",
       "venue": "NEB-FF1",
       "day": "Friday",
@@ -251,7 +251,7 @@
     },
     {
       "courseCode": "COE 372",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K. O. Boateng",
       "venue": "NEB-TF",
       "day": "Friday",
@@ -260,7 +260,7 @@
     },
     {
       "courseCode": "COE 372",
-      "courseName": "",
+      "courseName": "Digital Systems Design II",
       "lecturer": "K. O. Boateng",
       "venue": "NEB-TF",
       "day": "Friday",

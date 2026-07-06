@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "TE 358",
-      "courseName": "",
+      "courseName": "Digital Communication Systems",
       "lecturer": "E. A. Affum",
       "venue": "PB020",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "TE 358",
-      "courseName": "",
+      "courseName": "Digital Communication Systems",
       "lecturer": "E. A. Affum",
       "venue": "PB020",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "TE 374",
-      "courseName": "",
+      "courseName": "Computer Networking",
       "lecturer": "K. A.-B. Opare",
       "venue": "PB001",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "TE 374",
-      "courseName": "",
+      "courseName": "Computer Networking",
       "lecturer": "K. A.-B. Opare",
       "venue": "PB001",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "TE 352",
-      "courseName": "",
+      "courseName": "Data Communication Principles",
       "lecturer": "J.D. Gadze",
       "venue": "PB201",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "TE 352",
-      "courseName": "",
+      "courseName": "Data Communication Principles",
       "lecturer": "J.D. Gadze",
       "venue": "PB201",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "TE 356",
-      "courseName": "",
+      "courseName": "Switching Engineering in Communication",
       "lecturer": "K.A.P. Agyekum",
       "venue": "PB001",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "TE 356",
-      "courseName": "",
+      "courseName": "Switching Engineering in Communication",
       "lecturer": "K.A.P. Agyekum",
       "venue": "PB001",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "TE 358",
-      "courseName": "",
+      "courseName": "Digital Communication Systems",
       "lecturer": "E. A. Affum",
       "venue": "A110",
       "day": "Wednesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "TE 374",
-      "courseName": "",
+      "courseName": "Computer Networking",
       "lecturer": "K. A.-B. Opare",
       "venue": "PB201",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "TE 372",
-      "courseName": "",
+      "courseName": "Engineering Project Design and Management",
       "lecturer": "K.A.P. Agyekum",
       "venue": "PB208",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "TE 372",
-      "courseName": "",
+      "courseName": "Engineering Project Design and Management",
       "lecturer": "K.A.P. Agyekum",
       "venue": "PB208",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "TE 356",
-      "courseName": "",
+      "courseName": "Switching Engineering in Communication",
       "lecturer": "K.A.P. Agyekum",
       "venue": "PB214",
       "day": "Thursday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "TE 352",
-      "courseName": "",
+      "courseName": "Data Communication Principles",
       "lecturer": "J.D. Gadze",
       "venue": "VSLA",
       "day": "Thursday",

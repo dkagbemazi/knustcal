@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "R.N. Borkor",
       "venue": "FOSS B4",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "MATH 252 A",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "R.N. Borkor",
       "venue": "FOSS B4",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "GE 282",
-      "courseName": "",
+      "courseName": "Large Scale Surveying",
       "lecturer": "I. Dadzie",
       "venue": "FOSS B4",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "GE 282",
-      "courseName": "",
+      "courseName": "Large Scale Surveying",
       "lecturer": "I. Dadzie",
       "venue": "FOSS B4",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "GE 282 (P)",
-      "courseName": "",
+      "courseName": "Large Scale Surveying",
       "lecturer": "I. Dadzie",
       "venue": "PRACTICALS",
       "day": "Tuesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "GE 282 (P)",
-      "courseName": "",
+      "courseName": "Large Scale Surveying",
       "lecturer": "I. Dadzie",
       "venue": "PRACTICALS",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "GE 282 (P)",
-      "courseName": "",
+      "courseName": "Large Scale Surveying",
       "lecturer": "I. Dadzie",
       "venue": "PRACTICALS",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "GE 282 (P)",
-      "courseName": "",
+      "courseName": "Large Scale Surveying",
       "lecturer": "I. Dadzie",
       "venue": "PRACTICALS",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "CE 264",
-      "courseName": "",
+      "courseName": "Intro to Environmental Eng.",
       "lecturer": "R. Buamah/H.M.K Essandoh",
       "venue": "NEB-FF1",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "CE 264",
-      "courseName": "",
+      "courseName": "Intro to Environmental Eng.",
       "lecturer": "R. Buamah/H.M.K Essandoh",
       "venue": "NEB-FF1",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "CE 258",
-      "courseName": "",
+      "courseName": "Structural Analysis",
       "lecturer": "C. K. Kankam/J.O.",
       "venue": "NEB-TF",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "CE 258",
-      "courseName": "",
+      "courseName": "Structural Analysis",
       "lecturer": "C. K. Kankam/J.O.",
       "venue": "NEB-SF",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "CE 258",
-      "courseName": "",
+      "courseName": "Structural Analysis",
       "lecturer": "C. K. Kankam/J.O.",
       "venue": "NEB-SF",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "CE 264",
-      "courseName": "",
+      "courseName": "Intro to Environmental Eng.",
       "lecturer": "R. Buamah/H.M.K Essandoh",
       "venue": "LAB",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "CE 264",
-      "courseName": "",
+      "courseName": "Intro to Environmental Eng.",
       "lecturer": "R. Buamah/H.M.K Essandoh",
       "venue": "LAB",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "CE 264",
-      "courseName": "",
+      "courseName": "Intro to Environmental Eng.",
       "lecturer": "R. Buamah/H.M.K Essandoh",
       "venue": "LAB",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "CE 264",
-      "courseName": "",
+      "courseName": "Intro to Environmental Eng.",
       "lecturer": "R. Buamah/H.M.K Essandoh",
       "venue": "LAB",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "CE 264",
-      "courseName": "",
+      "courseName": "Intro to Environmental Eng.",
       "lecturer": "R. Buamah/H.M.K Essandoh",
       "venue": "LAB",
       "day": "Wednesday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "CE 264",
-      "courseName": "",
+      "courseName": "Intro to Environmental Eng.",
       "lecturer": "R. Buamah/H.M.K Essandoh",
       "venue": "LAB",
       "day": "Wednesday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "CE 260",
-      "courseName": "",
+      "courseName": "Soil and Rock Mechanics",
       "lecturer": "F.O.Nimo/F. N.Charkley",
       "venue": "NEB-GF",
       "day": "Wednesday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "CE 260",
-      "courseName": "",
+      "courseName": "Soil and Rock Mechanics",
       "lecturer": "F.O.Nimo/F. N.Charkley",
       "venue": "NEB-GF",
       "day": "Wednesday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "CE 256",
-      "courseName": "",
+      "courseName": "Fluid Mechanics",
       "lecturer": "G. K. Anornu/C. Gyamfi",
       "venue": "NEB-TF",
       "day": "Thursday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "CE 256",
-      "courseName": "",
+      "courseName": "Fluid Mechanics",
       "lecturer": "G. K. Anornu/C. Gyamfi",
       "venue": "NEB-TF",
       "day": "Thursday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "CE 272",
-      "courseName": "",
+      "courseName": "Principle of Design",
       "lecturer": "F.J. Ayeh/ A. Ababio-Donkor",
       "venue": "FOSS B4",
       "day": "Thursday",
@@ -224,7 +224,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "B.M. Akwasi",
       "venue": "FOSS B4",
       "day": "Thursday",
@@ -233,7 +233,7 @@
     },
     {
       "courseCode": "MATH 252 B",
-      "courseName": "",
+      "courseName": "Calculus with Several Variables",
       "lecturer": "B.M. Akwasi",
       "venue": "FOSS B4",
       "day": "Thursday",
@@ -242,7 +242,7 @@
     },
     {
       "courseCode": "CE 256",
-      "courseName": "",
+      "courseName": "Fluid Mechanics",
       "lecturer": "G. K. Anornu/C. Gyamfi",
       "venue": "LAB",
       "day": "Thursday",
@@ -251,7 +251,7 @@
     },
     {
       "courseCode": "CE 256",
-      "courseName": "",
+      "courseName": "Fluid Mechanics",
       "lecturer": "G. K. Anornu/C. Gyamfi",
       "venue": "LAB",
       "day": "Thursday",
@@ -260,7 +260,7 @@
     },
     {
       "courseCode": "CE 272",
-      "courseName": "",
+      "courseName": "Principle of Design",
       "lecturer": "F.J. Ayeh/ A. Ababio-Donkor",
       "venue": "ENG AUDIT",
       "day": "Friday",
@@ -269,7 +269,7 @@
     },
     {
       "courseCode": "CE 272",
-      "courseName": "",
+      "courseName": "Principle of Design",
       "lecturer": "F.J. Ayeh/ A. Ababio-Donkor",
       "venue": "ENG AUDIT",
       "day": "Friday",
@@ -278,7 +278,7 @@
     },
     {
       "courseCode": "CE 262",
-      "courseName": "",
+      "courseName": "Soil and Rocks Mechanics Laboratory",
       "lecturer": "N. Dzikunu- Bansah.",
       "venue": "NEB-GF",
       "day": "Friday",
@@ -287,7 +287,7 @@
     },
     {
       "courseCode": "CE 262",
-      "courseName": "",
+      "courseName": "Soil and Rocks Mechanics Laboratory",
       "lecturer": "N. Dzikunu- Bansah.",
       "venue": "NEB-GF",
       "day": "Friday",
@@ -296,7 +296,7 @@
     },
     {
       "courseCode": "CE 262",
-      "courseName": "",
+      "courseName": "Soil and Rocks Mechanics Laboratory",
       "lecturer": "N. Dzikunu- Bansah.",
       "venue": "LAB",
       "day": "Friday",
@@ -305,7 +305,7 @@
     },
     {
       "courseCode": "CE 262",
-      "courseName": "",
+      "courseName": "Soil and Rocks Mechanics Laboratory",
       "lecturer": "N. Dzikunu- Bansah.",
       "venue": "LAB",
       "day": "Friday",
@@ -314,7 +314,7 @@
     },
     {
       "courseCode": "CE 262",
-      "courseName": "",
+      "courseName": "Soil and Rocks Mechanics Laboratory",
       "lecturer": "N. Dzikunu- Bansah.",
       "venue": "LAB",
       "day": "Friday",
@@ -323,7 +323,7 @@
     },
     {
       "courseCode": "CE 262",
-      "courseName": "",
+      "courseName": "Soil and Rocks Mechanics Laboratory",
       "lecturer": "N. Dzikunu- Bansah.",
       "venue": "LAB",
       "day": "Friday",
@@ -332,7 +332,7 @@
     },
     {
       "courseCode": "CE 262",
-      "courseName": "",
+      "courseName": "Soil and Rocks Mechanics Laboratory",
       "lecturer": "N. Dzikunu- Bansah.",
       "venue": "LAB",
       "day": "Friday",

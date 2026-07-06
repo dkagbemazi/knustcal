@@ -1,12 +1,13 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { Course, DAYS, Exam } from "@/lib/types";
 import {
   classesPerDay,
   currentDayName,
   daysUntil,
+  findClashKeys,
   findCurrentClass,
   findNextClass,
   groupConsecutive,
@@ -31,6 +32,7 @@ export default function ScheduleView({
   semesterLabel,
   exams,
   examType,
+  lastUpdated,
 }: {
   programCode: string;
   programName: string;
@@ -39,6 +41,7 @@ export default function ScheduleView({
   semesterLabel: string;
   exams: Exam[];
   examType: string | null;
+  lastUpdated?: string;
 }) {
   const router = useRouter();
   const today = currentDayName();
@@ -48,6 +51,20 @@ export default function ScheduleView({
   const [selectedCourse, setSelectedCourse] = useState<Course | null>(null);
   const [selectedExam, setSelectedExam] = useState<Exam | null>(null);
   const [exportKind, setExportKind] = useState<"classes" | "exams" | null>(null);
+  const [showUpdated, setShowUpdated] = useState(false);
+
+  // "Timetable updated" badge: show once per revision, per program-year.
+  useEffect(() => {
+    if (!lastUpdated) return;
+    const key = `knustcal-seen-${programCode}-${year}`;
+    try {
+      const seen = localStorage.getItem(key);
+      if (seen && seen !== lastUpdated) setShowUpdated(true);
+      localStorage.setItem(key, lastUpdated);
+    } catch {
+      // storage unavailable — skip the badge
+    }
+  }, [lastUpdated, programCode, year]);
 
   const counts = useMemo(() => classesPerDay(courses), [courses]);
   const dayCourses = useMemo(
@@ -82,6 +99,7 @@ export default function ScheduleView({
     () => exams.filter((e) => daysUntil(e.date) >= 0).length,
     [exams]
   );
+  const clashKeys = useMemo(() => findClashKeys(courses), [courses]);
 
   return (
     <div className="scroll-y">
@@ -128,6 +146,21 @@ export default function ScheduleView({
         </button>
       </div>
 
+      {showUpdated && (
+        <div className="updated-banner" role="status">
+          <span className="updated-dot" />
+          Timetable updated{lastUpdated ? ` on ${lastUpdated}` : ""} — check
+          your classes below.
+          <button
+            className="updated-dismiss mono"
+            onClick={() => setShowUpdated(false)}
+            aria-label="Dismiss"
+          >
+            ✕
+          </button>
+        </div>
+      )}
+
       {mode === "classes" ? (
         <>
           <UpNextCard course={next} isCurrent={!!current} />
@@ -169,7 +202,11 @@ export default function ScheduleView({
                 </div>
               </div>
 
-              <Agenda courses={dayCourses} onCourseClick={setSelectedCourse} />
+              <Agenda
+            courses={dayCourses}
+            onCourseClick={setSelectedCourse}
+            clashKeys={clashKeys}
+          />
             </>
           ) : (
             <>

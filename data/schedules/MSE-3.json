@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "MSE 352",
-      "courseName": "",
+      "courseName": "Glass and Cement Technologies",
       "lecturer": "A. Andrews",
       "venue": "PB208",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "MSE 352",
-      "courseName": "",
+      "courseName": "Glass and Cement Technologies",
       "lecturer": "A. Andrews",
       "venue": "PB208",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "MSE 352",
-      "courseName": "",
+      "courseName": "Glass and Cement Technologies",
       "lecturer": "A. Andrews",
       "venue": "ECR",
       "day": "Tuesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "MSE 358",
-      "courseName": "",
+      "courseName": "Numerical Methods for Engineers",
       "lecturer": "M. A. Nartey",
       "venue": "PB014",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "MSE 358",
-      "courseName": "",
+      "courseName": "Numerical Methods for Engineers",
       "lecturer": "M. A. Nartey",
       "venue": "PB014",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "MSE 362",
-      "courseName": "",
+      "courseName": "Materials Joining Processes",
       "lecturer": "S. Kwofie",
       "venue": "PB214",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "MSE 362",
-      "courseName": "",
+      "courseName": "Materials Joining Processes",
       "lecturer": "S. Kwofie",
       "venue": "PB214",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "MSE 360",
-      "courseName": "",
+      "courseName": "Mechanics of Materials",
       "lecturer": "K. Mensah- Darkwa",
       "venue": "PB212",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "MSE 360",
-      "courseName": "",
+      "courseName": "Mechanics of Materials",
       "lecturer": "K. Mensah- Darkwa",
       "venue": "PB212",
       "day": "Wednesday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "MSE 360",
-      "courseName": "",
+      "courseName": "Mechanics of Materials",
       "lecturer": "K. Mensah- Darkwa",
       "venue": "PB212",
       "day": "Wednesday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "MSE 356",
-      "courseName": "",
+      "courseName": "Engineering Properties of Polymers",
       "lecturer": "E. K. A. Asare",
       "venue": "PB214",
       "day": "Thursday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "MSE 356",
-      "courseName": "",
+      "courseName": "Engineering Properties of Polymers",
       "lecturer": "E. K. A. Asare",
       "venue": "PB214",
       "day": "Thursday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "MSE 354",
-      "courseName": "",
+      "courseName": "Physical Metallurgy of Ferrous Metals",
       "lecturer": "S. Kwofie",
       "venue": "PB214",
       "day": "Friday",
@@ -206,7 +206,7 @@
     },
     {
       "courseCode": "MSE 354",
-      "courseName": "",
+      "courseName": "Physical Metallurgy of Ferrous Metals",
       "lecturer": "S. Kwofie",
       "venue": "PB214",
       "day": "Friday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "MSE 396",
-      "courseName": "",
+      "courseName": "Third Year Design Project",
       "lecturer": "B. O. Sekyere",
       "venue": "PB014",
       "day": "Friday",
@@ -224,7 +224,7 @@
     },
     {
       "courseCode": "MSE 396",
-      "courseName": "",
+      "courseName": "Third Year Design Project",
       "lecturer": "B. O. Sekyere",
       "venue": "PB014",
       "day": "Friday",
@@ -233,7 +233,7 @@
     },
     {
       "courseCode": "MSE 362",
-      "courseName": "",
+      "courseName": "Materials Joining Processes",
       "lecturer": "S. Kwofie",
       "venue": "PB014",
       "day": "Friday",
@@ -242,7 +242,7 @@
     },
     {
       "courseCode": "MSE 396",
-      "courseName": "",
+      "courseName": "Third Year Design Project",
       "lecturer": "B. O. Sekyere",
       "venue": "PRACTICALS",
       "day": "Friday",
@@ -251,7 +251,7 @@
     },
     {
       "courseCode": "MSE 396",
-      "courseName": "",
+      "courseName": "Third Year Design Project",
       "lecturer": "B. O. Sekyere",
       "venue": "PRACTICALS",
       "day": "Friday",
@@ -260,7 +260,7 @@
     },
     {
       "courseCode": "MSE 396",
-      "courseName": "",
+      "courseName": "Third Year Design Project",
       "lecturer": "B. O. Sekyere",
       "venue": "PRACTICALS",
       "day": "Friday",

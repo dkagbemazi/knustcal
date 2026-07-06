@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "MSE 458",
-      "courseName": "",
+      "courseName": "Process Dynanics and Control",
       "lecturer": "A. A. Adjaottor",
       "venue": "PB214",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "MSE 458",
-      "courseName": "",
+      "courseName": "Process Dynanics and Control",
       "lecturer": "A. A. Adjaottor",
       "venue": "PB214",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "MSE 454",
-      "courseName": "",
+      "courseName": "Surface Treatment of Materials",
       "lecturer": "A. Andrews",
       "venue": "ECR",
       "day": "Tuesday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "MSE 452",
-      "courseName": "",
+      "courseName": "Waste Management",
       "lecturer": "B. Koomson",
       "venue": "NEB-FF1",
       "day": "Tuesday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "MSE 452",
-      "courseName": "",
+      "courseName": "Waste Management",
       "lecturer": "B. Koomson",
       "venue": "NEB-FF1",
       "day": "Tuesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "MSE 456",
-      "courseName": "",
+      "courseName": "Materials Quality Control, Assurrance and Selection",
       "lecturer": "E. K. Arthur",
       "venue": "PB214",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "MSE 456",
-      "courseName": "",
+      "courseName": "Materials Quality Control, Assurrance and Selection",
       "lecturer": "E. K. Arthur",
       "venue": "PB214",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "MSE 454",
-      "courseName": "",
+      "courseName": "Surface Treatment of Materials",
       "lecturer": "A. Andrews",
       "venue": "PB212",
       "day": "Wednesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "MSE 454",
-      "courseName": "",
+      "courseName": "Surface Treatment of Materials",
       "lecturer": "A. Andrews",
       "venue": "PB212",
       "day": "Wednesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "MSE 458",
-      "courseName": "",
+      "courseName": "Process Dynanics and Control",
       "lecturer": "A. A. Adjaottor",
       "venue": "PB020",
       "day": "Wednesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "MSE 458",
-      "courseName": "",
+      "courseName": "Process Dynanics and Control",
       "lecturer": "A. A. Adjaottor",
       "venue": "PB020",
       "day": "Wednesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "MSE 456",
-      "courseName": "",
+      "courseName": "Materials Quality Control, Assurrance and Selection",
       "lecturer": "E. K. Arthur",
       "venue": "LT",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "MSE 452",
-      "courseName": "",
+      "courseName": "Waste Management",
       "lecturer": "B. Koomson",
       "venue": "PB214",
       "day": "Thursday",

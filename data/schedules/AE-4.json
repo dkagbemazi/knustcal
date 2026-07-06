@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "AE 452",
-      "courseName": "",
+      "courseName": "Soil and Water Engineering II",
       "lecturer": "W. A. Agyare",
       "venue": "206",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "AE 452",
-      "courseName": "",
+      "courseName": "Soil and Water Engineering II",
       "lecturer": "W. A. Agyare",
       "venue": "206",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "AE 460",
-      "courseName": "",
+      "courseName": "Maintenance and Repairs of Agric. Machinery",
       "lecturer": "E. Y. H. Bobobee",
       "venue": "NEB-FF2",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "AE 458",
-      "courseName": "",
+      "courseName": "Crop Losses and Their Control",
       "lecturer": "J. O. Darko",
       "venue": "NEB-FF2",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "AE 464",
-      "courseName": "",
+      "courseName": "Crop Storage and Storage Structures",
       "lecturer": "A. Bart-Plange",
       "venue": "N1",
       "day": "Tuesday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "AE 464",
-      "courseName": "",
+      "courseName": "Crop Storage and Storage Structures",
       "lecturer": "A. Bart-Plange",
       "venue": "N1",
       "day": "Tuesday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "AE 464",
-      "courseName": "",
+      "courseName": "Crop Storage and Storage Structures",
       "lecturer": "A. Bart-Plange",
       "venue": "N1",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "AE 464",
-      "courseName": "",
+      "courseName": "Crop Storage and Storage Structures",
       "lecturer": "A. Bart-Plange",
       "venue": "N1",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "AE 482",
-      "courseName": "",
+      "courseName": "Farm Machinery Design",
       "lecturer": "J. Aveyire",
       "venue": "303",
       "day": "Wednesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "AE 482",
-      "courseName": "",
+      "courseName": "Farm Machinery Design",
       "lecturer": "J. Aveyire",
       "venue": "303",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "AE 460",
-      "courseName": "",
+      "courseName": "Maintenance and Repairs of Agric. Machinery",
       "lecturer": "E. Y. H. Bobobee",
       "venue": "303",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "AE 460",
-      "courseName": "",
+      "courseName": "Maintenance and Repairs of Agric. Machinery",
       "lecturer": "E. Y. H. Bobobee",
       "venue": "303",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "AE 452",
-      "courseName": "",
+      "courseName": "Soil and Water Engineering II",
       "lecturer": "W. A. Agyare",
       "venue": "LT",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "AE 452",
-      "courseName": "",
+      "courseName": "Soil and Water Engineering II",
       "lecturer": "W. A. Agyare",
       "venue": "LT",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "AE 458",
-      "courseName": "",
+      "courseName": "Crop Losses and Their Control",
       "lecturer": "J. O. Darko",
       "venue": "N2",
       "day": "Thursday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "AE 458",
-      "courseName": "",
+      "courseName": "Crop Losses and Their Control",
       "lecturer": "J. O. Darko",
       "venue": "N2",
       "day": "Thursday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "AE 458",
-      "courseName": "",
+      "courseName": "Crop Losses and Their Control",
       "lecturer": "J. O. Darko",
       "venue": "PRACTICAL",
       "day": "Thursday",

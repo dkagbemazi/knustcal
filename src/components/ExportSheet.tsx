@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { track } from "@vercel/analytics";
 import { Icon } from "./Icon";
 
 export default function ExportSheet({
@@ -28,17 +29,22 @@ export default function ExportSheet({
     setTimeout(() => setToast(null), 1800);
   };
 
+  const evt = (name: string) =>
+    track(name, { program: program.toUpperCase(), year, kind });
+
   const handleCopy = async () => {
     try {
       await navigator.clipboard.writeText(fullUrl);
     } catch {
       // ignore
     }
+    evt("subscribe_copy");
     showToast("Link copied");
   };
 
   const handleDownload = () => {
     window.location.href = path;
+    evt("download_ics");
     showToast("Downloading .ics");
   };
 
@@ -46,19 +52,46 @@ export default function ExportSheet({
     // Google Calendar's add-by-URL endpoint
     const url = `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(fullUrl)}`;
     window.open(url, "_blank", "noopener,noreferrer");
+    evt("provider_google");
     showToast("Opening Google Calendar");
   };
 
   const openApple = () => {
     // Apple Calendar uses webcal:// to subscribe
     window.location.href = subscribeUrl;
+    evt("provider_apple");
     showToast("Opening Apple Calendar");
   };
 
   const openOutlook = () => {
     const url = `https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(fullUrl)}&name=${encodeURIComponent(`KNUSTCal ${program.toUpperCase()} Y${year}${isExams ? " Exams" : ""}`)}`;
     window.open(url, "_blank", "noopener,noreferrer");
+    evt("provider_outlook");
     showToast("Opening Outlook");
+  };
+
+  const shareWhatsApp = () => {
+    const scheduleUrl =
+      typeof window !== "undefined"
+        ? `${window.location.origin}/schedule/${program.toLowerCase()}/${year}`
+        : "";
+    const msg = isExams
+      ? `📝 KNUST CoE ${program.toUpperCase()} Year ${year} exam timetable — see every paper and add reminders to your calendar: ${scheduleUrl}`
+      : `📅 KNUST CoE ${program.toUpperCase()} Year ${year} class timetable — view it and subscribe so it lands in your calendar: ${scheduleUrl}`;
+    window.open(
+      `https://wa.me/?text=${encodeURIComponent(msg)}`,
+      "_blank",
+      "noopener,noreferrer"
+    );
+    evt("whatsapp_share");
+    showToast("Opening WhatsApp");
+  };
+
+  const handlePrint = () => {
+    evt("print_schedule");
+    onClose();
+    // Let the sheet close before the print dialog snapshots the page.
+    setTimeout(() => window.print(), 150);
   };
 
   return (
@@ -175,6 +208,19 @@ export default function ExportSheet({
                 <Icon.Download style={{ width: 14, height: 14 }} />
               </div>
               <div className="provider-name">Download .ics</div>
+            </button>
+          </div>
+
+          <div style={{ display: "flex", gap: 8, marginTop: 10 }}>
+            <button
+              className="btn btn-block"
+              style={{ background: "#25D366", color: "#fff" }}
+              onClick={shareWhatsApp}
+            >
+              Share on WhatsApp
+            </button>
+            <button className="btn btn-ghost btn-block" onClick={handlePrint}>
+              Print / Save PDF
             </button>
           </div>
 

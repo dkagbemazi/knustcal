@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "PCE 350",
-      "courseName": "",
+      "courseName": "Kinetics and Reactions Engineering",
       "lecturer": "A. Ntiamoah",
       "venue": "PB212",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "PCE 350",
-      "courseName": "",
+      "courseName": "Kinetics and Reactions Engineering",
       "lecturer": "A. Ntiamoah",
       "venue": "PB212",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "PCE 354",
-      "courseName": "",
+      "courseName": "Petrochemical Engineering Laboratory II",
       "lecturer": "J. Bonsu",
       "venue": "LAB",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "PCE 354",
-      "courseName": "",
+      "courseName": "Petrochemical Engineering Laboratory II",
       "lecturer": "J. Bonsu",
       "venue": "LAB",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "PCE 354",
-      "courseName": "",
+      "courseName": "Petrochemical Engineering Laboratory II",
       "lecturer": "J. Bonsu",
       "venue": "LAB",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "PCE 354",
-      "courseName": "",
+      "courseName": "Petrochemical Engineering Laboratory II",
       "lecturer": "J. Bonsu",
       "venue": "LAB",
       "day": "Monday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "PETE 354",
-      "courseName": "",
+      "courseName": "Petroleum Production Engineering",
       "lecturer": "E. G. Ankudey",
       "venue": "N2",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "PETE 354",
-      "courseName": "",
+      "courseName": "Petroleum Production Engineering",
       "lecturer": "E. G. Ankudey",
       "venue": "N2",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "CHE 358",
-      "courseName": "",
+      "courseName": "Numerical Methods for Chemical Engineers",
       "lecturer": "M. Mensah",
       "venue": "PB208",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "CHE 358",
-      "courseName": "",
+      "courseName": "Numerical Methods for Chemical Engineers",
       "lecturer": "M. Mensah",
       "venue": "PB208",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "PCE 350",
-      "courseName": "",
+      "courseName": "Kinetics and Reactions Engineering",
       "lecturer": "A. Ntiamoah",
       "venue": "ECR",
       "day": "Wednesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "PCE 350",
-      "courseName": "",
+      "courseName": "Kinetics and Reactions Engineering",
       "lecturer": "A. Ntiamoah",
       "venue": "ECR",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "PETE 354",
-      "courseName": "",
+      "courseName": "Petroleum Production Engineering",
       "lecturer": "E. G. Ankudey",
       "venue": "N2",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "PCE 352",
-      "courseName": "",
+      "courseName": "Separation Processes II",
       "lecturer": "A. Ntiamoah",
       "venue": "303",
       "day": "Wednesday",
@@ -134,7 +134,7 @@
     },
     {
       "courseCode": "PCE 352",
-      "courseName": "",
+      "courseName": "Separation Processes II",
       "lecturer": "A. Ntiamoah",
       "venue": "303",
       "day": "Wednesday",
@@ -143,7 +143,7 @@
     },
     {
       "courseCode": "CHE 350",
-      "courseName": "",
+      "courseName": "Materials Science",
       "lecturer": "D. A. Anang",
       "venue": "PB212",
       "day": "Thursday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "CHE 350",
-      "courseName": "",
+      "courseName": "Materials Science",
       "lecturer": "D. A. Anang",
       "venue": "PB212",
       "day": "Thursday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "CHE 366",
-      "courseName": "",
+      "courseName": "Renewable Energy Resources",
       "lecturer": "E. K. Baah- Ennumh",
       "venue": "303",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "CHE 370",
-      "courseName": "",
+      "courseName": "Environmental Impact Assessment",
       "lecturer": "B. Afotey",
       "venue": "304",
       "day": "Thursday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "PETE 450",
-      "courseName": "",
+      "courseName": "Natural Gas Engineering",
       "lecturer": "E. G. Ankudey",
       "venue": "PB012",
       "day": "Friday",
@@ -197,7 +197,7 @@
     },
     {
       "courseCode": "PETE 450",
-      "courseName": "",
+      "courseName": "Natural Gas Engineering",
       "lecturer": "E. G. Ankudey",
       "venue": "PB012",
       "day": "Friday",

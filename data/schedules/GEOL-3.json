@@ -8,7 +8,7 @@
   "courses": [
     {
       "courseCode": "GED 364",
-      "courseName": "",
+      "courseName": "Structural Geology",
       "lecturer": "M.C. Wilsonv",
       "venue": "VSLA",
       "day": "Monday",
@@ -17,7 +17,7 @@
     },
     {
       "courseCode": "GED 364",
-      "courseName": "",
+      "courseName": "Structural Geology",
       "lecturer": "M.C. Wilsonv",
       "venue": "VSLA",
       "day": "Monday",
@@ -26,7 +26,7 @@
     },
     {
       "courseCode": "GED 366",
-      "courseName": "",
+      "courseName": "Mineral Economics and Evaluation",
       "lecturer": "G. Foli/D.O.B Nuamah",
       "venue": "PB201",
       "day": "Monday",
@@ -35,7 +35,7 @@
     },
     {
       "courseCode": "GED 366",
-      "courseName": "",
+      "courseName": "Mineral Economics and Evaluation",
       "lecturer": "G. Foli/D.O.B Nuamah",
       "venue": "PB201",
       "day": "Monday",
@@ -44,7 +44,7 @@
     },
     {
       "courseCode": "GED 354",
-      "courseName": "",
+      "courseName": "Principles of Geophysics",
       "lecturer": "B. Ali",
       "venue": "PB201",
       "day": "Monday",
@@ -53,7 +53,7 @@
     },
     {
       "courseCode": "GED 354",
-      "courseName": "",
+      "courseName": "Principles of Geophysics",
       "lecturer": "B. Ali",
       "venue": "PB201",
       "day": "Monday",
@@ -62,7 +62,7 @@
     },
     {
       "courseCode": "GED 368",
-      "courseName": "",
+      "courseName": "GIS Applications",
       "lecturer": "E. K. Appiah- Adjei/B.A. Ayuba",
       "venue": "PB201",
       "day": "Tuesday",
@@ -71,7 +71,7 @@
     },
     {
       "courseCode": "GED 354",
-      "courseName": "",
+      "courseName": "Principles of Geophysics",
       "lecturer": "B. Ali",
       "venue": "PB001",
       "day": "Tuesday",
@@ -80,7 +80,7 @@
     },
     {
       "courseCode": "GED 354",
-      "courseName": "",
+      "courseName": "Principles of Geophysics",
       "lecturer": "B. Ali",
       "venue": "PB001",
       "day": "Tuesday",
@@ -89,7 +89,7 @@
     },
     {
       "courseCode": "GED 342",
-      "courseName": "",
+      "courseName": "Mining Principles and Systems",
       "lecturer": "S. Owusu- Sarpong",
       "venue": "PB001",
       "day": "Tuesday",
@@ -98,7 +98,7 @@
     },
     {
       "courseCode": "GED 342",
-      "courseName": "",
+      "courseName": "Mining Principles and Systems",
       "lecturer": "S. Owusu- Sarpong",
       "venue": "PB001",
       "day": "Tuesday",
@@ -107,7 +107,7 @@
     },
     {
       "courseCode": "GED 352",
-      "courseName": "",
+      "courseName": "Principles of Geolchemistry",
       "lecturer": "S.K.Y. Gawu",
       "venue": "PRACTICALS",
       "day": "Wednesday",
@@ -116,7 +116,7 @@
     },
     {
       "courseCode": "GED 352",
-      "courseName": "",
+      "courseName": "Principles of Geolchemistry",
       "lecturer": "S.K.Y. Gawu",
       "venue": "PRACTICALS",
       "day": "Wednesday",
@@ -125,7 +125,7 @@
     },
     {
       "courseCode": "GED 370",
-      "courseName": "",
+      "courseName": "Foundation Engineering",
       "lecturer": "A.C. Amenuvor/S.",
       "venue": "NEB-FF2",
       "day": "Wednesday",
@@ -152,7 +152,7 @@
     },
     {
       "courseCode": "GED 352",
-      "courseName": "",
+      "courseName": "Principles of Geolchemistry",
       "lecturer": "S.K.Y. Gawu",
       "venue": "PB214",
       "day": "Wednesday",
@@ -161,7 +161,7 @@
     },
     {
       "courseCode": "GED 352",
-      "courseName": "",
+      "courseName": "Principles of Geolchemistry",
       "lecturer": "S.K.Y. Gawu",
       "venue": "PB214",
       "day": "Wednesday",
@@ -170,7 +170,7 @@
     },
     {
       "courseCode": "GED 370",
-      "courseName": "",
+      "courseName": "Foundation Engineering",
       "lecturer": "A.C. Amenuvor/S.",
       "venue": "FOSS B3",
       "day": "Thursday",
@@ -179,7 +179,7 @@
     },
     {
       "courseCode": "GED 370",
-      "courseName": "",
+      "courseName": "Foundation Engineering",
       "lecturer": "A.C. Amenuvor/S.",
       "venue": "FOSS B3",
       "day": "Thursday",
@@ -188,7 +188,7 @@
     },
     {
       "courseCode": "GED 364",
-      "courseName": "",
+      "courseName": "Structural Geology",
       "lecturer": "M.C. Wilsonv",
       "venue": "PB001",
       "day": "Thursday",
@@ -215,7 +215,7 @@
     },
     {
       "courseCode": "GED 366",
-      "courseName": "",
+      "courseName": "Mineral Economics and Evaluation",
       "lecturer": "G. Foli/D.O.B Nuamah",
       "venue": "LT",
       "day": "Friday",
@@ -224,7 +224,7 @@
     },
     {
       "courseCode": "GED 366",
-      "courseName": "",
+      "courseName": "Mineral Economics and Evaluation",
       "lecturer": "G. Foli/D.O.B Nuamah",
       "venue": "LT",
       "day": "Friday",
