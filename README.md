@@ -34,3 +34,26 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Ingestion portal (V3)
+
+`/submit` lets an admin upload a timetable PDF, preview the parsed data per
+program, and publish — no dev machine needed.
+
+How it works:
+
+1. **Parse** — the PDF posts to `api/parse.py`, a Python (Flask) serverless
+   function on Vercel that runs the same parsers as the CLI scripts
+   (shared package in `parsers/`). Nothing is persisted at this step.
+2. **Preview** — the portal renders the extracted schedule per program-year
+   for human review. Bad parse → don't publish.
+3. **Publish** — `/api/publish` (Node) commits the JSON files plus the
+   source PDF to `main` via the GitHub API. Vercel redeploys automatically
+   and subscribed calendars pick up the new data on their next poll.
+   Versioning and rollback come from git history (`git revert`).
+
+Required environment variables (see `.env.example`): `ADMIN_PASSPHRASE`,
+`GITHUB_TOKEN` (fine-grained PAT, Contents read/write), `GITHUB_REPO`.
+
+Local development: run `python api/parse.py` (Flask on :5328) alongside
+`next dev` — a dev-only rewrite proxies `/api/parse` to Flask.
