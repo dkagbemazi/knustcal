@@ -120,9 +120,47 @@ export default function HomeContent({
         </div>
       </div>
 
+      <div style={{ padding: "0 20px" }}>
+        <a href="/submit" className="submit-link">
+          <span
+            style={{
+              display: "grid",
+              placeItems: "center",
+              width: 34,
+              height: 34,
+              borderRadius: 10,
+              background: "var(--bg-elev)",
+              border: "1px solid var(--line)",
+              color: "var(--fg-muted)",
+              flexShrink: 0,
+            }}
+          >
+            <Icon.Calendar style={{ width: 16, height: 16 }} />
+          </span>
+          <span style={{ flex: 1, minWidth: 0 }}>
+            <span style={{ display: "block", fontSize: 13, fontWeight: 500 }}>
+              Course rep or admin?
+            </span>
+            <span
+              style={{
+                display: "block",
+                fontSize: 12,
+                color: "var(--fg-muted)",
+                marginTop: 1,
+              }}
+            >
+              Submit a new timetable PDF — parse, preview and publish.
+            </span>
+          </span>
+          <Icon.ChevronRight
+            style={{ width: 15, height: 15, color: "var(--fg-subtle)", flexShrink: 0 }}
+          />
+        </a>
+      </div>
+
       <div
         style={{
-          padding: "8px 20px 24px",
+          padding: "14px 20px 24px",
           textAlign: "center",
           color: "var(--fg-faint)",
           fontSize: 11,

@@ -1122,3 +1122,19 @@ a { color: inherit; text-decoration: none; }
   line-height: 1.35;
 }
 .preview-table tr:last-child td { border-bottom: none; }
+
+/* ---------- Course-rep submit link (homepage) ---------- */
+.submit-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--bg-sunken);
+  border: 1px solid var(--line);
+  transition: background 0.15s, border-color 0.15s;
+}
+.submit-link:hover {
+  background: var(--bg-hover);
+  border-color: var(--line-strong);
+}
